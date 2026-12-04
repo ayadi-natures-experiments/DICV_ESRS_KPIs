@@ -1,0 +1,88 @@
+rule_id,source_type,source_id,efrag_id,fit,boundary,note
+M01,metric,EN30,ESRS26_E1-7_01,Derived,Own operations,Sum of fossil and renewable energy. Fuel energy from source-system GJ; mobile fuel converted with factors.json.
+M02,metric,EN13,ESRS26_E1-7_02,Derived,Own operations,Fuels plus grid electricity. Grid electricity is treated as fossil because no source split is held.
+M03,metric,EN14,ESRS26_E1-7_03,Partial,Own operations,No nuclear source identified. Grid electricity is not split by generation source so a nuclear share cannot be isolated.
+M04,metric,EN22,ESRS26_E1-7_04,Derived,Own operations,PPA and green-tariff electricity plus on-site solar consumed. Depends on contractual-instrument evidence (see flags).
+M05,metric,EN05,ESRS26_E1-7_05,Derived,Own operations,Zero: no coal or coal products in the own-operations fuel sheets.
+M06,metric,EN10,ESRS26_E1-7_06,Derived,Own operations,Stationary diesel + mobile diesel and gasoline + propane.
+M07,metric,EN07,ESRS26_E1-7_07,Derived,Own operations,Zero: no natural gas in the own-operations fuel sheets.
+M08,metric,EN11,ESRS26_E1-7_08,Derived,Own operations,Acetylene only. Classification as 'other fossil' is an engine assumption.
+M09,metric,EN12,ESRS26_E1-7_09,Derived,Own operations,Grid electricity (TNEB). No purchased heat/steam/cooling in the data.
+M10,metric,EN40,ESRS26_E1-7_11,Partial,Own operations,On-site solar consumed. Exports to grid are blank so total production may be higher.
+M11,metric,GH01,ESRS26_E1-8_01,Derived,Own operations,Sum of stationary + mobile + fugitive + auxiliary gases as recorded. Includes R-22 (an HCFC outside the GHG Protocol basket); see GH03 for the figure without it.
+M12,metric,GH05,ESRS26_E1-8_02,Derived,Own operations,Zero: the single facility (DI001) is in India and outside the EU ETS.
+M13,metric,GH10,ESRS26_E1-8_03,Derived,Own operations,Not held in the source system. Engine applies the monthly grid factor in the Grid sheet to all purchased electricity (grid + PPA + green tariff).
+M14,metric,GH11,ESRS26_E1-8_04,Direct,Own operations,As recorded: grid electricity at grid factor; PPA and green tariff at zero. Certificate numbers are blank.
+M15,metric,GH20,ESRS26_E1-8_05,Partial,Downstream value chain,One category only (vehicle deliveries by road and rail) and three months only (Jan-Mar 2026). Check category 4 vs 9: outbound logistics paid by DICV is category 4.
+M16,metric,VC10,ESRS26_E1-8_05,Input,Upstream value chain,Supplier-reported Scope 1+2 for whole plants. Not DICV's Scope 3 until allocated to DICV's share of each supplier's output.
+M17,metric,GH40,ESRS26_E1-8_06,Partial,Own operations,No biomass fuel is recorded for own operations; the Biomass_Fraction field is blank on every waste row.
+M18,metric,GH50,ESRS26_E1-5_02,Input,Own operations,Year-on-year change in Scope 1+2 (market-based). Attribution to decarbonisation levers is DICV's to make.
+M19,metric,WS02,ESRS26_E5-5_06,Evidence,Own operations,Hazardous tonnes only. This is the hazardous part of the total in M100.
+M20,metric,WS01,ESRS26_E5-5_05,Evidence,Own operations,Nine hazardous streams by shop with monthly tonnes support the waste-stream description.
+M21,metric,GH04,ESRS26_E2-4_01,Partial,Own operations,"R-22 top-up quantity (121 kg) is one air-pollutant category, the ozone-depleting substance released to air. NOx, SOx and dust are not in the files, so this covers part of the datapoint."
+M22,metric,VC01,ESRS26_BP-1_03,Evidence,Upstream value chain,Share of supplier plants reporting energy data quantifies how far the statement reaches upstream.
+M23,metric,VC01,ESRS26_GDR-M_03,Evidence,Upstream value chain,Coverage and approval status of supplier returns describe reliance on primary vs proxy value-chain data.
+M24,metric,VC20,ESRS26_G1-2_04,Evidence,Upstream value chain,The supplier energy and emissions collection is itself evidence of supplier engagement on sustainability performance.
+M25,metric,LOC1,ESRS26_SBM-1_01,Evidence,Value chain,460 supplier plants by PIN code and outbound deliveries by state describe the upstream and downstream value chain.
+M26,metric,EN20,ESRS26_E1-5_01,Evidence,Own operations,Grid electricity falls to zero from April 2024 with supply moved to PPA / green tariff / on-site solar: a mitigation action with data behind it.
+A01,analysis,R01;R02;R03;R04;R05;R06;R07;R10;R11;R12;R13,ESRS26_E1-2_01,Evidence,Own operations and value chain,Value-chain exposure profile classifies physical risks (heat/flood/cyclone/water) and transition risks.
+A02,analysis,PAGE,ESRS26_E1-2_02,Evidence,Own operations and value chain,Method documented: 76 years of hourly ERA5 weather; 7 CMIP6 HighResMIP models; CHELSA 1 km; flood/cyclone/groundwater records; 217 districts scored.
+A03,analysis,R08;R15;R16;R18;R28,ESRS26_E1-2_03,Evidence,Value chain,Transition events are rated on the register (carbon pass-through; CBAM; emission norms; electrification) but not run through a scenario.
+A04,analysis,PAGE,ESRS26_E1-2_04,Evidence,Own operations,Warming levels stated: about 1.2 C today; 1.55 C (2030s); 1.85 C (2040s); 2 C (2050s).
+A05,analysis,PAGE,ESRS26_E1-2_05,Evidence,Own operations,SSP3-7.0 (high emissions) used for the physical-risk projections.
+A06,analysis,PAGE,ESRS26_E1-2_07,Evidence,Own operations,Global temperature level given for each period.
+A07,analysis,PAGE,ESRS26_E1-2_08,Evidence,Own operations and value chain,Scope: Oragadam plant; 10 supplier estates; 3 ports; 456 located supplier plants.
+A08,analysis,PAGE,ESRS26_E1-2_09,Evidence,Own operations,Assumptions documented: growth paths; 4% inflation; hazard weights; IPCC heavy-rain multipliers.
+A09,analysis,PAGE,ESRS26_E1-2_10,Evidence,Own operations,Analysis dated December 2026.
+A10,analysis,PAGE,ESRS26_E1-3_01,Evidence,Own operations and value chain,Results: Rs 26 cr of EBITDA at risk in an average year and Rs 50 cr in a severe year; five adaptation levers cut the average year by nearly two-thirds.
+A11,analysis,PAGE,ESRS26_E1-3_02,Evidence,Own operations,Uncertainties stated: short supplier and delivery records; indicative thresholds; assumption-based ratings.
+A12,analysis,R11;R26,ESRS26_E1-3_03,Evidence,Own operations and value chain,Adaptation options costed: shop-floor cooling; buffer stock; second sourcing; design standard for the expansion.
+A13,analysis,R02;R12,ESRS26_E1-11_01,Input,Own operations,The analysis locates the asset at risk (single plant plus Rs 4000 cr expansion on the same site) but gives EBITDA at risk; carrying amounts must come from the fixed-asset register.
+A14,analysis,R01;R02,ESRS26_E1-11_03,Input,Own operations,All output comes from one site in the flood and humid-heat belt. Revenue at risk needs DICV finance to confirm the basis.
+A15,analysis,PAGE,ESRS26_E1-11_11,Evidence,Own operations,Loss model documented (200000 simulated years; labour-cost and output views).
+A16,analysis,PAGE,ESRS26_E1-11_12,Evidence,Own operations,Financial effects are derived from the same hazard analysis used to identify the risks.
+A17,analysis,R02;R12,ESRS26_SBM-3_02,Evidence,Own operations,Current effects: about Rs 38 cr EBITDA impact in each of 2015 and 2023; plant stopped in 3 of 13 storm seasons.
+A18,analysis,R01;R02;R06;R07;R08,ESRS26_SBM-3_03,Evidence,Own operations and value chain,28 risks rated for likelihood; impact on EBITDA and certainty.
+A19,analysis,R01;R02;R15,ESRS26_SBM-3_04,Evidence,Own operations and value chain,Anticipated effects: Rs 35 cr a year by the 2040s at FY25 size; Rs 93 cr a year carbon pass-through sensitivity.
+A20,analysis,PAGE,ESRS26_SBM-3_05,Evidence,Own operations,Time horizons used: today; 2030s; 2040s; 2050s.
+A21,analysis,PAGE,ESRS26_SBM-3_08,Evidence,Own operations and value chain,Resilience: adaptation cuts the average-year cost by nearly two-thirds; residual is to insure or accept.
+A22,analysis,PAGE,ESRS26_IRO-1_01,Evidence,Own operations and value chain,Documents a risk-identification process (financial side). It is not a double-materiality assessment: impacts on people and environment are not assessed.
+A23,analysis,PAGE,ESRS26_IRO-2_02,Evidence,Own operations and value chain,Register tags every risk E / S / G and by level (region; value chain; plant).
+A24,analysis,R05;R14,ESRS26_E3-1_01,Evidence,Own operations and value chain,Plant firkas draw under 70% of recharge but Chennai district draws 125%; Daimler Truck lists Chennai among sites affected by water shortage.
+A26,analysis,PAGE,ESRS26_E4-5_02,Evidence,Own operations,Biodiversity-sensitive areas near the plant are named (Vedanthangal and Karikili bird sanctuaries; Pallikaranai Marsh). No impact assessment.
+A27,analysis,R19;R21,ESRS26_S2-3_01,Evidence,Upstream value chain,Supplier-worker heat exposure and labour disputes in the belt are identified; no actions are documented.
+A28,analysis,R09;R11,ESRS26_S1-3_01,Evidence,Own operations,Shop-floor heat is identified as a workforce health issue with a costed cooling and work-rest response.
+A29,analysis,R20,ESRS26_S3-3_01,Evidence,Own operations,Community heat exposure around the plant is mapped. Context only: no DICV impact is established.
+A30,analysis,R22,ESRS26_S4-3_01,Evidence,Downstream value chain,Road safety and driver welfare in the customer chain are rated; not costed.
+A31,analysis,R23;R24,ESRS26_GOV-4_01,Evidence,Own operations and value chain,Supplier-data coverage and assurance readiness are assessed (45% of plants report).
+A32,analysis,R24,ESRS26_GOV-3_01,Evidence,Value chain,Identifies supplier due-diligence obligations (LkSG; CSDDD) that DICV data feeds.
+A33,analysis,R25,ESRS26_GOV-1_08,Evidence,Own operations,Board oversight of climate risk is rated as a risk; DICV's actual governance arrangements are not in the data.
+A34,analysis,R26;R23,ESRS26_G1-2_01,Evidence,Upstream value chain,Supplier concentration in one flood zone and supplier data quality bear on supplier-relationship management.
+A35,analysis,R15,ESRS26_E1-10_01,Evidence,Value chain,Carbon price sensitivity is modelled for suppliers (Indian CCTS). DICV applying an internal carbon price is not evidenced.
+A36,analysis,PAGE,ESRS26_BP-1_03,Evidence,Value chain,Analysis covers upstream (460 supplier plants) and downstream (deliveries by state; ports).
+M90,metric,FN01,ESRS26_E1-11_03,Partial,Own operations (single site),All DICV output comes from the one Oragadam site in the flood and humid-heat belt (V4 Climate risk deep-dive). Total revenue is therefore the upper bound of revenue at material physical risk. DICV finance must confirm which revenue is not exposed.
+M91,metric,FN02,ESRS26_E1-11_01,Partial,Own operations (single site),Gross cumulative investment at the Oragadam site as a proxy. It is not a carrying amount before adaptation. The asset register by building is needed to give the carrying amount.
+M92,metric,FN20,ESRS26_SBM-3_07,Partial,Own operations,Modelled expected EBITDA loss from climate and weather in an average year at FY25 size. A quantified financial effect from the DICV analysis; an estimate; not an accounting amount.
+M93,metric,FN21,ESRS26_SBM-3_07,Partial,Own operations,Modelled EBITDA loss in a 1-in-20 year at FY25 size.
+M94,metric,FN10,ESRS26_S1-5_01,Partial,Entity (DICV),Head count at 31 March 2024 from public filing data. DICV also states more than 4000 people work at Oragadam counting direct and indirect staff. A current head count is needed from HR.
+M95,metric,FN30,ESRS26_E3-4_01,Evidence,Own operations,Water need estimated from the group intensity per vehicle. It is a proxy not a meter reading. DICV states it draws no external water for manufacturing and recycles all its water.
+M96,metric,FN31,ESRS26_E3-4_04,Partial,Own operations,Zero liquid discharge is a company statement. A metered discharge volume is not published.
+M97,metric,FN32,ESRS26_E3-4_06,Partial,Own operations,Pond capacity of more than 60000 kilolitres. The volume stored at the reporting date is needed.
+M98,metric,GH51,ESRS26_E1-5_02,Partial,Own operations,The year-on-year change in Scope 1+2 (market-based) split by source: purchased power Scope 2 and the four Scope 1 sources. Attribution to specific actions is DICV's to make.
+M99,metric,FN40,ESRS26_E1-5_02,Partial,Own operations,DICV states the renewable power switch avoids about 22970 tCO2e a year. Taken as the action-linked reduction for purchased power.
+M100,metric,WS05,ESRS26_E5-5_06,Direct,Own operations,"Hazardous plus non-hazardous waste from the V3 files, every month January 2024 to September 2026. Replaces the hazardous-only floor."
+M101,metric,WS09,ESRS26_E5-5_07,Derived,Own operations,"Share of tonnes whose stream has a reuse, recycling or recovery route. The route is by stream from the tracking sheets, not by month, and covers 2026 by assumption."
+M102,metric,WS12,ESRS26_E5-5_08,Derived,Own operations,"Share of tonnes directed to disposal. No landfill or incineration route is recorded, so it reads zero."
+M103,metric,WS13,ESRS26_E5-5_09,Derived,Own operations,Share of tonnes with no route on record. Every stream has one.
+M104,metric,WS03,ESRS26_E5-5_05,Evidence,Own operations,Sixteen non-hazardous streams with monthly tonnes support the waste-stream description.
+M105,metric,WA01,ESRS26_E3-4_03,Direct,Own operations,"Metered monthly kilolitres by source: pond water, SIPCOT treated water, DWRO permeate and groundwater. Duplicate-flagged rows are excluded."
+M106,metric,WA04,ESRS26_E3-4_01,Derived,Own operations,Withdrawal minus discharge. Discharge is taken as zero because DICV states zero liquid discharge; no discharge meter is held.
+M107,metric,WA03,ESRS26_E3-4_05,Direct,Own operations,"Treated effluent reused on site: sewage treatment, truck and bus plant treatment, and effluent-plant RO reject and permeate."
+M108,metric,WA04,ESRS26_E3-4_02,Partial,Own operations,"Total consumption (313,861 m3) is counted as consumption in water-stressed areas, because Oragadam is in the Chennai region, which WRI Aqueduct rates extremely high for baseline water stress. This is an assumption: the Water Stress Status cells in the withdrawal file are blank, and the exact site location still needs a check on the Aqueduct atlas."
+M109,metric,SO01,ESRS26_S1-5_01,Direct,Own operations,"Male plus female employees in the India workforce, 2024, from the consolidated social sheet."
+M110,metric,SO03,ESRS26_S1-8_02,Partial,Own operations,"Women in senior management (L4 and above), 2024. ESRS asks for top management; the DICV band is a wider senior management group."
+M111,metric,SO06,ESRS26_S1-12_02,Derived,Own operations,Total technical and non-technical training hours divided by head count. The sheet gives total hours by gender; the average is worked out here.
+M112,metric,SO07,ESRS26_S1-13_05,Partial,Own operations,"Total injury frequency rate, December 2024 cumulative. ESRS asks for recordable accidents per million hours; the unit and definition are assumed to match and need confirming."
+M113,metric,GO02,ESRS26_G1-2_06,Partial,Own operations,Share of functions at risk covered by training programmes. ESRS asks for a description of the training given; the coverage figure is held and the description is not.
+M114,metric,GO01,ESRS26_G1-2_06,Partial,Own operations,Mandatory compliance training participation in 2024. The ESRS datapoint is narrative; this is the participation figure behind it.
+M115,metric,GH22,ESRS26_E1-8_05,Partial,Upstream value chain,"Scope 3 category 4 only (inbound road), three months of 2026 from the client calculation."

@@ -1,0 +1,13 @@
+import os, json
+_P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'parts')
+_rd = lambda n: open(os.path.join(_P, n), encoding='utf-8').read()
+STCD = {k: [c, '#FFFFFF' if lum(c) < .2 else INK] for k, c in STS}
+MCD = {MK_[k]: [c, '#FFFFFF' if lum(c) < .2 else INK] for k, c in MTS}
+JS = JS.replace("const dps=$$('.dp');", "const STC=" + json.dumps(STCD) + ",MC=" + json.dumps(MCD) + ";const dps=$$('.dp');")
+for blk in _rd('js_patches.txt').split('\n=====\n'):
+    old, new = blk.strip('\n').split('\n-----\n')
+    assert old in JS, 'js patch not found: ' + old[:60]
+    JS = JS.replace(old, new)
+JS = JS.replace('// reveal + count-up', _rd('newjs.js') + '\n// reveal + count-up', 1)
+JS = JS.replace('__FXL__', json.dumps([x.replace('&shy;', '') for x in FL])).replace('__RD__', json.dumps(RD, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+HEAD2 = _rd('head2.css')

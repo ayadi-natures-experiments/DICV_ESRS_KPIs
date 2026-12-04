@@ -1,0 +1,8 @@
+SEVC = {'High': RED, 'Medium': AMB, 'Low': SKY}
+fl = '<table><thead><tr><th>SEVERITY</th><th>WHERE</th><th>ISSUE</th><th>DETAIL</th></tr></thead><tbody>' + ''.join(
+    f"<tr data-sev='{r['severity']}' style='--sc:{SEVC[r['severity']]}'><td><span class='pill sev-{r['severity']}'>{r['severity'].upper()}</span></td><td class='id'>{E(r['area'].upper())}<br>{E(r['sheet'])}</td><td><b>{E(r['issue'])}</b></td><td>{E(r['detail'])}</td></tr>" for r in flags) + '</tbody></table>'
+sevn = collections.Counter(r['severity'] for r in flags)
+dq_tiles = '<div class="stats tiles">' + ''.join(f'<div class="stat" style="--c:{SEVC[k]}"><div class="n" data-n="{sevn[k]}">{sevn[k]}</div><div class="k">{k.upper()} SEVERITY</div></div>' for k in ('High', 'Medium', 'Low')) + '</div>'
+pn = collections.Counter(r['pillar'] for r in risks)
+rk_tiles = '<div class="stats tiles">' + ''.join(f'<div class="stat" style="--c:{c}"><div class="n" data-n="{n}">{n}</div><div class="k">{k}</div></div>' for n, k, c in [(len(risks), 'RISKS IN THE REGISTER', NAVY), (pn['E'], 'ENVIRONMENTAL', MINT7), (pn['S'], 'SOCIAL', VIO), (pn['G'], 'GOVERNANCE', SKY), (f"{max(float(r['score']) for r in risks):g}", 'HIGHEST SCORE', SIG)]) + '</div>'
+rk_chips = '<div class="sw" id="rkf"><span class="swl">PILLAR</span><button class="pillb on" data-k="">ALL</button><button class="pillb" data-k="E">ENVIRONMENTAL</button><button class="pillb" data-k="S">SOCIAL</button><button class="pillb" data-k="G">GOVERNANCE</button></div>'

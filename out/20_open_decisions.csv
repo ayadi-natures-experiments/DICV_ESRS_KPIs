@@ -1,0 +1,7 @@
+﻿no,decision_needed,what_it_affects_and_why
+1,Water and community scope,"The group puts E3 and S3 below its threshold; the DICV register has water risks (R05, R14) and a community risk (R20). 31 datapoints turn on this call."
+2,Grid electricity after March 2024,"The data shows none from April 2024, while the exposure analysis dates the switch to February 2025. Scope 2 market-based and the renewable share depend on which is right."
+3,Certificates for purchased renewables,"No certificate number sits on any of the 111 purchase rows, so market-based Scope 2 of zero cannot be evidenced yet."
+4,Reporting period,"The headline uses calendar 2025. If DICV reports April to March, the financial-year figures become the headline. The toggle in the header switches every figure."
+5,Review the mapping rules,Which DICV figure answers which datapoint is set in 87 mapping rules and 28 risk rules. They are a judgement and need an owner’s sign-off.
+6,Data not yet supplied,"Metered water, non-hazardous waste, workforce breakdown, governance and targets. Revenue, assets and head count need DICV finance and HR to replace the public figures."

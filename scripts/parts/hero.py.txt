@@ -1,0 +1,17 @@
+ACC = {'01': (AMB, '#FDF1DE', INK), '02': (ROSE, '#FDEBE3', INK), '03': (MINT7, '#E4F7EF', INK), '04': (SKY, '#E6F1F6', INK), '05': (SIG, OW, '#FFFFFF'), '06': (VIO, '#ECE7F8', INK), '07': (NAVY, '#E9EEF2', '#FFFFFF'), '08': (RED, '#FBE4E3', '#FFFFFF')}
+SC = [SIG, ROSE, PLUM, AMB, SKY, WASTE]
+HB = ''.join(f'<div class="hb" style="flex:{cnt(k)};background:{c};color:{"#FFFFFF" if lum(c) < .2 else INK}" data-tip="{E(k.upper())}|{cnt(k)} of 359 datapoints"><span>{cnt(k) if cnt(k) > 17 else ""}</span></div>' for k, c in STS)
+STRIPE = '<div class="stripe">' + ''.join(f'<i style="background:{ACC[k][0]}"></i>' for k in ACC) + '</div>'
+HERO = f'''<header class="hero">{STRIPE}<div class="top ov"><span>DICV · ORAGADAM · DI001</span><span>ESRS CROSSMAP V158</span><span>3 December 2026</span></div>
+<h1>Multi-Framework Map<span>What the Data Fills</span></h1>
+<p class="lead">The DICV files put a number on <b class="sig">{num}</b> of the <b>359</b> ESRS datapoints: energy, greenhouse gases and hazardous waste. Another <b>{cnt('Narrative evidence')}</b> have written evidence from the exposure analysis. The remaining <b>{cnt('No DICV data')}</b> have nothing behind them in the files supplied. Every chart below is one of the datapoints that does have a value.</p>
+<div class="hbw"><div class="ft">All 359 ESRS datapoints by what the DICV files hold</div><div class="hbar">{HB}</div>{legend([(c, t) for t, c in STS])}</div>
+<div class="stats">{''.join(f'<div class="stat" style="--c:{c}"><div class="n" data-n="{n}">{n}</div><div class="k">{k}</div></div>' for (n, k), c in zip(stats, SC))}</div></header>'''
+n_rev = sum(1 for r in cov if r['materiality'].startswith('Review'))
+NEXT = [('Water and community scope', f'The group puts E3 and S3 below its threshold; the DICV register has water risks (R05, R14) and a community risk (R20). {n_rev} datapoints turn on this call.'),
+        ('Grid electricity after March 2024', 'The data shows none from April 2024, while the exposure analysis dates the switch to February 2025. Scope 2 market-based and the renewable share depend on which is right.'),
+        ('Certificates for purchased renewables', 'No certificate number sits on any of the 111 purchase rows, so market-based Scope 2 of zero cannot be evidenced yet.'),
+        ('Reporting period', 'The headline uses calendar 2025. If DICV reports April to March, the financial-year figures become the headline.'),
+        ('Review the mapping rules', 'Which DICV figure answers which datapoint is set in 61 metric rules and 28 risk rules. They are a judgement and need an owner’s sign-off.'),
+        ('Data not yet supplied', 'Water, non-hazardous waste, workforce, governance and targets. Each unlocks datapoints that are empty today.')]
+CLOSE = '<section class="dark" style="--acc:#DF5900;--tint:#222222;--tc:#FFFFFF"><div class="sh"><span class="tag">09</span><span class="lbl">OPEN DECISIONS</span></div><h2>Six Calls That Move the Numbers</h2><p class="sub">Each one changes what the map can report. None is a data-engine fault.</p><div class="next">' + ''.join(f'<div class="nx"><span class="nn">{i+1:02d}</span><h4>{E(t)}</h4><p>{E(d)}</p></div>' for i, (t, d) in enumerate(NEXT)) + '</div></section>'

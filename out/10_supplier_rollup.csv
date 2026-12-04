@@ -1,0 +1,461 @@
+﻿supplier_code,supplier,location_label,pincode,reports_energy,sheets_reported,sheets,months_2024,grid_mwh_2024,renewable_mwh_2024,nonrenewable_ppa_mwh_2024,renewable_share_pct_2024,scope1_recorded_t_2024,scope1_screened_t_2024,scope2_t_2024,scope12_screened_t_2024,screening_applied,row_status
+15119076,STONERIDGE ASIA PACIFIC,15119076 Stoneridge Asia Pacific,215001,Yes,2,Grid electricity; Mobile fuel,12,4585.3,0,0,0.0,13.7,13.7,0.0,13.7,No,approved:24
+15312036,QUANXING MACHINING,15312036 Quanxing Machining,311800,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15438575,Tenneco Port,15438575 Tenneco Port,6001,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15448764,Guru Nanak Auto Enterprises Ltd.,15448764 Guru Nanak Auto Enterprises Ltd,144632,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,21116.7,441.6,0,2.0,2649.5,2649.5,15091.6,17741.1,No,approved:60; saved:3
+15600583,VARROC POLYMERS LIMITED,15600583 Varroc Polymers Limited,603204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15600619,MICRO-TECH C.N.C PRIVATE LIMITED (UNIT-III),15600619 Micro Tech C N C Private Limited Unit Iii,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15601906,Mahle Engine Components India Pvt Ltd,15601906 Mahle Engine Components India Pvt Ltd,454775,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15602418,Sundaram Fasteners Limited,15602418 Sundaram Fasteners Limited,605110,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15602650,MERCURY FTTTTNGS (P) LTD,15602650 Mercury Fttttngs P Ltd,600058,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15603473,R G BRONZE MFG COMPANY PVT LTD,15603473 R G Bronze Mfg Company Pvt Ltd,600098,Yes,4,Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,3980.4,0,0,0.0,202.3,202.3,2839.5,3041.8,No,approved:48
+15604151,JK TYRE & INDUSTRIES LTD,15604151 Jk Tyre and Industries Ltd,602105,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,25175.7,69567.7,0,73.4,42692.2,42692.2,18126.5,60818.7,No,approved:120
+15604506,WIPRO ENTERPRISES PVT LIMITED,15604506 Wipro Enterprises Pvt Limited,411026,Yes,2,Grid electricity; Stationary fuel,12,2518.8,0,0,0.0,104.2,104.2,1799.7,1903.9,No,approved:24
+15604551,KB AUTOTECH INDIA PVT LTD,15604551 Kb Autotech India Pvt Ltd,602108,Yes,2,Grid electricity; Stationary fuel,12,94.1,0,0,0.0,8.0,8.0,67.2,75.2,No,approved:24
+15605158,BHULLAR INDUSTRIES,15605158 Bhullar Industries,121003,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605220,PINNACLE INDUSTRIES LIMITED,15605220 Pinnacle Industries Limited,454775,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605242,Valeo Motherson Thermal Commercial Vehicles India Ltd.,15605242 Valeo Motherson Thermal Commercial Vehicles India Ltd,201305,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605275,BOHRA RUBBER PRIVATE LIMITED,15605275 Bohra Rubber Private Limited,121004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605329,ROHIT PRESSCOMP PVT LTD,15605329 Rohit Presscomp Pvt Ltd,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605330,CHENNAI POLYPACK PRIVATE LTD,15605330 Chennai Polypack Private Ltd,600044,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605565,EBERSPAECHER SUETRAK BUS CLIMA TE CONTROL SYSTEMS(I) PVT LTD,15605565 Eberspaecher Suetrak Bus Clima Te Control Systems I Pvt Ltd,560067,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605736,HK PLUS ISA LTD,15605736 Hk Plus Isa Ltd,999077,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605846,J.K.Fenner (India) Limited,15605846 JK Fenner India Pvt Ltd,624021,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605863,SIKA INDIA PRIVATE LIMITED,15605863 Sika India Private Limited,421302,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15605901,TOOL HOLDERS PRIVATE LIMITED,15605901 Tool Holders Private Limited,590014,Yes,2,Grid electricity; Stationary fuel,12,275.1,0,0,0.0,4.9,4.9,196.5,201.4,No,approved:20
+15606120,VISION INDIA,15606120 Vision India,560114,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15606122,PACOLINE INDUSTRIES PRIVATE LIMITED,15606122 Pacoline Industries Private Limited,411013,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15606123,RENUGA INDUSTRIES,15606123 Renuga Industries,600058,Yes,3,Auxiliary gases; Grid electricity; Water-heating fuel,12,257.9,0,0,0.0,7.7,7.7,184.2,191.9,No,approved:48
+15606124,ALMIGHTY AUTO ANCILLARY PVT LTD,15606124 Almighty Auto Ancillary Pvt Ltd,421312,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15606149,JINDAL ALUMINIUM LIMITED,15606149 Jindal Aluminium Limited,15606149,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15606213,KUSAUTO INDIA PRIVATE LIMITED,15606213 Kusauto India Private Limited,602106,Yes,4,Auxiliary gases; Grid electricity; Mobile fuel; Stationary fuel,12,1974.1,0,0,0.0,78.5,78.5,1410.7,1489.2,No,approved:66; saved:18
+15606466,PRAKASH TECHNO PLAST INDIA PRIVATE LIMITED,15606466 Prakash Techno Plast India Private Limited,635126,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15606716,HELLA INDIA AUTOMOTIVE PVT LTD,15606716 Hella India Automotive Pvt Ltd,122005,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,3039.2,659.4,0,17.8,61.9,61.9,2167.8,2229.7,No,approved:34; saved:1
+15607139,TALBROS MARUGO RUBBER PVT LTD,15607139 Talbros Marugo Rubber Pvt Ltd,122050,Yes,2,Grid electricity; Stationary fuel,12,5058.5,0,0,0.0,72.5,72.5,3613.0,3685.4,No,approved:24
+15607401,JAMNA AUTO INDUSTRIES LIMITED,15607401 Jamna Auto Industries Limited,635114,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,5293.1,571.1,0,9.7,3122.8,3122.8,3786.0,6908.7,No,approved:84
+15607583,"STUMPP, SCHUELE & SOMAPPA SPRINGS PRIVATE LIMITED","15607583 Stumpp, Schuele & Somappa Springs Private Limited",560099,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,11403.6,1034.4,0,8.3,258.4,258.4,8141.0,8399.3,No,approved:57
+15609728,EGWOOD BOARDS & PANELS PVT LTD,15609728 Egwood Boards and Panels Pvt Ltd,500039,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15619180,FIEM INDUSTRIES LIMITED,15619180 Fiem Industries Limited,131028,Yes,2,Captive power fuel; Grid electricity,12,13264.8,0,0,0.0,416.8,416.8,9465.1,9881.9,No,approved:24
+15626749,Automation Controls,15626749 Automation Controls,440012,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15638605,MRF Limited,15638605 Mrf Limited,602107,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,422882.5,122255.6,0,22.4,256798.1,256798.1,302429.6,559227.7,No,approved:96
+15645660,CIE AUTOMOTIVE INDIA LIMITED,15645660 Cie Automotive India Limited,410506,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,31046.3,49855.9,0,61.6,1081.2,1081.2,22162.7,23243.9,No,approved:72
+15645909,Sundaram Fasteners Limited,15645909 Sundram Fastners Ltd,600050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659716,AAM INDIA MANUFACTURING CORPORATION PRIVATE LIMITED,15659716 Aam India Manufacturing Corporation Private Limited,414301,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659721,AMARA RAJA ENERGY & MOBILITY LIMITED,15659721 Amara Raja Energy and Mobility Limited,517520,Yes,4,Auxiliary gases; Captive renewable; Grid electricity; Stationary fuel,9,241040.8,80899.8,0,25.1,710076.8,1333.0,171139.0,172472.0,Yes,approved:60
+15659726,ASAHI INDIA GLASS LTD,15659726 Asahi India Glass Ltd,602105,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,1044.8,74182.7,0,98.6,551.7,551.7,759.6,1311.2,No,approved:60; saved:3
+15659727,AUTO CLUTCHES,15659727 Auto Clutches,577204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659730,AUTOTECH INDUSTRIES INDIA PRIVATE LTD,15659730 Autotech Industries India Private Ltd,600058,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659731,AVTEC LIMITED,15659731 Avtec Limited,454774,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659732,AXLES INDIA LIMITED,15659732 Axles India Limited,602105,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,9453.5,6208.0,0,39.6,30.6,30.6,6768.2,6798.8,No,approved:36
+15659733,BHARAT FORGE LTD,15659733 Bharat Forge Ltd,411036,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,73635.1,38712.2,0,34.5,56989.9,56989.9,52597.6,109587.5,No,approved:82
+15659735,BHAVANI INDUSTRIES INDIA LLP,15659735 Bhavani Industries India Llp,360003,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659738,BorgWarner Cooling Systems (I) PRIVATE LIMITED,15659738 Borgwarner Cooling Systems I Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659739-1,"BOSCH LIMITED, BOSCH LIMITED",15659739-1 Bosch Ltd Bidadi,562109,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,0.0,43152.3,0,100.0,936.8,936.8,0.0,936.8,No,approved:84
+15659739-2,"BOSCH LIMITED, BOSCH LIMITED",15659739-2 Bosch Ltd Naganthaputa,560100,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,0.0,22747.2,0,100.0,257.0,257.0,0.0,257.0,No,approved:72
+15659739-3,"BOSCH LIMITED, BOSCH LIMITED",15659739-3 Bosch Ltd Nashik,422007,Yes,7,Auxiliary gases; Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel; Water-heating fuel,12,59166.8,15556.4,0,20.8,94.7,94.7,42242.0,42336.7,No,approved:108
+15659739-4,"BOSCH LIMITED, BOSCH LIMITED",15659739-4 Bosch Ltd Gangaikondan,627352,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659740,BRAKES INDIA PRIVATE LIMITED,Padi Plant,600050,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,3916.6,17156.6,0,81.4,1479.6,1479.6,2809.9,4289.5,No,approved:108
+15659741,CAPARO ENGG INDIA PVT LTD (FORGING DIVISION),15659741 Caparo Engineering India Limited,454775,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659743,CAPARO ENGG INDIA PVT LTD (FORGING DIVISION),15659743 Caparo Engg India Pvt Ltd Forging Division,602106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659745,RAJSRIYA AUTOMOTIVE INDUSTRIES PRIVATE LIMITED,15659745 Rajsriya Automotive Industries Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659748,CRAFTSMAN AUTOMATION LIMITED,15659748 Craftsman Automation Limited,641407,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659749,DONALDSON INDIA FILTER SYSTEMS PVT LTD,15659749 Donaldson India Filter System Pvt Ltd,122001,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2072.7,56.0,0,2.6,325.9,325.9,1479.4,1805.3,No,approved:48
+15659753,EL FORGE LTD,15659753 El Forge Ltd,603204,Yes,1,Stationary fuel,12,0,0,0,,784.6,784.6,0.0,784.6,No,approved:12
+15659756,G S AUTO INTERNATIONAL LIMITED,15659756 G S Auto International Limited,141010,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659758,GABRIEL INDIA LTD,15659758 Gabriel India Ltd,455001,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2563.0,512.9,0,16.7,523.7,523.7,1831.0,2354.7,No,approved:48
+15659759,GATES UNITTA INDIA COMPANY PVT LTD,15659759 Gates Unitta India Company Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659760,GNA AXLES LIMITED,15659760 Gna Axles Limited,146001,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,71546.9,1043.4,0,1.4,514.3,514.3,51097.9,51612.2,No,approved:49
+15659762,HMA Industries Pvt Ltd,15659762 Hma Industries Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659763,HALDEX ANAND INDIA PRIVATE LIMITED,15659763 Haldex Anand India Private Limited,422010,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2379.8,312.8,0,11.6,5.4,5.4,1700.5,1705.9,No,approved:29
+15659768,HENKEL ANAND INDIA PRIVATE LIMITED,15659768 Henkel Anand India Private Limited,602105,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,256.5,1376.6,0,84.3,20.4,20.4,183.3,203.7,No,approved:44
+15659769,"HI TECH ARAI PRIVATE LIMITED, HI-TECH ARAI PVT LTD",15659769 HI Tech Arai Pvt Ltd,625002,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2412.4,1399.3,0,36.7,39.6,39.6,1727.3,1766.9,No,approved:34
+15659770,THE HI-TECH GEARS LTD,15659770 The Hi-Tech Gears Ltd,301019,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659773,IFB AUTOMOTIVE PIRIVATE LIMITED,15659773 Ifb Automotive Pirivate Limited,560067,Yes,5,Auxiliary gases; Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,641.4,3819.4,0,85.6,110.5,110.5,459.4,569.9,No,approved:60
+15659774,IMPERIAL AUTO INDUSTRIES LIMITED,15659774 Imperial Auto Industries Limited,121001,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659776,INDIA JAPAN LIGHTING PVT LTD,15659776 India Japan Lighting Pvt Ltd,600124,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,4703.1,15339.7,0,76.5,668.2,668.2,3389.3,4057.5,No,approved:72
+15659777,SFS GROUP INDIA PVT. LTD.,15659777 Sfs Group India Pvt Ltd,412115,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659778,INDO SHELL CAST PRIVATE LIMITED,15659778 Indo Shell Cast Private Limited,641021,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659779,INDUSTRIAL ENGINEERING SYNDICATE,15659779 Industrial Engineering Syndicate,401208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659781,JAMNA AUTO INDUSTRIES LIMITED,15659781 Jamna Auto Industries Ltd,603204,Yes,2,Grid electricity; Stationary fuel,12,12587.9,0,0,0.0,809.5,809.5,9000.9,9810.4,No,approved:41
+15659786,JCBL MARREL TIPPERS PVT LTD,15659786 Jcbl Marrel Tippers Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659790,KAILASH VAHN PRIVATE LIMITEDD,15659790 Kailash Vahn Private Limited,562107,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659792,KALYANI MAXION WHEELS PVT LTD,15659792 Kalyani Maxion Wheels Pvt Ltd,410501,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,6585.7,16292.0,0,71.2,2288.5,2288.5,4707.4,6996.0,No,approved:48
+15659794,Rane Engine Valve Limited,15659794 Rane Engine Valve Limited,572168,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659800,KNORR BREMSE SYSTEMS FOR COMMERCIAL VEHICLES INDIA PVT LTD,15659800 Knorr Bremse Systems For Commercial Vehicles India Pvt Ltd,411057,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,2756.5,1515.9,0,35.5,73.8,73.8,1968.0,2041.8,No,saved:69
+15659804,LUCAS TVS,15659804 Lucas Tvs,600050,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,10123.0,20338.8,0,66.8,956.2,956.2,7246.5,8202.6,No,approved:59
+15659805,Schaeffler India Limited,15659805 Schaeffler India Limited,635109,Yes,4,Grid electricity; PPA non-renewable; PPA renewable; Stationary fuel,12,4221.1,18134.3,13913.2,50.0,303.4,303.4,12951.6,13255.1,No,approved:48; saved:36
+15659807,LUMAX INDUSTRIES LIMITED,15659807 Lumax Industries Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659808,LUMAX MANNOH ALLIED TECHNOLOGIES LTD,15659808 Lumax Mannoh Allied Technologies Ltd,122050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659809,MADRAS ENGINEERING INDUSTRIES Pvt Ltd,15659809 Madras Engineering Industries Pvt Ltd,600058,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659812,MARELLI SKH EXHAUST SYSTEMS PRIVATE LIMITED,15659812 Marelli Skh Exhaust Systems Private Limited,412208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659813,MAHABAL METALS PRIVATE LIMITED,15659813 Mahabal Metals Private Limited,416410,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659814,CIE AUTOMOTIVE INDIA LIMITED,15659814 Cie Automotive India Limited,410501,Yes,5,Auxiliary gases; Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,20042.1,39191.0,0,66.2,27.5,27.5,14321.9,14349.4,No,approved:60
+15659819,MARQUARDT INDIA PVT LTD,15659819 Marquardt India Pvt Ltd,410507,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659821,VOSS AUTOMOTIVE INDIA PRIVATE LIMITED,15659821 Voss Automotive India Private Limited,412115,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,1829.4,528.7,0,22.4,4.8,4.8,1306.7,1311.6,No,approved:36
+15659823,UNO Minda Limited (Lighting Division),15659823 Uno Minda Ltd Acoustic Division,123501,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2529.0,26.2,0,1.0,34.1,34.1,1804.4,1838.5,No,approved:34
+15659826,UNO MINDARIKA PRIVATE LIMITED,15659826 Uno Mindarika Private Limited,122004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659827,MM FORGINGS LTD,15659827 Mm Forgings Ltd,600032,Yes,5,Grid electricity; Mobile fuel; PPA non-renewable; PPA renewable; Stationary fuel,12,64875.7,29887.1,6685.9,29.5,2124.3,2124.3,51324.0,53448.3,No,approved:120
+15659828,MODINE THERMAL SYSTEMS PVT LTD,15659828 Modine Thermal Systems Pvt Ltd,602106,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,2019.6,3898.2,0,65.9,1575.7,1575.7,1448.1,3023.9,No,approved:48
+15659829,Motherson Automotive Technologies&Engineering Unit1,15659829 Motherson Automotive Technologies and Engineering,680689,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,7593.5,15894.4,0,67.7,509.4,509.4,5487.5,5997.0,No,approved:68
+15659832,MRP AUTORUB PRIVATE LIMITED,15659832 Mrp Autorub Private Limited,602003,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659835,MYUNGHWA AUTOMOTIVE INDIA PVT LTD,15659835 Myunghwa Automotive India Pvt Ltd,631560,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659836,NATESAN PRECISION COMPONENTS PRIVATE LIM,15659836 Natesan Precision Components Private Limited,603204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659837,NATESAN SYNCHROCONES PRIVATE LIMITED,15659837 Natesan Synchrocones Private Limited,603202,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659839,NELCAST LIMITED,15659839 Nelcast Limited,516360,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659843,OEN INDIA LIMITED,15659843 Oen India Limited,682019,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659844,PARACOAT PRODUCTS LIMITED,15659844 Paracoat Products Limited,635126,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,995.1,0,0,0.0,637.1,637.1,711.1,1348.2,No,approved:36
+15659845,PARKER HANNIFIN INDIA PVT LTD,15659845 Parker Hannifin India Pvt Ltd,603002,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,2840.7,0,0,0.0,65.2,65.2,2028.1,2093.4,No,approved:48
+15659848,Polybond India Private Limited,15659848 Polybond India Pvt Ltd,412105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659850,POLYHOSE INDIA PRIVATE LIMITED,15659850 Polyhose India Private Limited,603202,Yes,4,Grid electricity; PPA renewable; Stationary fuel; Water-heating fuel,12,581.6,422.9,0,42.1,49.1,49.1,415.7,464.8,No,approved:48
+15659851,POONA SHIMS PRIVATE LIMITED,15659851 Poona Shims Private Limited,412106,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,6281.9,366.1,0,5.5,333.8,333.8,4486.1,4819.9,No,approved:48
+15659853,PRICOL LIMITED,15659853 Pricol Limited,641019,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,1324.5,5702.5,0,81.2,189.3,189.3,952.2,1141.5,No,approved:67
+15659855,QH TALBROS PRIVATE LIMITED,15659855 QH Talbros Ltd,122016,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659856,RANE (MADRAS) LIMITED,15659856 Rane Madras Ltd,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659857,RANE STEERING SYSTEMS PVT. LTD.,15659857 Rane Steering Systems Pvt. Ltd.,603202,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,1586.7,1184.0,0,42.7,41.0,41.0,1135.4,1176.4,No,approved:48
+15659859,ZF RANE AUTOMOTIVE INDIA PRIVATE LIMITED,15659859 ZF Rane Automotive India Private Limited,603204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659864,ROSE ENGINEERED PRODUCTS INDIA PRIVATE LIMITED.,15659864 Rose Engineered Products India Private Limited,422112,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659867,SATRAC ENGINEERING PVT LTD,15659867 Satrac Engineering Pvt Ltd,562132,Yes,2,Grid electricity; Stationary fuel,12,3090.0,0,0,0.0,25.4,25.4,2207.3,2232.7,No,approved:24
+15659872,SHRINIWAS ENGINEERING AUTO COMPONENTS PRIVATE LIMITED,15659872 Shriniwas Engineering Auto Components Private Limited,410507,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659873,SHRIRAM PISTONS & RINGS LTD,15659873 Shriram Pistons & Rings Ltd,201003,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,75231.0,329.5,0,0.4,1931.7,1931.7,53695.6,55627.3,No,approved:71
+15659874,VIBRACOUSTIC INDIA PRIVATE LIMITED,15659874 Vibracoustic India Private Limited,140101,Yes,3,Captive renewable; Grid electricity; Stationary fuel,3,2724.2,263.5,0,8.8,45.7,45.7,1934.2,1979.9,No,approved:9
+15659877,SONA BLW PRECISION FORGINGS LTD,15659877 Sona Blw Precision Forgings Ltd,122004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659878,SAC ENGINE COMPONENTS PVT LTD.,15659878 SAC Engine Components Pvt Ltd,600050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659879,DANA ANAND INDIA PRIVATE LIMITED,15659879 Dana Anand India Private Limited,415004,Yes,4,Captive renewable; Grid electricity; Stationary fuel; Water-heating fuel,12,1061.8,336.5,0,24.1,15.0,15.0,759.0,774.0,No,approved:44
+15659880,SPM AUTOCOMP SYSTEMS PVT. LTD.,15659880 Spm Autocomp Systems Pvt Ltd,412220,Yes,3,Auxiliary gases; Grid electricity; Stationary fuel,12,25318.3,0,0,0.0,97.9,97.9,18092.0,18189.9,No,approved:60
+15659881,SGI AUTOMOTIVE PVT LTD,15659881 Sgi Automotive Pvt Ltd,600098,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,698.9,0,0,0.0,100.8,100.8,499.2,600.0,No,approved:60
+15659887,SUNDARAM AUTO COMPONENTS LTD,15659887 Sundaram Auto Components Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659888,MEGA RUBBER TECHNOLOGIES PVT. LTD.,15659888 Mega Rubber Technologies Pvt Ltd,635114,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659890,Sundaram Fasteners Limited,15659890 Sundaram Fasteners Ltd,600077,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659891,Sundaram Fasteners Limited,15659891 Sundaram Fasteners Ltd,601201,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659898,TATA AUTOCOMP HENDRICKSON SUSPENSIONS PRIVATE LIMITED,15659898 Tata Autocomp Hendrickson Suspensions Private Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659899,Joyson Anand Abhishek Safety Systems Private Limited,15659899 Joyson Anand Abhishek Safety Systems Private Limited,603003,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,3141.3,0,0,0.0,123.2,123.2,2244.0,2367.2,No,approved:36
+15659900,TALBROS AUTOMOTIVE COMPONENTS LIMITED,15659900 Talbros Automotive Components Limited,121001,Yes,4,Auxiliary gases; Grid electricity; Mobile fuel; Stationary fuel,12,7130.8,0,0,0.0,667.6,667.6,5089.5,5757.1,No,approved:60
+15659903,TURBO ENERGY PRIVATE LIMITED,15659903 Turbo Energy Private Limited,632505,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,6187.5,11628.5,0,65.3,599.8,599.8,4435.9,5035.7,No,approved:72
+15659905,UFI FILTERS INDIA PVT. LIMITED,15659905 Ufi Filters India Pvt Limited,123501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659906,Federal-Mogul Anand Sealings India Limited,15659906 Federal Mogul Anand Sealings India Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15659908,ZF INDIA PRIVATE LIMITED,15659908 ZF Commercial Vehicle Control System India Limited,600058,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,930.4,10788.4,0,92.1,85.6,85.6,670.0,755.6,No,approved:70
+15659910,Wheels India Ltd,15659910 Wheels India Limited,600066,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,21327.7,29270.2,0,57.8,335.2,335.2,15314.6,15649.8,No,approved:48
+15659913,YAZAKI INDIA PRIVATE LIMITED,15659913 Yazaki India Private Limited,603209,Yes,2,Grid electricity; Stationary fuel,12,2715.6,0,0,0.0,22.6,22.6,1939.3,1961.9,No,approved:24
+15659915,ZF STEERING GEAR (INDIA) LTD,15659915 Zf Steering Gear India Ltd,412216,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,15387.0,12206.3,0,44.2,729.0,729.0,10986.6,11715.6,No,approved:54
+15660519,AUMOVIO Components Malaysia,15660519 Aumovio Components Malaysia,13600,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,10249.2,348.7,0,3.3,17.0,17.0,0.0,17.0,No,approved:50; saved:72
+15660547,JOST INDIA AUTOCOMPONENT PVT LTD,15660547 Jost India Autocomponent Pvt Ltd,832108,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660548,LS AUTOMOTIVE INDIA PRIVATE LIMITED,15660548 Ls Automotive India Private Limited,631210,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660551,OMP INDIA PVT LTD,15660551 Omp India Pvt Ltd,121102,Yes,2,Grid electricity; Stationary fuel,12,5355.0,0,0,0.0,385.8,385.8,3822.6,4208.4,No,approved:24
+15660552,DECCAN HYDRAULICS PRIVATE LIMITED,15660552 Deccan Hydraulics Private Limited,563114,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660553,RSB TRANSMISSIONS ( I ) LTD,15660553 Rsb Transmissions ( I ) Ltd,832108,Yes,4,Auxiliary gases; Captive renewable; Grid electricity; Stationary fuel,12,57920.9,2606.8,0,4.3,2143.0,2143.0,41399.7,43542.6,No,approved:89; saved:12
+15660557,SM AUTO ENGINEERING PRIVATE LIMITED,15660557 Sm Auto Engineering Private Limited,410501,Yes,5,Auxiliary gases; Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,3340.7,92.8,0,2.7,323.4,323.4,2389.6,2713.0,No,approved:53; saved:12
+15660559,JAY USHIN LIMITED,15660559 Jay Ushin Limited,602106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660560,NEOSYM INDUSTRY LIMITED,15660560 Neosym Industry Limited,412208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660561,M.D.INDUSTRIES,15660561 M D Industries,422010,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660564,EMERGENCY KITS INDIA PRIVATE LIMITED,15660564 Emergency Kits India Private Limited,600056,Yes,3,Captive power fuel; Grid electricity; Stationary fuel,12,10.0,0,0,0.0,0.5,0.5,7.1,7.7,No,approved:18; saved:2
+15660565,GALIPOGLU HIDROMAS INDIA MANUFACTURING PRIVATE LIMITED,15660565 Galipoglu Hidromas India Manufacturing Private Limited,603002,Yes,2,Grid electricity; Stationary fuel,12,4281.3,0,0,0.0,22.9,22.9,3058.9,3081.8,No,approved:17
+15660566,Schaeffler India Limited,15660566 Schaeffler India Limited,390102,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660571,ENGINETECH SYSTEMS PRIVATE LIMTIED,15660571 Enginetech Systems Private Limtied,411007,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660575,MK AUTOCOMPONENTS INDIA LIMITED,15660575 Mk Autocomponents India Limited,600058,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660576,SUNSTAR PRECISIONS FORGE LTD,15660576 Sunstar Precisions Forge Ltd,201306,Yes,2,Grid electricity; Stationary fuel,12,20355.7,0,0,0.0,2617.7,2617.7,14536.1,17153.9,No,approved:36
+15660577,DALI AND SAMIR ENGINEERING PRIVATE LIMITED,15660577 Dali And Samir Engineering Private Limited,411019,Yes,2,Captive renewable; Grid electricity,12,453.3,166.1,0,26.8,0,0.0,324.0,324.0,No,approved:24
+15660579,MERITOR HVS (INDIA) LIMITED,15660579 Meritor Hvs India Limited,570024,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660581,DIGHVIJAY PLASTICS AND ALLIED PRODUCTS PRIVATE LIMITED,15660581 Dighvijay Plastics And Allied Products Private Limited,560004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660582,MSL DRIVELINE SYSTEMS LIMITED,15660582 Msl Driveline Systems Limited,422007,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660583,PFEDA SYNTHETICS PVT. LTD,15660583 Pfeda Synthetics Pvt Ltd,201301,Yes,5,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,10.3,4.9,0,32.2,22.5,22.5,7.4,29.9,No,approved:60
+15660612,HYVA INDIA PVT LTD,15660612 Hyva India Pvt Ltd,562107,Yes,2,Grid electricity; Stationary fuel,12,1246.1,0,0,0.0,87.6,87.6,891.3,978.9,No,approved:36
+15660719,S P ENGINEERS AUTOTECH INDIA PRIVATE LIMITED,15660719 S P Engineers Autotech India Private Limited,602003,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15660918,EXIDE INDUSTRIES LIMITED,15660918 Exide Industries Limited,635103,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661113,INTERPUMP HYDRAULICS INDIA PRIVATE LIMITED,15661113 Interpump Hydraulics India Private Limited,635126,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661311,STAR CIRCLIPS ENGINEERING LIMITED,15661311 Star Circlips Engineering Limited,440016,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661312,HIFIT INDUSTRIES,15661312 Hifit Industries,600053,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661342,INTEGRAL COMPONENT MANUFACTURERS PRIVATE LTD.,15661342 Integral Component Manufacturers Private Ltd.,602105,Yes,3,Auxiliary gases; Grid electricity; Stationary fuel,12,906.5,0,0,0.0,8.0,8.0,646.5,654.5,No,approved:36
+15661382,POLYPLASTICS INDS (I).PVT. LTD.,15661382 Polyplastics Inds I Pvt Ltd,412220,Yes,2,Grid electricity; Stationary fuel,12,5820.0,0,0,0.0,873.3,873.3,4155.8,5029.2,No,approved:36
+15661461,M/S MONOCHEM GRAPHICS PRIVATE LIMITED,15661461 M S Monochem Graphics Private Limited,110064,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661631,L.G.BALAKRISHNAN & BROS LTD,15661631 L G Balakrishnan and Bros Ltd,641006,Yes,5,Auxiliary gases; Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,6639.2,1470.8,0,18.1,63.2,63.2,4752.0,4815.2,No,approved:76
+15661642,WILLIAMS CONTROLS INDIA PVT LTD,15661642 Williams Controls India Pvt Ltd,411026,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661649,FIEM INDUSTRIES LIMITED,15661649 Fiem Industries Limited Unit V Equ,635110,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15661944,AVTEC LIMITED,15661944 Avtec Limited Power Products Division,635114,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15662081,CIE Aluminium Casting India Limited,15662081 Cie Aluminium Casting India Limited,431105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15662250,KANSAI NEROLAC PAINTS LTD,15662250 Kansai Nerolac Paints Ltd,600092,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15662438,PPG ASIANPAINTS PRIVATE LIMITED,15662438 Ppg Asianpaints Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15663181,INTERFACE MICROSYSTEMS,15663181 Interface Microsystems,122016,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,1418.9,0,0,0.0,28.0,28.0,1011.6,1039.5,No,approved:48
+15663309,BHARAT FORGE LTD,15663309 Bharat Forge Ltd,413102,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,75067.0,38712.2,0,34.0,15624.0,15624.0,53614.2,69238.1,No,approved:72
+15663326,CUTMAC MARKETING PVT LTD,15663326 Cutmac Marketing Pvt Ltd,600016,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15663727,DALI AND SAMIR ENGINEERING PRIVATE LIMITED,15663727 Dali And Samir Engineering Private Limited,635117,Yes,2,Captive renewable; Grid electricity,12,718.8,33.4,0,4.4,0,0.0,514.2,514.2,No,approved:15
+15663740,NRB BEARINGS LIMITED,15663740 NRB BEARINGS LIMITED,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15663773,SUNGWOO STAMPING PVT LTD,15663773 Sungwoo Stamping Pvt Ltd,602105,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,17773.7,0,0,0.0,550.9,550.9,12696.2,13247.1,No,approved:48
+15663787,SEOYON EHWA SUMMIT AUTOMOTIVE INDIA PRIVATE LIMITED,15663787 Seoyon Ehwa Summit Automotive India Private Limited,603204,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,1006.1,1609.7,0,61.5,30.6,30.6,722.2,752.8,No,approved:60; saved:60
+15663851,NEOLITE ZKW LIGHTINGS PVT LTD,15663851 Neolite Zkw Lightings Pvt Ltd,124507,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,8287.0,842.7,0,9.2,42.7,42.7,5907.2,5949.9,No,approved:36
+15663853,IMI NORGREN HERION PRIVATE LIMITED,15663853 Imi norgren herion private limited,201305,Yes,1,Grid electricity,12,187.0,0,0,0.0,0,0.0,133.3,133.3,No,saved:12
+15663971,JUPITER INDUSTRIAL WORKS THANE,15663971 Jupiter Industrial Works Thane,400701,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15664039,BIMETAL BEARINGS LTD BHANDARI SWIFT LOGIS. PREMISES,15664039 Bimetal Bearings Ltd Bhandari Swift Logis Premises,600077,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15664041,OMNI MATRIX PVT LTD,15664041 Omni Matrix Pvt Ltd,561203,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,332.6,0,0,0.0,11.5,11.5,237.7,249.2,No,approved:36
+15664327,NASH INDUSTRIES (I) PVT LTD,15664327 Nash Industries I Pvt Ltd,562123,Yes,4,Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,2736.3,0,0,0.0,230.9,230.9,1954.3,2185.2,No,approved:48
+15664488,IP RINGS LTD,15664488 Ip Rings Ltd,603209,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15665019,WUERTH INDIA PRIVATE LIMITED,15665019 Wuerth India Private Limited,600010,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15665355,HELLA INDIA LIGHTING LIMITED,15665355 Hella India Lighting Limited,140507,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,3065.3,681.2,0,18.2,85.2,85.2,2188.7,2273.9,No,approved:48
+15665388,SAFEX FIRE SERVICES LIMITED,15665388 Safex Fire Services Limited,401402,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15665649,"HI TECH ARAI PRIVATE LIMITED, HI-TECH ARAI PVT LTD",15665649 HI Tech Arai Private Limited,625020,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15665888,MAHLE ANAND THERMAL SYSTEMS PRIVATE LIMITED,15665888 Mahle Anand Thermal Systems Private Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15666001,METAL FORMS PRIVATE LIMITED,15666001 Metal Forms Private Limited,600052,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15666239,YASH METALICS PVT LTD,YASH METALICS PVT LTD,416122,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,15014.4,6028.7,0,28.6,25.0,25.0,10715.4,10740.5,No,approved:75; saved:10
+15666420,NANTONG TONGRUN AUTO ACCESSORY,15666420 Nantong Tongrun Auto Accessory,226600,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,5925.3,431.8,0,6.8,1253.3,1253.3,0.0,1253.3,No,approved:54
+15666460,SUPREME NONWOVEN INDUSTRIES PVT LTD,15666460 Supreme Treon Private Limited,602105,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,777.1,0,0,0.0,15.7,15.7,555.2,570.9,No,approved:36
+15666471,Digital Network,15666471 Digital Network,600014,Yes,1,Grid electricity,12,7.9,0,0,0.0,0,0.0,5.7,5.7,No,approved:12
+15667647,NIHON PARKERIZING INDIA PVT LTD,15667647 Nihon Parkerizing India Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15667678,DONALDSON INDIA FILTER SYSTEMS PVT LTD,15667678 Donaldson India Filter Systems Pvt Ltd,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15667911,ZF RANE AUTOMOTIVE INDIA PRIVATE LIMITED,15667911 ZF Rane Automotive India Private Limited,621316,Yes,2,Captive renewable; Grid electricity,12,10665.3,791.7,0,6.9,0,0.0,7621.8,7621.8,No,approved:20
+15667912,ZF RANE AUTOMOTIVE INDIA PRIVATE LIMITED,15667912 ZF Rane Automotive India Private Limited,603202,Yes,3,Captive renewable; Grid electricity; Mobile fuel,12,8054.0,367.9,0,4.4,3.3,3.3,5754.1,5757.4,No,approved:34
+15668951,TEXSPIN BEARINGS LIMITED,15668951 Texspin Bearings Limited,382245,Yes,4,Auxiliary gases; Captive renewable; Grid electricity; Stationary fuel,12,10414.8,2653.4,0,20.3,82.4,82.4,7436.9,7519.3,No,approved:48
+15669819,LUCAS INDIAN SERVICE LIMITED,15669819 Lucas Indian Service Limited,600077,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15669955,JYOTI SOLUTIONSWORKS PVT LTD,15669955 Jyoti Solutionsworks Pvt Ltd,412105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15672469,Sandhar Technologies Limited {KA} Unit-I,15672469 Sandhar Technologies Limited Ka Unit I,562106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15672519,BHARAT BALANCING WEIGHTSS & CO,15672519 Bharat Balancing Weightss and Co,641014,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15672885,SIMPLAST INDIA PRIVATE LIMITED,15672885 Simplast India Private Limited,201305,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15675154,KAILASH VAHN PRIVATE LIMITEDD,15675154 Kailash Vahn Private Limited,631604,Yes,2,Grid electricity; Stationary fuel,12,498.3,0,0,0.0,14.4,14.4,356.8,371.2,No,approved:22; saved:12
+15675316,ALICON CASTALLOY LIMITED,15675316 Alicon Castalloy Limited,412208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15675579,YSI Automotive Pvt Ltd,15675579 Ysi Automotive Pvt Ltd,631561,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,2155.0,6000.7,0,73.6,1237.7,1237.7,1539.3,2777.1,No,approved:48
+15675668,SH ELECTRONICS INDIA PVT LTD,15675668 Sh Electronics India Pvt Ltd,631561,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15676234,RANE (MADRAS) LIMITED,15676234 Rane Madras Limited,570018,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15676282,APOLLO TYRES LTD,15676282 Apollo Tyres Ltd,602105,Yes,6,Captive power fuel; Captive renewable; Grid electricity; PPA non-renewable; PPA renewable; Stationary fuel,12,26085.9,114088.5,76352.6,52.7,144228.4,144228.4,73276.6,217504.9,No,approved:108
+15676283,APOLLO TYRES LTD,15676283 Apollo Tyres Ltd,680689,Yes,2,Grid electricity; Stationary fuel,12,157085.0,0,0,0.0,225.9,225.9,112114.0,112339.9,No,approved:48
+15676364,SYNDICATE WIPER SYSTEMS PRIVATE LIMITED,15676364 Syndicate Wiper Systems Private Limited,602106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15676374,ATV Precision Components Private Limited,15676374 Atv Precision Components Private Limited,603209,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15676375,Motherson Automotive Technologies&Engineering Unit1,15676375 Motherson Automotive Elastomer Technology,602105,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,10542.6,5657.8,0,34.9,182.5,182.5,7551.0,7733.5,No,approved:72
+15676844,CEAT LIMITED,15676844 Ceat Limited,602117,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,17965.6,34870.2,0,66.0,24386.1,24386.1,12782.6,37168.7,No,approved:84; saved:2
+15677479,SUPER CRAFT FOUNDRY PRIVATE LIMITED,15677479 Super Craft Foundry Private Limited,416144,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15677996,Ramkrishna Forgings Limited,15677996 Ramkrishna Forgings Limited,832109,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15678178,SUPREME NONWOVEN INDUSTRIES PVT LTD,15678178 Supreme Nonwoven Industries Pvt Ltd,602105,Yes,2,Grid electricity; Stationary fuel,12,299.3,0,0,0.0,2.9,2.9,213.9,216.9,No,approved:24
+15679119,ADITYA AUTO PRODUCTS & ENGINEERING (I) PVT.LTD,15679119 Aditya Auto Products and Engineering I Pvt Ltd,561203,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,1304.5,184.0,0,12.4,32.3,32.3,931.3,963.6,No,approved:48
+15679147,PRABHA ENGINEERING PVT. LTD.,15679147 Prabha Engineering Pvt Ltd,412111,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15679206,JBM AUTO LIMITED,15679206 Jbm Auto Limited,603109,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,848.2,12980.1,0,93.9,57.3,57.3,605.6,662.9,No,approved:48
+15679298,Metalyst Forgings Limited,15679298 Metalyst Forgings Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15682033,NITIN PRESSINGS,15682033 Nitin Pressings,411026,Yes,1,Grid electricity,12,210.2,0,0,0.0,0,0.0,150.3,150.3,No,approved:12
+15683046,SANDFITS FOUNDRIES (P) LTD,15683046 Sandfits Foundries Private Ltd,641402,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15683149,VOSS AUTOMOTIVE INDIA PRIVATE LIMITED,15683149 Voss Automotive India Private Limited,603204,Yes,2,Grid electricity; Stationary fuel,12,279.3,0,0,0.0,2.5,2.5,199.8,202.3,No,approved:24
+15683222,JS AUTO CAST FOUNDRY INDIA PRIVATE LIMITED,15683222 Js Auto Cast Foundry India Private Limited,641107,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15683242,Jaya Hind Industries Private Limited,15683242 Jaya Hind Industries Private Limited,411035,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15683389,SANDFITS FOUNDRIES (P) LTD,15683389 Sandfits Foundries P Ltd,641402,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15684048,NEW ALLENBERRY WORKS,15684048 New Allenberry Works,121003,Yes,2,Grid electricity; Stationary fuel,12,14972.6,0,0,0.0,465.2,465.2,10690.9,11156.2,No,approved:48
+15684644,RIGHT TIGHT FASTNERS PVT. LTD.,15684644 Right Tight Fastners Private Ltd Estate,422113,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,19103.2,1728.3,0,8.3,461.6,461.6,13632.0,14093.6,No,approved:72
+15684652,SI Air Springs Private Limited KALIKULAM VILLAGE,15684652 Si Air Springs Private Limited Kalikulam Village,625122,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15684661,GARRETT MOTION TECHNOLOGIES (INDIA) PRIVATE LIMITED,15684661 Garrett Motion Technologies India Private Limited,411057,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15684668,SUBROS LIMITED,15684668 Subros Limited,602105,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,2196.8,343.0,0,13.5,59.7,59.7,1568.7,1628.4,No,approved:60
+15684829,HODEK VIBRATION TECH PVT LTD,15684829 Hodek Vibration Tech Pvt Ltd,580011,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15684951,Fleetguard Filters Pvt ltd,15684951 Fleetguard Filters Pvt Ltd,635126,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15685125,HUF INDIA PVT LIMITED,15685125 Huf India Pvt Limited,410510,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,1752.4,962.8,0,35.5,129.4,129.4,1251.9,1381.3,No,approved:36
+15685368,Prospira India Automotive Products Private Limited,15685368 Prospira India Automotive Products Private Limited,602105,Yes,8,Captive power fuel; Captive renewable; Grid electricity; Mobile fuel; PPA non-renewable; PPA renewable; Stationary fuel; Water-heating fuel,12,2295.9,6951.8,6600.0,43.9,628.6,628.6,6368.0,6996.6,No,approved:99
+15685369,VALEO INDIA PRIVATE LIMITED,15685369 Valeo India Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15685508,OMNIA TECHNOLOGIES PVT LTD,15685508 Omnia Technologies Pvt Ltd,122050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15685646,K.R. Auto Components Private Limited,15685646 KR Auto Components Private Limited,121006,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15685656,Prince Metal Works,15685656 Prince Metal Works,401208,Yes,2,Grid electricity; Stationary fuel,12,323.4,0,0,0.0,6.6,6.6,230.9,237.5,No,approved:24
+15685737,Reutter Innovative Closure technologies Pvt. Ltd.,15685737 Reutter Innovative Closure Technologies Pvt Ltd,600098,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,111.1,14.3,0,11.4,1.6,1.6,79.3,80.9,No,approved:22
+15685827,Atop Products Pvt Ltd,15685827 Atop Products Pvt Ltd,121005,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15685943,SANSERA ENGINEERING PVT LTD,15685943 Sansera Engineering Pvt Ltd,560099,Yes,5,Captive renewable; Grid electricity; PPA non-renewable; PPA renewable; Stationary fuel,12,1276.1,26264.7,0.0,95.4,16071.8,16071.8,909.1,16980.9,No,approved:93; saved:3
+15686086,"BOSCH LIMITED, BOSCH LIMITED",15686086 Bosch Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686236,BRIDGESTONE INDIA PRIVATE LIMITED,15686236 Bridgestone India Private Limited,410501,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,0.0,84946.7,0,100.0,699.1,699.1,0.0,699.1,No,approved:120
+15686437,"Mayura Steels Pvt. Ltd.,",15686437 Mayura Steels Pvt Ltd,416122,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,0.0,6435.4,0,100.0,69.2,69.2,0.0,69.2,No,approved:60
+15686441,SCHWING STETTER (INDIA) PVT LTD,15686441 Schwing Stetter India Pvt Ltd,602105,Yes,3,Auxiliary gases; Grid electricity; Stationary fuel,12,2844.4,0,0,0.0,320.6,320.6,2032.3,2353.0,No,approved:57
+15686464,KUHU INDUSTRIES PVT LTD,15686464 Kuhu Industries Pvt Ltd,302013,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,205.2,17.1,0,7.7,3.9,3.9,146.7,150.6,No,approved:46; saved:12
+15686487,Marvelous Engineers Pvt Ltd,15686487 Marvelous Engineers Pvt Ltd,416234,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686489,M/S TIGHTWELL FASTENERS,15686489 MS Tightwell Fasteners,124001,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686520,COMBINED ENGINEERINGS PRIVATE,15686520 Combined Engineerings Private,454775,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686571,L.G.BALAKRISHNAN & BROS LTD,15686571 L G Balakrishnan and Bros Ltd,641110,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,3165.8,1183.6,0,27.2,107.4,107.4,2261.2,2368.6,No,approved:48
+15686606,Norma Group Products India Pvt,15686606 Norma Group Products India Pvt,410507,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,884.7,526.5,0,37.3,34.3,34.3,633.1,667.5,No,approved:45
+15686630,ROOTS INDUSTRIES INDIA PRIVATE LIMITED,15686630 Roots Industries India Private Limited,641017,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,1641.9,670.6,0,29.0,206.9,206.9,1175.0,1381.9,No,approved:48
+15686631,MARELLI SKH EXHAUST SYSTEMS PRIVATE LIMITED,15686631 Marelli Skh Exhaust Systems Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686660,"SUJAN INDUSTRIES UNITII, BLDG. 2 ,SURVEY 80/1&2",15686660 Sujan Industries Unit,401208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686663,JAYASHREE POLYMERS PVT LTD,15686663 Jayashree Polymers Pvt Ltd,411019,Yes,4,Captive renewable; Grid electricity; Stationary fuel; Water-heating fuel,12,3499.5,825.3,0,19.1,338.3,338.3,2499.2,2837.5,No,approved:48
+15686965,MINDA NABTESCO AUTOMOTIVE PRIVATE LIMITED,15686965 Minda Nabtesco Automotive Private Limited,122050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15686968,PREMIUM PLAST LIMITED,15686968 Premium Plast Limited,454775,Yes,1,Grid electricity,12,992.8,0,0,0.0,0,0.0,709.1,709.1,No,approved:12
+15687131,KYOCERA AVX COMPONENTS (New Delhi) PRIVATE LIMITED,15687131 Kyocera Avx Components Private Limited,122050,Yes,5,Auxiliary gases; Captive power fuel; Captive renewable; Grid electricity; Stationary fuel,12,973.2,46.1,0,4.5,54.6,54.6,694.1,748.7,No,approved:60
+15687180,PARTH ENGINEERS,15687180 Parth Engineers,360004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687182,AMALGAMATIONS VALEO CLUTCH PVT LTD.,15687182 Amalgamations Valeo Clutch Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687580,SUSPA PNEUMATICS INDIA PVT.LTD.,15687580 Suspa Pneumatics India Pvt Ltd,603202,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687581,METAL FORGER AND FABRICATORS,15687581 Metal Forger And Fabricators,456010,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687613,Rotex Automation Limited,15687613 Rotex Automation Limited,390010,Yes,3,Auxiliary gases; Captive renewable; Grid electricity,12,1737.1,2.2,0,0.1,0.0,0.0,1239.9,1239.9,No,approved:36
+15687620,ZF INDIA PRIVATE LIMITED,15687620 Zf India Private Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687718,KISWOK INDUSTRIES PVT LTD,15687718 Kiswok Industries Pvt Ltd,711411,Yes,2,Grid electricity; Stationary fuel,12,6601.6,0,0,0.0,107.9,107.9,4712.4,4820.3,No,approved:34
+15687719,POONA FORGE PVT LTD,15687719 Poona Forge Pvt Ltd,411026,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687762,TBK INDIA PRIVATE LIMITED,15687762 Tbk India Private Limited,412802,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687763,SARIC CO INC,15687763 Saric Co Inc,51552,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687772,"CIRCLIPS TECHNOLOGIE PVT LTD.,",15687772 Circlips Technologie Pvt Ltd,396171,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687774,PACCO INDUSTRIAL CORPORATION,15687774 Pacco Industrial Corporation,110020,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687859,VINMAN ENGINEERING PRIVATE LIMITED,15687859 Vinman Engineering Private Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687860,SIMMONDS MASHALL LIMITED,15687860 Simmonds Mashall Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15687861,IMPERIAL AUTO INDUSTRIES LIMITED,15687861 Imperial Auto Industries Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15688527,SOUND CASTINGS PVT LTD,15688527 Sound Castings Pvt Ltd,416202,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15689085,SPRING INDIA,15689085 Spring India,400068,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15689132,TRITON VALVES LTD,15689132 Triton Valves Ltd,570018,Yes,5,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,452.7,6288.6,0,93.3,194.6,194.6,323.1,517.8,No,approved:112
+15689291,QH TALBROS PRIVATE LIMITED,15689291 QH Talbros Private Limited,603204,Yes,2,Grid electricity; Stationary fuel,12,1052.1,0,0,0.0,7.6,7.6,751.6,759.2,No,approved:24
+15689902,TATA AUTOCOMP SYSTEMS LTD COMPOSITES DIVISION,15689902 Tata Autocomp Systems Ltd Composites Division,410501,Yes,6,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel; Water-heating fuel,12,471.8,1109.6,0,70.2,591.9,591.9,336.8,928.7,No,approved:72
+15691935,FREUDENBERG FILTRATION TECHNOLOGIES,15691935 Freudenberg Filtration Technologies,412208,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15692579,KONGSBERG AUTOMOTIVE INDIA PVT LTD,15692579 Kongsberg Automotive India Pvt Ltd,121102,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,659.7,0,0,0.0,1777.0,1777.0,471.0,2248.0,No,approved:36
+15693085,STANLEY ENGINEERED FASTENING INDIA PRIVATE LIMITED,15693085 Stanley Engineered Fastening India Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15693578,Sundaram Brake Linings Limited,15693578 Sundaram Brake Linings Limited,626106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15693579,Mantri Metallics Pvt. Ltd. UNIT2,15693579 Mantri Metallics Pvt Ltd Unit2,416122,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,774.4,615.0,0,44.3,30.3,30.3,553.1,583.4,No,approved:60
+15693579-1,Mantri Metallics Pvt. Ltd. UNIT2,15693579-1 Mantri Metallics Pvt Ltd  unit 1,416122,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,774.4,615.0,0,44.3,30.3,30.3,553.1,583.4,No,approved:36; saved:24
+15693653,TENNECO AUTOMOTIVE INDIA PRIVATE LIMITED,15693653 Tenneco Automotive India Private Limited,635126,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,1089.6,8012.1,0,88.0,219.7,219.7,779.9,999.6,No,approved:50
+15694130,Automotive Axles Limited,15694130 Automotive Axles Limited,570018,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15694377,Wheels India Ltd,15694377 Wheels India Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15694775,Usui Susira International Private Limited,15694775 Usui Susira International Private Limited,602104,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15696216,Hi-Lex India Pvt Ltd,15696216 HI Lex India Pvt Ltd,602015,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15696605,Allison Transmission India Pvt,15696605 Allison Transmission India Pvt,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15696827,SEG AUTOMOTIVE INDIA PRIVATE LIMITED,15696827 Seg Automotive India Private Limited,560100,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15698069,Varsha Forgings Private Limited,15698069 Varsha Forgings Private Limited,603204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+15699429,Luman Filtration India Private Limited,15699429 Luman Filtration India Private Limited,110041,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16000470,INTEGRAL LABELS PVT. LTD.,16000470 Integral Labels Pvt Ltd,560091,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16000676,KASUYA GPP AUTO PRODUCTS (A UNIT OF G.P.P PVT LTD),16000676 Kasuya Gpp Auto Products,201001,Yes,4,Auxiliary gases; Captive renewable; Grid electricity; Stationary fuel,12,3075.1,223.6,0,6.8,40.1,40.1,2194.2,2234.3,No,approved:60
+16002132,MAKERSAN INDIA PRIVATE LIMITED,16002132 Makersan India Private Limited,412115,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16002284,PT.MARUHIDE INDONESIA,16002284 Pt Maruhide Indonesia,17530,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16002286,PT.TAKAGI SARI MULTI UTAMA,16002286 Pt Takagi Sari Multi Utama,17550,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16002817,Trans ACNR Solutions Pvt. Ltd.,16002817 Trans Acnr Solutions Pvt Ltd,301706,Yes,4,Captive power fuel; Captive renewable; Grid electricity; Stationary fuel,9,429.3,306.9,0,41.7,38.8,38.8,304.8,343.7,No,approved:25; saved:90
+16006633,STEEL STRIPS WHEELS LIMITED,16006633 Steel Strips Wheels Limited,602105,Yes,6,Auxiliary gases; Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,10910.9,22952.9,0,67.8,4243.5,4243.5,7863.1,12106.5,No,approved:84
+16006781,NOVARES INDIA AUTOMOTIVE PRIVATE LIMITED,16006781 Novares India Automotive Private Limited,603004,Yes,3,Grid electricity; PPA non-renewable; Stationary fuel,12,4256.8,0,2603.4,0.0,144.7,144.7,3044.8,3189.6,No,approved:48
+16006945,ALF ENGINEERING PRIVATE LIMITED,16006945 Alf Engineering Private Ltd,517588,Yes,1,Captive renewable,12,0,819.6,0,100.0,0,0.0,0.0,0.0,No,submitted:32
+16007704,BASF CATALYSTS INDIA PVT LTD,16007704 Basf Catalysts India Pvt Ltd,603002,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,14659.9,3907.0,0,21.0,8414.0,8414.0,10482.8,18896.7,No,approved:48
+16007830,UNIFLEX PRECISION PRODUCTS PRIVATE LIMITED,16007830 Uniflex Precision Products Private Limited,635110,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16009151,HORIAKI INDIA PRIVATE LIMITED,16009151 Horiaki India Private Limited,600045,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16009422,KACH MOTORS PRIVATE LIMITED,16009422 Kach Motors Private Limited,454775,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,6094.0,343.6,0,5.3,10.9,10.9,4356.3,4367.1,No,approved:48; saved:36
+16009534,PRABHA AUTO PRODUCTS PVT LTD,15667211 Prabha Auto Products Pvt Ltd,631561,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16011343,SPM AUTOCOMP SYSTEMS PVT. LTD.,16011343 Spm Autocomp Systems Private Limited,454775,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16012615,Varroc Engineering Limited,16012615 Varroc Engineering Limited,412106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16012739,Graziano Trasmissioni India Private Limited,16012739 Graziano Trasmission India Private Limited,201304,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16012932,R.S. Profiles private limited,16012932 RS Profiles Private Limited,121004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16013199,NEW ALLENBERRY WORKS,16013199 New Allenberry Works,121102,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,10711.8,0,0,0.0,2008.3,2008.3,7655.5,9663.8,No,approved:60
+16013455,AAM INDIA MANUFACTURING CORPORATION PRIVATE LIMITED,16013455 Aam India Manufacturing Corporation Pvt Ltd,603004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16013543,Polyhose Sato-Shoji,16013543 Polyhose Sato Shoji,601201,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16015291,DANA INDIA PRIVATE LIMITED,16015291 Dana India Private Limited,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16016869,FEDERAL MOGUL GOETZE ( INDIA) LTD,16016869 Federal Mogul Goetze India Ltd,560064,Yes,5,Captive renewable; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,2195.4,51419.2,0,95.9,45.2,45.2,1560.3,1605.5,No,approved:72
+16016871,Maurya Industries,16016871 Maurya Industries,416234,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,928.4,327.2,0,26.1,0.8,0.8,663.0,663.8,No,approved:48
+16018155,SOGEFI ADM SUSPENSIONS PRIVATE LIMITED,16018155 Sogefi Adm Suspensions Private Limited,410501,Yes,2,Grid electricity; Stationary fuel,12,4434.4,0,0,0.0,1166.9,1166.9,3168.0,4334.9,No,approved:36
+16018811,Indocool Composites Private Limited,16018811 Indocool Composites Private Limited,632405,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,400.2,0.8,0,0.2,15.8,15.8,285.5,301.3,No,approved:36
+16021720,Motherson Automotive Technologies&Engineering Unit1,16021720 Motherson Automotive TechnologiesandEngineering Unit1,603210,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,2151.3,4567.1,0,68.0,144.5,144.5,1554.1,1698.7,No,approved:44
+16022358,GRUPO COSMOS INDIA PRIVATE LIMITED,16022358 Grupo Cosmos India Private Limited,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16022914,Camozzi India Pvt Ltd,16022914 Camozzi India Pvt Ltd,201305,Yes,2,Grid electricity; Stationary fuel,12,137.9,0,0,0.0,4.6,4.6,98.4,103.0,No,approved:22
+16023228,Super Screws Pvt Ltd,16023228 Super Screws Pvt Ltd,121106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16023745,BRAKES INDIA PRIVATE LIMITED,FDY-3 Plant,524421,Yes,5,Auxiliary gases; Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,44689.3,28580.5,0,39.0,487.9,487.9,31951.0,32439.0,No,approved:83
+16023753,ALP NISHIKAWA CO P LTD,16023753 Alp Nishikawa Co P Ltd,631604,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,26496.1,624.9,0,2.3,19.8,19.8,18923.6,18943.4,No,approved:30
+16024057,BRAKES INDIA PRIVATE LIMITED,FDY-2 Plant,631502,Yes,6,Auxiliary gases; Grid electricity; Mobile fuel; PPA non-renewable; PPA renewable; Stationary fuel,12,10762.4,39373.8,1997.0,75.5,222.0,222.0,9189.7,9411.7,No,approved:82
+16024957,NHK AUTOMOTIVE COMPONENTS INDIA PRIVATE LIMITED,16024957 Nhk Automotive Components India Private Limited,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16024980,Napino Continental Vehicle Electronics Pvt Ltd,16024980 Napino Continental Vehicle Electronics Pvt Ltd,122050,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16025009,NATIONAL ENGINEERING INDUSTRIES LIMITED,16025009 National Engineering Industries Limited,602105,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,92604.7,7610.4,0,7.6,3043.3,3043.3,66201.7,69245.0,No,approved:65
+16025247,JAYASHREE TUBESTECH COMPONENT PRIVATE LIMITED,16025247 Jayashree Tubestech Component Private Limited,602105,Yes,2,Grid electricity; Stationary fuel,12,1212.0,0,0,0.0,31.7,31.7,865.7,897.4,No,approved:24
+16025303,Jaya Hind Industries Private Limited,16025303 Jaya Hind Industries Private Limited,631402,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16025883,Technico Industries Limited,16025883 Technico Industries Limited,123501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16026111,AUTOLINE INDUSTRIES LTD,16026111 Autoline Industries Ltd,635126,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16026219,Nirmiti Precision Pvt Ltd,16026219 Nirmiti Precision Pvt Ltd,631203,Yes,2,Grid electricity; Stationary fuel,12,607.4,0,0,0.0,14.3,14.3,434.0,448.4,No,approved:24; saved:4
+16026608,STERLING TOOLS LIMITED,16026608 Sterling Tools Limited,600066,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16027012,SIMPLAST INDIA PRIVATE LIMITED,16027012 Simplast India Private Limited,680689,Yes,2,Grid electricity; Stationary fuel,12,229.1,0,0,0.0,149.0,149.0,163.4,312.4,No,approved:36
+16027013,TATA TOYO RADIATOR LIMITED,16027013 Tata Toyo Radiator Limited,517646,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16027134,TENNECO CLEAN AIR INDIA PRIVATE LIMITED,16027134 Tenneco Clean Air India Private Limited,602105,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,1009.0,832.8,0,45.2,39.7,39.7,724.8,764.5,No,approved:60
+16027146,DEWAS HYDROQUIP PVT LTD,16027146 Dewas Hydroquip Pvt Ltd,602117,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16027153,SUDARSHAN AUTO ELECTRICAL COMPONENTS PVT LTD,16027153 Sudarshan Auto Electrical Components Pvt Ltd,562106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16027259,TELMA INDUCTION BRAKES PRIVATE LIMITED,16027259 Telma Induction Brakes Private Limited,600124,Yes,2,Grid electricity; Stationary fuel,12,32.1,0,0,0.0,2.2,2.2,22.9,25.1,No,approved:21
+16027261,Surelock Private Limited,16027261 Surelock Private Limited,396230,Yes,2,Grid electricity; Stationary fuel,12,3968.8,0,0,0.0,18.0,18.0,2834.1,2852.1,No,approved:24
+16027472,SFC SOLUTIONS INDIA (FLUID) PRIVATE LIMITED,16027472 Sfc Solutions India Fluid Private Limited,603204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16027599,Teconnex India Private Limited,16027599 Teconnex India Private Limited,410501,Yes,2,Grid electricity; Stationary fuel,12,543.6,0,0,0.0,34.7,34.7,388.2,422.9,No,approved:24
+16027677,SHIVALIK ENGINEERING INDUSTRIES LIMITED,16027677 Shivalik Engineering Industries Limited,490026,Yes,2,Grid electricity; Stationary fuel,12,75762.6,0,0,0.0,284.9,284.9,54112.5,54397.4,No,approved:24
+16028238,L.G.BALAKRISHNAN & BROS LTD,16028238 L G Balakrishnan and Bros Ltd,602105,Yes,2,Grid electricity; Stationary fuel,12,1567.4,0,0,0.0,38.0,38.0,1119.2,1157.1,No,approved:24
+16028260,NASH INDUSTRIES (I) PVT LTD,16028260 Nash Industries I Private Limited,602105,Yes,5,Auxiliary gases; Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,2507.9,0,0,0.0,124.8,124.8,1792.1,1916.9,No,approved:60
+16028481,MINDA CORPORATION LIMITED,16028481 Minda Corporation Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16029060,PRABHA AUTOMOTIVE ENGINEERS PRIVATE LIMITED,16029060 Prabha Automotive Engineers Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16029251,UNO Minda Limited (Lighting Division),16029251 UNO Minda Limited Lighting Division,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16029548,Nelson Global Products India Private Limited,16029548 Nelson Global Products India Private Limited,602105,Yes,2,Grid electricity; Stationary fuel,12,698.4,0,0,0.0,18.2,18.2,499.1,517.3,No,approved:24
+16029804,SAC ENGINE COMPONENTS PVT LTD.,16029804 SAC Engine Components PVT LTD Machining Devision  3,601201,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,728.0,6232.0,0,89.5,19.2,19.2,520.5,539.6,No,approved:48
+16030108,J.K.Fenner (India) Limited,16030108 JKFenner India Limited,602105,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,4009.2,2145.6,0,34.9,70.2,70.2,2862.1,2932.3,No,approved:48
+16030190,TCCI Manufacturing (India) Private Limited,16030190 Tcci Manufacturing India Private Limited,201301,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16030627,TIMKEN INDIA LIMITED,16030627 Timken India Limited,601206,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16031337,Delux Bearings Private Limited,16031337 Delux Bearings Private Limited,363001,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,929.3,257.9,0,21.7,3.7,3.7,662.9,666.7,No,approved:30
+16031809,Wheels India Ltd,16031809 Wheels India Ltd,602105,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,306.4,909.1,0,74.8,62.2,62.2,221.4,283.6,No,approved:48; saved:4
+16031845,Freudenberg Nok Private Ltd,16031845 Freudenberg Nok Private Ltd,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16031875,BRAKES INDIA PRIVATE LIMITED,SEZ Plant,603004,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,693.4,3161.7,0,82.0,44.7,44.7,498.5,543.2,No,approved:48
+16032019,Sellowrap Industries Limited,16032019 Sellowrap Industries Limited,632405,Yes,2,Grid electricity; Stationary fuel,12,1231.0,0,0,0.0,15.1,15.1,879.0,894.1,No,approved:24
+16032229,SANSERA ENGINEERING PVT LTD,16032229 Sansera Engineering Limited,562109,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,3799.1,32812.6,0,89.6,13939.5,13939.5,2710.3,16649.8,No,approved:58; saved:2
+16032776,UNO Minda Limited (Lighting Division),16032776 Uno Minda Ltd Rinder Division,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16033073,JAMNA AUTO INDUSTRIES LIMITED,16033073 Jamna Auto Industries Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16033086,Techforce Wayand Private Limited,16033086 Techforce Wayand Private Limited,600044,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16033335,SKF India Limited,16033335 Skf India Limited,600066,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,27830.0,32881.0,0,54.2,252.1,252.1,19868.9,20121.1,No,approved:60
+16034421,Michelin India Private Limited,16034421 Michelin India Private Limited,600067,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16034583,Ramkrishna Forgings Limited,16034583 Ramkrishna Forgings Limited Plant V,833220,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16037257,FIEM INDUSTRIES LIMITED,16037257 Fiem Industries Limited,301019,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16037753,ENGINEERED COMPONENTS AND SYSTEMS INDIA PRIVATE LIMITED,16037753 Engineered Components And Systems India Private Limited,560022,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16038118,APPLIED AUTO PARTS PRIVATE LIMITED,16038118 Applied Auto Parts Private Limited,360021,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,985.4,444.1,0,31.1,0.1,0.1,703.8,703.9,No,approved:36
+16039101,Varroc Engineering Limited,16039101 Varroc Engineering Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16039629,"CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED, CES Division",16039629 Cummins Technologies India Private Limited Ces Division,415523,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16039643,SIMPLEX METAL PROCESSORS IND. PRIVATE LIMITED,16039643 Simplex Metal Processors Ind Private Limited,454775,Yes,2,Grid electricity; Stationary fuel,12,4654.8,0,0,0.0,830.3,830.3,3326.3,4156.6,No,approved:27
+16039808,PV CLEAN MOBILITY TECHNOLOGIES PRIVATE LIMITED,16039808 Pv Clean Mobility Technologies Private Limited,122505,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,1124.7,54.7,0,4.6,217.9,217.9,803.7,1021.7,No,approved:36
+16040150,Lumax Ituran Telematics Private Limited,16040150 Lumax Ituran Telematics Private Limited,122004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16040328,SABO HEMA AUTOMOTIVE PRIVATE LIMITED,16040328 Sabo Hema Automotive Private Limited,301019,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16041210,FICOM ENGINEERING PRIVATE LIMITED,16041210 Ficom Engineering Private Limited,562114,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,121.9,81.8,0,40.2,31.9,31.9,87.1,119.0,No,approved:60; saved:1
+16041220,UNO Minda Limited (Lighting Division),16041220 Uno Minda Limited Seating Division,602105,Yes,4,Captive power fuel; Grid electricity; PPA renewable; Stationary fuel,12,2656.3,387.7,0,12.7,51.0,51.0,1897.1,1948.1,No,approved:34; saved:60
+16041222,UNO Minda Limited (Lighting Division),16041222 Uno Minda Limited Seating Division,635114,Yes,4,Grid electricity; Mobile fuel; PPA renewable; Stationary fuel,12,162.0,7223.8,0,97.8,82.2,82.2,115.0,197.1,No,approved:70
+16041465,ALF ENGINEERING PRIVATE LIMITED,16041465 Alf Engineering Private Limited,635117,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,4705.1,674.6,0,12.5,74.8,74.8,3361.3,3436.1,No,approved:36
+16042975,INTEGRA AUTOMATION,16042975 Integral Automation,641 202,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16042976,Global Castings,16042976 Global Castings,641016,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16044027,Accurate Products Corporation Private Limited,16044027 Accurate Products Corporation Private Limited,600132,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,9,2544.7,85.3,0,3.2,64.9,64.9,1806.7,1871.7,No,approved:36; saved:12
+16044558,SETCO AUTO SYSTEMS PRIVATE LIMITED,16044558 Setco Auto Systems Private Limited,389330,Yes,4,Auxiliary gases; Grid electricity; Mobile fuel; Stationary fuel,12,7975.9,0,0,0.0,128.8,128.8,5699.9,5828.7,No,approved:72; saved:54
+16044582,SAFEX FIRE SERVICES LIMITED,16044582 Safex Fire Service Limited,600095,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16044597,MOGLI LABS (INDIA) PRIVATE LIMITED,16044597 Mogli Labs India Private Limited,6000077,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16045140,Park Industries Private Limited,16045140 Park Industries Private Limited,603303,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16047584,Bawa Industries Private Limited,16047584 Bawa Industries Private Limited,144401,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,633.5,0,0,0.0,29.2,29.2,452.6,481.9,No,approved:44
+16047837,Techno Rings,16047837 Techno Rings,577204,Yes,5,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel; Water-heating fuel,12,18456.2,291.6,0,1.6,64.4,64.4,13187.8,13252.2,No,approved:59
+16048134,"CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED, CES Division",16048134 Cummins Technologies India Private Limited,411045,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16048385,Sagar Enterprises,16048385 Sagar Enterprises,422010,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16048635,SM Exhaust Technologies Pvt Ltd,16048635 Sm Exhaust Technologies Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16049768,TATA FICOSA AUTOMOTIVE SYSTEMS PRIVATE LIMITED,16049768 Tata Ficosa Automotive Systems Private Limited,603004,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,0.0,1390.2,0,100.0,12.6,12.6,0.0,12.6,No,approved:60
+16050573,Mangal Industries Limited,16050573 Mangal Industries Limited,602105,Yes,4,Grid electricity; PPA renewable; Stationary fuel; Water-heating fuel,12,5754.5,4614.0,0,44.5,27.7,27.7,4112.5,4140.2,No,approved:68
+16050961,PRICOL LIMITED,16050961 Pricol Limited,641020,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,1579.2,6052.6,0,79.3,256.4,256.4,1134.6,1391.0,No,approved:56
+16051262,Polybond India Private Limited,16051262 Polybond India Private Limited,452001,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16051371,GREEN MOBILITY AUTOMOTIVE APPLICATIONS PRIVATE LIMITED,16051371 Green Mobility Automotive Applications Private Limited,631402,Yes,2,Grid electricity; Stationary fuel,12,406.1,0,0,0.0,12.5,12.5,290.3,302.7,No,approved:24
+16052395,Motherson Automotive Technologies&Engineering Unit1,16052395 Samvardhana Motherson Stamping and Assemblies,602105,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,10336.4,1771.3,0,14.6,1651.9,1651.9,7397.5,9049.4,No,approved:48
+16053194,EDSCHA ADITYA AUTOMOTIVE SYSTEMS PRIVATE LIMITED,16053194 Edscha Aditya Automotive Systems Private Limited,410501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16053400,Minda Instruments Limited,16053400 Minda Instruments Limited,410501,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,2444.8,911.5,0,27.2,259.4,259.4,1742.9,2002.3,No,approved:70
+16053555,Motherson Sumi Wiring India Limited,16053555 Motherson Sumi Wiring India Limited,631604,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,715.3,258.4,0,26.5,31.7,31.7,512.1,543.7,No,approved:33
+16053808,SUPER SPEEDS PRIVATE LIMITED,16053808 Super Speeds Private Limited,641015,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16053814,PRICOL LIMITED,16053814 Pricol Limited,415004,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,667.1,465.5,0,41.1,58.3,58.3,475.9,534.2,No,approved:34
+16054478,Sanden Vikas (India) Private Limited,16054478 Sanden Vikas (India) Private Limited,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16055398,NOVUS HI-TECH ROBOTIC SYSTEMZ PRIVATE LIMITED,16055398 Novus Hi Tech Robotic Systemz Private Limited,122001,Yes,2,Grid electricity; Stationary fuel,12,478.5,0,0,0.0,4.0,4.0,341.0,345.0,No,approved:24
+16055513,BAXY LIMITED,16055513 Baxy Limited,301019,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16055910,Schaeffler India Limited,16055910 Schaeffler India Limited,411045,Yes,5,Captive renewable; Grid electricity; PPA non-renewable; PPA renewable; Stationary fuel,12,18017.9,26241.9,7367.7,50.8,120.4,120.4,12863.4,12983.8,No,approved:72; saved:12
+16056092,JVCKENWOOD GULF FZE,16056092 Jvckenwood Gulf Fze,61161,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16056408,"CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED, CES Division",16056408 Cummins Technologies India Pvt Ltd,415523,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16056812,SUNDARAM-CLAYTON DCD LIMITED,16056812 Sundram Clayton Limited,601202,Yes,2,Grid electricity; Stationary fuel,5,4824.7,0,0,0.0,28.9,28.9,3425.6,3454.4,No,approved:16
+16056812-2,SUNDARAM-CLAYTON DCD LIMITED,Sundaram Clayton Limited Padi,600050,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,30939.2,0,0,0.0,2753.1,2753.1,22116.4,24869.4,No,approved:60
+16056815,SUNDARAM-CLAYTON DCD LIMITED,16056815 Sundaram Clayton Dcd Limited,603004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16056816,SUNDARAM-CLAYTON DCD LIMITED,16056816 Sundaram Clayton Dcd Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16057026,Sujan Contitech AVS Private Limited,16057026 Sujan Contitech Avs Private Limited,603209,Yes,2,Grid electricity; Stationary fuel,12,6054.1,0,0,0.0,298.0,298.0,4324.0,4621.9,No,approved:24
+16057414,APOLLO TYRES LTD,16057414 Apollo Tyres Ltd,517541,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16060034,Suprajit Engineering Limited,16060034 Suprajit Engineering Limited,631402,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,1726.3,4.6,0,0.3,107.9,107.9,1232.6,1340.5,No,approved:33
+16061344,Welspun BAPL Private Limited,16061344 Welspun BAPL Private Limited,602117,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16061880,Veeresha Techno Industries Pvt Ltd,16061880 Veeresha Techno Industries Pvt Ltd,416436,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16061887,Fenace Auto Limited,16061887 Fenace Auto Limited,412202,Yes,4,Captive renewable; Grid electricity; Mobile fuel; Stationary fuel,12,13706.9,10298.8,0,42.9,47.2,47.2,9784.9,9832.2,No,approved:48
+16061973,"CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED, CES Division",16061973 Cummins Power Solutions India Private Limited,415522,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16062099,PRABHA AUTOMOTIVE ENGINEERS PRIVATE LIMITED,16062099 Prabha Automotive Engineers Private Limited,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16062354,KIE Engineering Private Limited,16062354 KIE Engineering Private Limited,247667,Yes,2,Grid electricity; Stationary fuel,12,19640.2,0,0,0.0,59.6,59.6,14032.2,14091.8,No,approved:21; saved:3
+16062380,RIGHT TIGHT FASTNERS PVT. LTD.,16062380 Right Tight Fastners Pvt Ltd,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16062431,BRAKES INDIA PRIVATE LIMITED,TK Plant,601202,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,211.6,323.0,0,60.4,8.3,8.3,152.0,160.4,No,approved:35
+16062756,MoldTecs Trading India Private limited,16062756 Moldtecs Trading India Private Limited,123501,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16063083,TECHNOCAST FOUNDRY PRIVATE LIMITED,16063083 Technocast Foundry Private Limited,641407,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16064489,GOKUL METATECH PVT. LTD.,16064489 Gokul Metatech Pvt Ltd,590014,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16070230,Marvelous Engineers Pvt Ltd,16070230 Marvelous Engineers Pvt Ltd,416236,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16070300,Anand CY Myutec Automotive Private Limited,16070300 Anand Cy Myutec Automotive Private Limited,301019,Yes,2,Grid electricity; Stationary fuel,12,2798.2,0,0,0.0,31.8,31.8,1997.2,2029.0,No,approved:19
+16070346,Napino Continental Vehicle Electronics Pvt Ltd,16070346 Napino Continental Vehicle Electronics Private Limited,122051,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16071850,GatorCorp Automotives Pvt. Ltd,16071850 Gatorcorp Automotives Pvt Ltd,602025,Yes,3,Grid electricity; Mobile fuel; Stationary fuel,12,2123.8,0,0,0.0,461.9,461.9,1516.6,1978.5,No,approved:36
+16073130,NELCAST LIMITED,16073130 Nelcast Limited,601204,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16074258,JOST INDIA AUTOCOMPONENT PVT LTD,16074258 Jost India Auto Component Private Limited,602117,Yes,3,Grid electricity; Stationary fuel; Water-heating fuel,12,1950.4,0,0,0.0,7.0,7.0,1392.2,1399.2,No,approved:35
+16095692,ZF LIFETEC RANE AUTOMOTIVE,16095692 ZF Lifetec Rane Automative,603204,Yes,3,Grid electricity; PPA renewable; Stationary fuel,12,907.9,2543.3,0,73.7,68.0,68.0,646.8,714.8,No,approved:36
+16096138,Luman Filtration India Private Limited,16096138 Luman Filtration India Pvt Ltd,263153,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16097130,Bharat Engineering & Body,16097130 Bharat Engineering and Body,832108,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16097365,QUANXING MACHINING,16097365 Dana India Commercial Vehicles,631604,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16097508,ISRI ADIENT AUTOMOTIVE SEATING,16097508 Isri Adient Automotive Seating,831015,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16097895,PRICOL LIMITED,16097895 Pricol Limited,641031,Yes,2,Grid electricity; Stationary fuel,12,487.8,0,0,0.0,4.6,4.6,348.4,353.0,No,approved:19
+16097898,RANE (MADRAS) LIMITED,16097898 Rane Madras Limited,620012,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16097950,AUTO IGNITION LIMITED,16097950 Auto Ignition Limited,415004,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16098011,PRABHA AUTOMOTIVE ENGINEERS PRIVATE LIMITED,16098011 Prabha Automotive Engineers,602105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16098093,BBW GLOBAL TEK PRIVATE LIMITED,16098093 BBW Global TEK Private Limited,641659,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,497.5,1349.9,0,73.1,6.9,6.9,359.1,366.0,No,approved:56
+16098274,RANE (MADRAS) LIMITED,16098274 Rane Madras Limited,572104,Yes,4,Captive renewable; Grid electricity; Stationary fuel; Water-heating fuel,12,1359.1,4580.0,0,77.1,89.9,89.9,976.0,1065.9,No,approved:63
+16098586,ROOTS CAST PRIVATE LIMITED,16098586 Roots Cast Private Limited,641107,Yes,4,Captive renewable; Grid electricity; PPA renewable; Stationary fuel,12,1376.5,13675.8,0,90.9,1226.9,1226.9,981.7,2208.6,No,approved:82
+16099079,GT Emissions Systems India,16099079 GT Emissions Systems India,560105,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16099394,SATRAC ENGINEERING PVT LTD,16099394 Satrac Engineering Private,602106,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+16099464,Varroc Engineering Limited,16099464 Varroc Engineering Limited,631204,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,2585.0,1919.9,0,42.6,112.8,112.8,1853.5,1966.3,No,approved:34
+16099639,Pricol Precision Products Private Limited,16099639 Pricol Precision Products Private Limited,602105,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,168.1,5240.7,0,96.9,85.3,85.3,122.2,207.5,No,approved:37
+16099680,L.G.BALAKRISHNAN & BROS LTD,16099680 LG Balakrishnan and Bros Limited,641653,Yes,3,Captive renewable; Grid electricity; Stationary fuel,12,13732.8,1939.3,0,12.4,92.1,92.1,9806.2,9898.2,No,approved:48
+16099974,INENSY Electronics Private Limited,16099974 Inensy Electronics Private Limited,401209,No,0,,0,0,0,0,,0,0.0,0.0,0.0,No,
+18575738,RICO AUTO INDUSTRIES LTD.,18575738 Rico Auto Industries Ltd.,122001,Yes,4,Captive power fuel; Captive renewable; Grid electricity; Stationary fuel,12,496.1,8.8,0,1.7,20.7,20.7,354.8,375.5,No,approved:27

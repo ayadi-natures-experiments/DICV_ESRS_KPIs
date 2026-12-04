@@ -1,0 +1,16 @@
+level,key,group_status,confidence,basis
+standard,ESRS 2,Mandatory,Confirmed,General disclosures apply whatever the topic result.
+standard,ESRS E1,Material,Confirmed,Climate change is a focus topic of the Daimler Truck sustainability strategy and is material in the group double materiality assessment (FY2024 and FY2025 sustainability statement).
+standard,ESRS E2,Material,Confirmed,Pollution is identified as material in the FY2024 report. Two DRs inside it are marked Not material (E2-4 and E2-5).
+standard,ESRS E5,Material,Third-party summary,Listed as material in the BWD Strategic review of the FY2025 statement. Confirm against the group report chapter E.
+standard,ESRS S1,Material,Third-party summary,Listed as material in the BWD Strategic review of the FY2025 statement. Confirm against the group report chapter E.
+standard,ESRS S2,Material,Third-party summary,Listed as material in the BWD Strategic review of the FY2025 statement. Confirm against the group report chapter E.
+standard,ESRS S4,Material,Third-party summary,Listed as material in the BWD Strategic review of the FY2025 statement. Confirm against the group report chapter E.
+standard,ESRS G1,Material,Confirmed,Compliance and business conduct are identified as material. Two DRs inside it are marked Not material (G1-5 and G1-6).
+standard,ESRS E3,Not material,Confirmed,The group states it did not take up all E3 disclosure requirements because they are below its materiality threshold (FY2025 report).
+standard,ESRS E4,Not material,Confirmed,The group states it did not take up all E4 disclosure requirements because they are below its materiality threshold (FY2025 report).
+standard,ESRS S3,Not material,Confirmed,The group states it did not take up all S3 disclosure requirements because they are below its materiality threshold (FY2025 report).
+dr,E2-4,Not material,Confirmed,Marked Not material in the group datapoint table (FY2024 and FY2025).
+dr,E2-5,Not material,Confirmed,Marked Not material in the group datapoint table (FY2024 and FY2025).
+dr,G1-5,Not material,Third-party summary,Marked Not material per the BWD Strategic review of the FY2025 statement.
+dr,G1-6,Not material,Third-party summary,Marked Not material per the BWD Strategic review of the FY2025 statement.

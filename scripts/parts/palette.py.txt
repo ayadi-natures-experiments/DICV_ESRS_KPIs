@@ -1,0 +1,15 @@
+MINT, MINT7, SKY, VIO, AMB, RED, NAVY, PEACH, ROSE, PLUM, SKY2, LIGHT, OW, WASTE, OR7 = '#58CFAB', '#2EB28F', '#4DA9C9', '#9B8AD8', '#F5B25C', '#D34B4B', '#14405A', '#F5B59B', '#C77B7B', '#7C5C7C', '#C9E3EC', '#ECECEC', '#FFF4E0', '#82CBA9', '#B14600'
+def mix(h, p):
+    h = h.lstrip('#'); r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
+    return '#%02X%02X%02X' % tuple(round(255 + (c - 255) * p) for c in (r, g, b))
+def lum(h):
+    h = h.lstrip('#'); c = [int(h[i:i+2], 16) / 255 for i in (0, 2, 4)]
+    c = [x / 12.92 if x <= .03928 else ((x + .055) / 1.055) ** 2.4 for x in c]
+    return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
+STP = [1, .74, .52, .34, .18]
+STH = {'ESRS 2': NAVY, 'ESRS E1': MINT7, 'ESRS E2': ROSE, 'ESRS E3': SKY, 'ESRS E4': WASTE, 'ESRS E5': AMB, 'ESRS S1': VIO, 'ESRS S2': PLUM, 'ESRS S3': PEACH, 'ESRS S4': SIG, 'ESRS G1': RED}
+def rowvars(s): return ';'.join(f'--h{j}:{mix(STH[s], p)}' for j, p in enumerate(STP + [.5]))
+LF = (PAPER, MK, LIGHT, OW, SKY2, PEACH)
+Y1S = [('2024', AMB), ('2025', SIG)]; Y1F = [('FY2024-25', AMB), ('FY2025-26', SIG)]
+Y2S = [('2024', PEACH), ('2025', ROSE)]; Y2F = [('FY2024-25', PEACH), ('FY2025-26', ROSE)]
+Y3S = [('2024', WASTE), ('2025', MINT7)]

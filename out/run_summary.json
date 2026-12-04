@@ -1,0 +1,2695 @@
+{
+ "periods": [
+  "CY2024",
+  "CY2025",
+  "CY2026 Jan-May",
+  "FY2024-25",
+  "FY2025-26"
+ ],
+ "headline_period": "CY2025",
+ "metrics": {
+  "EN30": {
+   "name": "Total energy consumption",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 52918.881,
+    "CY2025": 49925.914,
+    "CY2026 Jan-May": 18362.121,
+    "FY2024-25": 51246.379,
+    "FY2025-26": 48497.707
+   },
+   "by": {}
+  },
+  "EN13": {
+   "name": "Energy consumption from fossil sources",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 21324.199,
+    "CY2025": 16292.34,
+    "CY2026 Jan-May": 4065.356,
+    "FY2024-25": 18040.088,
+    "FY2025-26": 14863.12
+   },
+   "by": {}
+  },
+  "EN14": {
+   "name": "Energy consumption from nuclear sources",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "EN22": {
+   "name": "Energy consumption from renewable sources",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 31594.682,
+    "CY2025": 33633.574,
+    "CY2026 Jan-May": 14296.765,
+    "FY2024-25": 33206.291,
+    "FY2025-26": 33634.587
+   },
+   "by": {}
+  },
+  "EN05": {
+   "name": "Fuel consumption from coal and coal products",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "EN10": {
+   "name": "Fuel consumption from crude oil and petroleum products",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 19463.109,
+    "CY2025": 16290.556,
+    "CY2026 Jan-May": 4064.337,
+    "FY2024-25": 18037.714,
+    "FY2025-26": 14861.229
+   },
+   "by": {
+    "Stationary diesel": {
+     "CY2024": 8604.68,
+     "CY2025": 7315.467,
+     "CY2026 Jan-May": 2267.85,
+     "FY2024-25": 8002.386,
+     "FY2025-26": 7101.426
+    },
+    "Mobile diesel and gasoline": {
+     "CY2024": 2592.105,
+     "CY2025": 2192.495,
+     "CY2026 Jan-May": 902.054,
+     "FY2024-25": 2486.591,
+     "FY2025-26": 2247.219
+    },
+    "Propane": {
+     "CY2024": 8266.324,
+     "CY2025": 6782.594,
+     "CY2026 Jan-May": 894.434,
+     "FY2024-25": 7548.737,
+     "FY2025-26": 5512.585
+    }
+   }
+  },
+  "EN07": {
+   "name": "Fuel consumption from natural gas",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "EN11": {
+   "name": "Fuel consumption from other fossil sources",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 2.83,
+    "CY2025": 1.784,
+    "CY2026 Jan-May": 1.019,
+    "FY2024-25": 2.374,
+    "FY2025-26": 1.891
+   },
+   "by": {}
+  },
+  "EN12": {
+   "name": "Purchased electricity from fossil sources (grid)",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 1858.26,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "EN20": {
+   "name": "Purchased renewable electricity (PPA and green tariff)",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 28120.264,
+    "CY2025": 30407.981,
+    "CY2026 Jan-May": 13028.422,
+    "FY2024-25": 29734.025,
+    "FY2025-26": 30597.718
+   },
+   "by": {
+    "Green Tariff": {
+     "CY2024": 1967.204,
+     "CY2026 Jan-May": 110.86,
+     "FY2024-25": 1967.204,
+     "FY2025-26": 110.859
+    },
+    "PPA-Renewable": {
+     "CY2024": 26153.06,
+     "CY2025": 30407.981,
+     "CY2026 Jan-May": 12917.562,
+     "FY2024-25": 27766.821,
+     "FY2025-26": 30486.859
+    }
+   }
+  },
+  "EN21": {
+   "name": "On-site solar electricity consumed",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 3474.418,
+    "CY2025": 3225.593,
+    "CY2026 Jan-May": 1268.343,
+    "FY2024-25": 3472.266,
+    "FY2025-26": 3036.869
+   },
+   "by": {}
+  },
+  "EN40": {
+   "name": "Renewable energy production (on-site solar)",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 3474.418,
+    "CY2025": 3225.593,
+    "CY2026 Jan-May": 1268.343,
+    "FY2024-25": 3472.266,
+    "FY2025-26": 3036.869
+   },
+   "by": {}
+  },
+  "EN31": {
+   "name": "Renewable share of total energy",
+   "unit": "%",
+   "total": {
+    "CY2024": 59.704,
+    "CY2025": 67.367,
+    "CY2026 Jan-May": 77.86,
+    "FY2024-25": 64.797,
+    "FY2025-26": 69.353
+   },
+   "by": {}
+  },
+  "EN32": {
+   "name": "Renewable share of electricity",
+   "unit": "%",
+   "total": {
+    "CY2024": 94.445,
+    "CY2025": 100.0,
+    "CY2026 Jan-May": 100.0,
+    "FY2024-25": 100.0,
+    "FY2025-26": 100.0
+   },
+   "by": {}
+  },
+  "EN33": {
+   "name": "Non-renewable share of total energy",
+   "unit": "%",
+   "total": {
+    "CY2024": 40.296,
+    "CY2025": 32.633,
+    "CY2026 Jan-May": 22.14,
+    "FY2024-25": 35.203,
+    "FY2025-26": 30.647
+   },
+   "by": {}
+  },
+  "GH01": {
+   "name": "Gross Scope 1 GHG emissions (as recorded)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 6601.214,
+    "CY2025": 5507.779,
+    "CY2026 Jan-May": 1445.145,
+    "FY2024-25": 6444.852,
+    "FY2025-26": 4965.636
+   },
+   "by": {
+    "Stationary combustion (diesel)": {
+     "CY2024": 2295.385,
+     "CY2025": 1951.474,
+     "CY2026 Jan-May": 604.972,
+     "FY2024-25": 2134.716,
+     "FY2025-26": 1894.376
+    },
+    "Mobile combustion": {
+     "CY2024": 748.721,
+     "CY2025": 633.532,
+     "CY2026 Jan-May": 259.051,
+     "FY2024-25": 718.525,
+     "FY2025-26": 649.442
+    },
+    "Fugitive refrigerants": {
+     "CY2024": 1631.5,
+     "CY2025": 1343.542,
+     "CY2026 Jan-May": 368.964,
+     "FY2024-25": 1833.447,
+     "FY2025-26": 1135.215
+    },
+    "Process and auxiliary gases": {
+     "CY2024": 1925.608,
+     "CY2025": 1579.23,
+     "CY2026 Jan-May": 212.158,
+     "FY2024-25": 1758.163,
+     "FY2025-26": 1286.603
+    }
+   }
+  },
+  "GH01a": {
+   "name": "Scope 1 stationary diesel by point of use",
+   "unit": "tCO2e",
+   "total": {},
+   "by": {
+    "DG Set": {
+     "CY2024": 33.015,
+     "CY2025": 32.053,
+     "CY2026 Jan-May": 19.041,
+     "FY2024-25": 36.834,
+     "FY2025-26": 28.657
+    },
+    "Engine Testing": {
+     "CY2024": 590.078,
+     "CY2025": 558.834,
+     "CY2026 Jan-May": 252.517,
+     "FY2024-25": 534.886,
+     "FY2025-26": 573.581
+    },
+    "R&D Testing - External Filling": {
+     "CY2024": 299.683,
+     "CY2025": 598.822,
+     "CY2026 Jan-May": 104.737,
+     "FY2024-25": 216.565,
+     "FY2025-26": 566.068
+    },
+    "R&D Testing - Internal Filling": {
+     "CY2024": 1372.608,
+     "CY2025": 761.764,
+     "CY2026 Jan-May": 228.676,
+     "FY2024-25": 1346.431,
+     "FY2025-26": 726.071
+    }
+   }
+  },
+  "GH02": {
+   "name": "Fugitive emissions by gas",
+   "unit": "tCO2e",
+   "total": {},
+   "by": {
+    "Carbon dioxide": {
+     "CY2024": 0.228,
+     "CY2025": 0.298,
+     "CY2026 Jan-May": 0.139,
+     "FY2024-25": 0.273,
+     "FY2025-26": 0.274
+    },
+    "R-134a": {
+     "CY2024": 543.15,
+     "CY2025": 313.65,
+     "CY2026 Jan-May": 189.72,
+     "FY2024-25": 543.15,
+     "FY2025-26": 365.67
+    },
+    "R-22": {
+     "CY2024": 305.76,
+     "CY2025": 237.16,
+     "CY2026 Jan-May": 7.84,
+     "FY2024-25": 395.92,
+     "FY2025-26": 131.32
+    },
+    "R-32": {
+     "CY2024": 16.962,
+     "CY2025": 15.034,
+     "CY2026 Jan-May": 11.565,
+     "FY2024-25": 18.504,
+     "FY2025-26": 11.95
+    },
+    "R-407C": {
+     "CY2024": 85.0,
+     "CY2025": 34.0,
+     "CY2026 Jan-May": 8.5,
+     "FY2024-25": 98.6,
+     "FY2025-26": 17.0
+    },
+    "R-410A": {
+     "CY2024": 680.4,
+     "CY2025": 743.4,
+     "CY2026 Jan-May": 151.2,
+     "FY2024-25": 777.0,
+     "FY2025-26": 609.0
+    }
+   }
+  },
+  "GH03": {
+   "name": "Scope 1 excluding R-22 (GHG Protocol basket)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 6295.454,
+    "CY2025": 5270.619,
+    "CY2026 Jan-May": 1437.305,
+    "FY2024-25": 6048.932,
+    "FY2025-26": 4834.316
+   },
+   "by": {}
+  },
+  "GH04": {
+   "name": "R-22 (HCFC, ozone-depleting) topped up",
+   "unit": "kg",
+   "total": {
+    "CY2024": 156.0,
+    "CY2025": 121.0,
+    "CY2026 Jan-May": 4.0,
+    "FY2024-25": 202.0,
+    "FY2025-26": 67.0
+   },
+   "by": {}
+  },
+  "GH04t": {
+   "name": "R-22 expressed as CO2e",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 305.76,
+    "CY2025": 237.16,
+    "CY2026 Jan-May": 7.84,
+    "FY2024-25": 395.92,
+    "FY2025-26": 131.32
+   },
+   "by": {}
+  },
+  "GH05": {
+   "name": "Share of Scope 1 under the EU ETS",
+   "unit": "%",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "GH10": {
+   "name": "Gross Scope 2 GHG emissions, location-based",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 21414.29,
+    "CY2025": 20783.525,
+    "CY2026 Jan-May": 8794.185,
+    "FY2024-25": 21111.158,
+    "FY2025-26": 20653.46
+   },
+   "by": {}
+  },
+  "GH10x": {
+   "name": "Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 1393.327,
+    "CY2025": 1340.973,
+    "CY2026 Jan-May": 544.901,
+    "FY2024-25": 1378.728,
+    "FY2025-26": 1268.619
+   },
+   "by": {}
+  },
+  "GH11": {
+   "name": "Gross Scope 2 GHG emissions, market-based",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 1350.955,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "GH30": {
+   "name": "Scope 1 + 2 (location-based)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 28015.504,
+    "CY2025": 26291.304,
+    "CY2026 Jan-May": 10239.329,
+    "FY2024-25": 27556.009,
+    "FY2025-26": 25619.095
+   },
+   "by": {}
+  },
+  "GH31": {
+   "name": "Scope 1 + 2 (market-based)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 7952.169,
+    "CY2025": 5507.779,
+    "CY2026 Jan-May": 1445.145,
+    "FY2024-25": 6444.852,
+    "FY2025-26": 4965.636
+   },
+   "by": {}
+  },
+  "GH40": {
+   "name": "Biogenic CO2 from biomass",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "GH20": {
+   "name": "Scope 3: vehicle deliveries by road and rail",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": null,
+    "CY2025": null,
+    "CY2026 Jan-May": 5253.909,
+    "FY2024-25": null,
+    "FY2025-26": 5253.909
+   },
+   "by": {
+    "Road": {
+     "CY2024": null,
+     "CY2025": null,
+     "CY2026 Jan-May": 5239.441,
+     "FY2024-25": null,
+     "FY2025-26": 5239.441
+    },
+    "Rail": {
+     "CY2024": null,
+     "CY2025": null,
+     "CY2026 Jan-May": 14.468,
+     "FY2024-25": null,
+     "FY2025-26": 14.468
+    }
+   }
+  },
+  "GH21": {
+   "name": "Road delivery emissions by destination state",
+   "unit": "tCO2e",
+   "total": {},
+   "by": {
+    "Andra Pradesh": {
+     "CY2026 Jan-May": 245.761,
+     "FY2025-26": 245.761
+    },
+    "Arunachal Pradesh": {
+     "CY2026 Jan-May": 54.791,
+     "FY2025-26": 54.791
+    },
+    "Assam": {
+     "CY2026 Jan-May": 63.287,
+     "FY2025-26": 63.287
+    },
+    "Bihar": {
+     "CY2026 Jan-May": 34.175,
+     "FY2025-26": 34.175
+    },
+    "Chhattisgarh": {
+     "CY2026 Jan-May": 145.834,
+     "FY2025-26": 145.834
+    },
+    "Delhi": {
+     "CY2026 Jan-May": 106.704,
+     "FY2025-26": 106.704
+    },
+    "Goa": {
+     "CY2026 Jan-May": 7.926,
+     "FY2025-26": 7.926
+    },
+    "Gujarat": {
+     "CY2026 Jan-May": 550.16,
+     "FY2025-26": 550.16
+    },
+    "Haryana": {
+     "CY2026 Jan-May": 491.734,
+     "FY2025-26": 491.734
+    },
+    "Himachal Pradesh": {
+     "CY2026 Jan-May": 158.145,
+     "FY2025-26": 158.145
+    },
+    "Jammu and Kashmir": {
+     "CY2026 Jan-May": 23.904,
+     "FY2025-26": 23.904
+    },
+    "Jharkhand": {
+     "CY2026 Jan-May": 101.904,
+     "FY2025-26": 101.904
+    },
+    "Karnataka": {
+     "CY2026 Jan-May": 331.38,
+     "FY2025-26": 331.38
+    },
+    "Kerala": {
+     "CY2026 Jan-May": 280.252,
+     "FY2025-26": 280.252
+    },
+    "Madhya Pradesh": {
+     "CY2026 Jan-May": 177.993,
+     "FY2025-26": 177.993
+    },
+    "Maharashtra": {
+     "CY2026 Jan-May": 647.455,
+     "FY2025-26": 647.455
+    },
+    "Mizoram": {
+     "CY2026 Jan-May": 29.601,
+     "FY2025-26": 29.601
+    },
+    "Nagaland": {
+     "CY2026 Jan-May": 11.552,
+     "FY2025-26": 11.552
+    },
+    "Orissa": {
+     "CY2026 Jan-May": 216.735,
+     "FY2025-26": 216.735
+    },
+    "Punjab": {
+     "CY2026 Jan-May": 365.743,
+     "FY2025-26": 365.743
+    },
+    "Rajasthan": {
+     "CY2026 Jan-May": 426.63,
+     "FY2025-26": 426.63
+    },
+    "Tamil Nadu": {
+     "CY2026 Jan-May": 158.953,
+     "FY2025-26": 158.953
+    },
+    "Telangana": {
+     "CY2026 Jan-May": 142.221,
+     "FY2025-26": 142.221
+    },
+    "Uttar Pradesh": {
+     "CY2026 Jan-May": 98.389,
+     "FY2025-26": 98.389
+    },
+    "Uttarakhand": {
+     "CY2026 Jan-May": 36.626,
+     "FY2025-26": 36.626
+    },
+    "West Bengal": {
+     "CY2026 Jan-May": 331.585,
+     "FY2025-26": 331.585
+    }
+   }
+  },
+  "GH50": {
+   "name": "Change in Scope 1 + 2 (market-based), CY2024 to CY2025",
+   "unit": "tCO2e",
+   "total": {
+    "CY2025": -2444.39
+   },
+   "by": {}
+  },
+  "GH51": {
+   "name": "Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",
+   "unit": "tCO2e",
+   "total": {
+    "CY2025": -2444.39
+   },
+   "by": {
+    "Scope 1: stationary diesel": {
+     "CY2025": -343.911
+    },
+    "Scope 1: process and auxiliary gases": {
+     "CY2025": -346.378
+    },
+    "Scope 1: refrigerant top-ups": {
+     "CY2025": -287.958
+    },
+    "Scope 1: company vehicles": {
+     "CY2025": -115.189
+    },
+    "Scope 2 market-based: purchased power": {
+     "CY2025": -1350.955
+    }
+   }
+  },
+  "VC10": {
+   "name": "Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 2465934.003
+   },
+   "by": {
+    "Scope 1 (screened)": {
+     "CY2024": 649312.093
+    },
+    "Scope 2": {
+     "CY2024": 1816621.91
+    }
+   }
+  },
+  "VC11": {
+   "name": "Supplier-reported Scope 1 + 2 as recorded (before screening)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 3174677.787
+   },
+   "by": {}
+  },
+  "VC12": {
+   "name": "Supplier Scope 1 + 2 on approved rows only (screened)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 2463513.146
+   },
+   "by": {}
+  },
+  "VC20": {
+   "name": "Supplier electricity reported",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 4070185.31
+   },
+   "by": {}
+  },
+  "VC21": {
+   "name": "Supplier renewable share of electricity",
+   "unit": "%",
+   "total": {
+    "CY2024": 36.764
+   },
+   "by": {}
+  },
+  "VC01": {
+   "name": "Supplier plants with any energy return",
+   "unit": "% of plants",
+   "total": {
+    "CY2024": 45.2
+   },
+   "by": {}
+  },
+  "LOC1": {
+   "name": "Supplier plants located by PIN code",
+   "unit": "plants",
+   "total": {
+    "CY2024": 460
+   },
+   "by": {}
+  },
+  "FN01": {
+   "name": "Revenue FY2024-25 (public filing)",
+   "unit": "₹ crore",
+   "total": {
+    "FY2024-25": 10430.9
+   },
+   "by": {}
+  },
+  "FN02": {
+   "name": "Cumulative gross investment already made in India (public statement)",
+   "unit": "₹ crore",
+   "total": {
+    "FY2025-26": 10500.0
+   },
+   "by": {}
+  },
+  "FN03": {
+   "name": "EBITDA FY2024-25 (public financial data)",
+   "unit": "₹ crore",
+   "total": {
+    "FY2024-25": 588.9
+   },
+   "by": {}
+  },
+  "FN10": {
+   "name": "Employees head count (as at 31 Mar 2024)",
+   "unit": "people",
+   "total": {
+    "CY2024": 3542.0
+   },
+   "by": {}
+  },
+  "FN20": {
+   "name": "Climate and weather cost: EBITDA lost in an average year (modelled)",
+   "unit": "₹ crore",
+   "total": {
+    "FY2024-25": 26.0
+   },
+   "by": {}
+  },
+  "FN21": {
+   "name": "Climate and weather cost: EBITDA lost in a 1-in-20 year (modelled)",
+   "unit": "₹ crore",
+   "total": {
+    "FY2024-25": 50.0
+   },
+   "by": {}
+  },
+  "FN30": {
+   "name": "Water need estimate (group intensity times DICV volume)",
+   "unit": "m3",
+   "total": {
+    "CY2025": 261565.0
+   },
+   "by": {}
+  },
+  "FN31": {
+   "name": "Water discharge (stated zero liquid discharge)",
+   "unit": "m3",
+   "total": {
+    "CY2025": 0.0
+   },
+   "by": {}
+  },
+  "FN32": {
+   "name": "Rainwater storage pond capacity",
+   "unit": "m3",
+   "total": {
+    "CY2025": 60000.0
+   },
+   "by": {}
+  },
+  "FN40": {
+   "name": "Emissions avoided by the renewable power switch (company statement)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2025": 22970.0
+   },
+   "by": {}
+  },
+  "PR01": {
+   "name": "Vehicles built",
+   "unit": "units",
+   "total": {
+    "CY2024": 25327.0,
+    "CY2025": 26728.0,
+    "CY2026 Jan-May": 11701.0,
+    "FY2024-25": 23474.0,
+    "FY2025-26": 27309.0
+   },
+   "by": {}
+  },
+  "WS02": {
+   "name": "Hazardous waste generated",
+   "unit": "t",
+   "total": {
+    "CY2024": 408.048,
+    "CY2025": 336.658,
+    "CY2026 Jan-May": 255.55,
+    "FY2024-25": 340.478,
+    "FY2025-26": 406.241
+   },
+   "by": {}
+  },
+  "WS01": {
+   "name": "Hazardous waste by stream",
+   "unit": "t",
+   "total": {},
+   "by": {
+    "12.1-Acidic and Alkaline Residues": {
+     "CY2024": 0.0,
+     "CY2025": 0.0,
+     "CY2026 Jan-May": 0.01,
+     "FY2024-25": 0.0,
+     "FY2025-26": 0.01
+    },
+    "12.5-Phosphate Sludge": {
+     "CY2024": 4.13,
+     "CY2025": 8.995,
+     "CY2026 Jan-May": 4.7,
+     "FY2024-25": 3.66,
+     "FY2025-26": 11.185
+    },
+    "20.2-Spent solvents": {
+     "CY2024": 11.552,
+     "CY2025": 1.634,
+     "CY2026 Jan-May": 0.0,
+     "FY2024-25": 10.061,
+     "FY2025-26": 0.0
+    },
+    "21.1-Process wastes, residues and sludge": {
+     "CY2024": 204.084,
+     "CY2025": 143.617,
+     "CY2026 Jan-May": 81.082,
+     "FY2024-25": 165.944,
+     "FY2025-26": 162.747
+    },
+    "23.1-Wastes or residues": {
+     "CY2024": 7.647,
+     "CY2025": 0.951,
+     "CY2026 Jan-May": 0.0,
+     "FY2024-25": 7.186,
+     "FY2025-26": 0.0
+    },
+    "33.1-Empty barrels/containers/liners contaminated": {
+     "CY2024": 80.793,
+     "CY2025": 73.649,
+     "CY2026 Jan-May": 31.849,
+     "FY2024-25": 70.23,
+     "FY2025-26": 76.033
+    },
+    "35.3 Chemical Sludge": {
+     "CY2024": 80.59,
+     "CY2025": 84.475,
+     "CY2026 Jan-May": 128.59,
+     "FY2024-25": 60.8,
+     "FY2025-26": 134.645
+    },
+    "5.1-Used or spent oil": {
+     "CY2024": 5.86,
+     "CY2025": 10.53,
+     "CY2026 Jan-May": 4.4,
+     "FY2024-25": 8.227,
+     "FY2025-26": 9.163
+    },
+    "5.2-Wastes/residues containing oil": {
+     "CY2024": 13.392,
+     "CY2025": 12.807,
+     "CY2026 Jan-May": 4.919,
+     "FY2024-25": 14.37,
+     "FY2025-26": 12.458
+    }
+   }
+  },
+  "WS06": {
+   "name": "Hazardous waste by shop floor",
+   "unit": "t",
+   "total": {},
+   "by": {
+    "Bus Plant": {
+     "CY2024": 33.964,
+     "CY2025": 36.865,
+     "CY2026 Jan-May": 17.962,
+     "FY2024-25": 31.304,
+     "FY2025-26": 39.456
+    },
+    "CIW": {
+     "CY2024": 5.232,
+     "CY2025": 3.328,
+     "CY2026 Jan-May": 1.409,
+     "FY2024-25": 4.143,
+     "FY2025-26": 3.464
+    },
+    "Cab tirm": {
+     "CY2024": 5.734,
+     "CY2025": 5.445,
+     "CY2026 Jan-May": 2.365,
+     "FY2024-25": 5.499,
+     "FY2025-26": 5.365
+    },
+    "DPAC LAB/Tool Grip": {
+     "CY2024": 0.0,
+     "CY2025": 0.03,
+     "CY2026 Jan-May": 0.0,
+     "FY2024-25": 0.0,
+     "FY2025-26": 0.03
+    },
+    "ETP": {
+     "CY2024": 80.64,
+     "CY2025": 84.51,
+     "CY2026 Jan-May": 128.598,
+     "FY2024-25": 60.85,
+     "FY2025-26": 134.68
+    },
+    "FBV / EOL": {
+     "CY2024": 6.201,
+     "CY2025": 2.41,
+     "CY2026 Jan-May": 0.9,
+     "FY2024-25": 6.325,
+     "FY2025-26": 1.719
+    },
+    "FM & Others": {
+     "CY2024": 58.051,
+     "FY2024-25": 33.82
+    },
+    "IPL": {
+     "CY2024": 27.161,
+     "CY2025": 30.93,
+     "CY2026 Jan-May": 13.778,
+     "FY2024-25": 24.898,
+     "FY2025-26": 31.905
+    },
+    "PTI Transmission": {
+     "CY2024": 0.935,
+     "CY2025": 1.83,
+     "CY2026 Jan-May": 1.174,
+     "FY2024-25": 0.8,
+     "FY2025-26": 2.547
+    },
+    "PTI –Engine": {
+     "CY2024": 39.323,
+     "CY2025": 33.645,
+     "CY2026 Jan-May": 11.021,
+     "FY2024-25": 43.866,
+     "FY2025-26": 25.201
+    },
+    "Paint": {
+     "CY2024": 145.1,
+     "CY2025": 88.045,
+     "CY2026 Jan-May": 64.011,
+     "FY2024-25": 108.631,
+     "FY2025-26": 118.527
+    },
+    "QM LAB": {
+     "CY2024": 0.497,
+     "CY2025": 0.414,
+     "CY2026 Jan-May": 0.185,
+     "FY2024-25": 0.678,
+     "FY2025-26": 0.211
+    },
+    "QM PTI": {
+     "CY2024": 0.303,
+     "CY2025": 0.15,
+     "CY2026 Jan-May": 0.105,
+     "FY2024-25": 0.1,
+     "FY2025-26": 0.215
+    },
+    "R&D": {
+     "CY2024": 3.972,
+     "CY2025": 3.443,
+     "CY2026 Jan-May": 2.01,
+     "FY2024-25": 4.899,
+     "FY2025-26": 3.169
+    },
+    "VA": {
+     "CY2024": 0.52,
+     "CY2025": 0.539,
+     "CY2026 Jan-May": 0.115,
+     "FY2024-25": 0.527,
+     "FY2025-26": 0.472
+    },
+    "VCC": {
+     "CY2024": 0.415,
+     "CY2025": 1.673,
+     "CY2026 Jan-May": 0.103,
+     "FY2024-25": 1.148,
+     "FY2025-26": 0.943
+    },
+    "PE&S - Others": {
+     "CY2025": 43.401,
+     "CY2026 Jan-May": 11.814,
+     "FY2024-25": 12.99,
+     "FY2025-26": 38.337
+    }
+   }
+  },
+  "WS03": {
+   "name": "Non-hazardous waste generated",
+   "unit": "t",
+   "total": {
+    "CY2024": 5740.65,
+    "CY2025": 5640.0,
+    "CY2026 Jan-May": 2390.9,
+    "FY2024-25": 5307.5,
+    "FY2025-26": 5894.3
+   },
+   "by": {}
+  },
+  "WS04": {
+   "name": "Non-hazardous waste by stream",
+   "unit": "t",
+   "total": {},
+   "by": {
+    "Aluminium": {
+     "CY2024": 38.22,
+     "CY2025": 43.1,
+     "CY2026 Jan-May": 13.8,
+     "FY2024-25": 38.97,
+     "FY2025-26": 39.9
+    },
+    "Aluminium Cables": {
+     "CY2024": 3.86,
+     "CY2025": 3.4,
+     "CY2026 Jan-May": 2.7,
+     "FY2024-25": 3.86,
+     "FY2025-26": 6.1
+    },
+    "Batteries": {
+     "CY2024": 85.5,
+     "CY2025": 55.6,
+     "CY2026 Jan-May": 17.3,
+     "FY2024-25": 91.11,
+     "FY2025-26": 60.8
+    },
+    "Brass": {
+     "CY2024": 0.0,
+     "CY2025": 1.4,
+     "CY2026 Jan-May": 1.0,
+     "FY2024-25": 0.0,
+     "FY2025-26": 2.4
+    },
+    "Cable Copper": {
+     "CY2024": 0.0,
+     "CY2025": 1.9,
+     "CY2026 Jan-May": 1.1,
+     "FY2024-25": 0.0,
+     "FY2025-26": 3.0
+    },
+    "Carton": {
+     "CY2024": 897.95,
+     "CY2025": 919.1,
+     "CY2026 Jan-May": 389.0,
+     "FY2024-25": 879.85,
+     "FY2025-26": 925.9
+    },
+    "Copper": {
+     "CY2024": 0.0,
+     "CY2025": 1.4,
+     "CY2026 Jan-May": 0.6,
+     "FY2024-25": 0.0,
+     "FY2025-26": 2.0
+    },
+    "E Waste": {
+     "CY2024": 32.68,
+     "CY2025": 16.5,
+     "CY2026 Jan-May": 17.6,
+     "FY2024-25": 26.27,
+     "FY2025-26": 22.9
+    },
+    "General Waste": {
+     "CY2024": 10.16,
+     "CY2025": 12.4,
+     "CY2026 Jan-May": 1.6,
+     "FY2024-25": 10.48,
+     "FY2025-26": 9.8
+    },
+    "Glass": {
+     "CY2024": 5.57,
+     "CY2025": 12.8,
+     "CY2026 Jan-May": 3.1,
+     "FY2024-25": 9.17,
+     "FY2025-26": 12.3
+    },
+    "Mild Steel": {
+     "CY2024": 1493.85,
+     "CY2025": 1633.2,
+     "CY2026 Jan-May": 751.7,
+     "FY2024-25": 1335.86,
+     "FY2025-26": 1762.7
+    },
+    "Plastic": {
+     "CY2024": 57.26,
+     "CY2025": 43.6,
+     "CY2026 Jan-May": 19.6,
+     "FY2024-25": 43.67,
+     "FY2025-26": 46.9
+    },
+    "Saw Dust": {
+     "CY2024": 218.3,
+     "CY2025": 167.1,
+     "CY2026 Jan-May": 60.7,
+     "FY2024-25": 191.23,
+     "FY2025-26": 172.4
+    },
+    "Tyre": {
+     "CY2024": 273.29,
+     "CY2025": 240.0,
+     "CY2026 Jan-May": 55.2,
+     "FY2024-25": 222.49,
+     "FY2025-26": 265.1
+    },
+    "Wood": {
+     "CY2024": 1260.63,
+     "CY2025": 1189.6,
+     "CY2026 Jan-May": 481.6,
+     "FY2024-25": 1181.17,
+     "FY2025-26": 1219.9
+    },
+    "Zero waste": {
+     "CY2024": 1363.38,
+     "CY2025": 1298.9,
+     "CY2026 Jan-May": 574.3,
+     "FY2024-25": 1273.37,
+     "FY2025-26": 1342.2
+    }
+   }
+  },
+  "WS05": {
+   "name": "Total waste generated",
+   "unit": "t",
+   "total": {
+    "CY2024": 6148.698,
+    "CY2025": 5976.658,
+    "CY2026 Jan-May": 2646.45,
+    "FY2024-25": 5647.978,
+    "FY2025-26": 6300.541
+   },
+   "by": {}
+  },
+  "WS07": {
+   "name": "Waste diverted from disposal",
+   "unit": "t",
+   "total": {
+    "CY2024": 6113.03,
+    "CY2025": 5976.658,
+    "CY2026 Jan-May": 2646.45,
+    "FY2024-25": 5641.59,
+    "FY2025-26": 6300.541
+   },
+   "by": {}
+  },
+  "WS08": {
+   "name": "Waste directed to disposal",
+   "unit": "t",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "WS09": {
+   "name": "Share of waste diverted from disposal",
+   "unit": "%",
+   "total": {
+    "CY2024": 99.42,
+    "CY2025": 100.0,
+    "CY2026 Jan-May": 100.0,
+    "FY2024-25": 99.887,
+    "FY2025-26": 100.0
+   },
+   "by": {}
+  },
+  "WS12": {
+   "name": "Share of waste directed to disposal",
+   "unit": "%",
+   "total": {
+    "CY2024": 0.0,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.0,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "WS13": {
+   "name": "Share of waste with unknown destination",
+   "unit": "%",
+   "total": {
+    "CY2024": 0.58,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.113,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "WS14": {
+   "name": "Waste disposed",
+   "unit": "t",
+   "total": {
+    "CY2024": 6113.03,
+    "CY2025": 5979.6,
+    "FY2024-25": 5641.59
+   },
+   "by": {
+    "Co-processed": {
+     "CY2024": 211.74,
+     "CY2025": 171.7,
+     "FY2024-25": 193.19
+    },
+    "Recycled": {
+     "CY2024": 4367.37,
+     "CY2025": 4378.3,
+     "FY2024-25": 4044.74
+    },
+    "Reused": {
+     "CY2024": 1533.92,
+     "CY2025": 1429.6,
+     "FY2024-25": 1403.66
+    }
+   }
+  },
+  "WS15": {
+   "name": "Waste disposed by category",
+   "unit": "t",
+   "total": {},
+   "by": {
+    "Hazardous": {
+     "CY2024": 372.38,
+     "CY2025": 339.6,
+     "FY2024-25": 334.09
+    },
+    "Non-Hazardous": {
+     "CY2024": 5740.65,
+     "CY2025": 5640.0,
+     "FY2024-25": 5307.5
+    }
+   }
+  },
+  "WS16": {
+   "name": "Waste generated and not yet disposed (held on site)",
+   "unit": "t",
+   "total": {
+    "CY2024": 35.668,
+    "CY2025": -2.942,
+    "FY2024-25": 6.388
+   },
+   "by": {
+    "Hazardous": {
+     "CY2024": 35.668,
+     "CY2025": -2.942,
+     "FY2024-25": 6.388
+    },
+    "Non-hazardous": {
+     "CY2024": 0.0,
+     "CY2025": 0.0,
+     "FY2024-25": -0.0
+    }
+   }
+  },
+  "WS10": {
+   "name": "Waste by ESRS treatment",
+   "unit": "t",
+   "total": {},
+   "by": {
+    "Other recovery": {
+     "CY2024": 211.74,
+     "CY2025": 171.7,
+     "CY2026 Jan-May": 86.011,
+     "FY2024-25": 193.19,
+     "FY2025-26": 175.215
+    },
+    "Preparation for reuse": {
+     "CY2024": 1533.92,
+     "CY2025": 1429.6,
+     "CY2026 Jan-May": 536.8,
+     "FY2024-25": 1403.66,
+     "FY2025-26": 1485.0
+    },
+    "Recycling": {
+     "CY2024": 4367.37,
+     "CY2025": 4378.3,
+     "CY2026 Jan-May": 2023.639,
+     "FY2024-25": 4044.74,
+     "FY2025-26": 4640.326
+    },
+    "Held on site, not yet disposed": {
+     "CY2024": 35.668,
+     "FY2024-25": 6.388
+    }
+   }
+  },
+  "WS11": {
+   "name": "Hazardous waste as % of statutory annual limit",
+   "unit": "%",
+   "total": {
+    "CY2024": 45.582,
+    "CY2025": 37.607
+   },
+   "by": {
+    "5.1-Used or spent oil": {
+     "CY2024": 9.767,
+     "CY2025": 17.55
+    },
+    "5.2-Wastes/residues containing oil": {
+     "CY2024": 27.9,
+     "CY2025": 26.681
+    },
+    "12.1-Acidic and Alkaline Residues": {
+     "CY2024": 0.0,
+     "CY2025": 0.0
+    },
+    "12.5-Phosphate Sludge": {
+     "CY2024": 16.52,
+     "CY2025": 35.98
+    },
+    "20.2-Spent solvents": {
+     "CY2024": 25.671,
+     "CY2025": 3.631
+    },
+    "21.1-Process wastes, residues and sludge": {
+     "CY2024": 81.634,
+     "CY2025": 57.447
+    },
+    "23.1-Wastes or residues": {
+     "CY2024": 159.312,
+     "CY2025": 19.813
+    },
+    "33.1-Empty barrels/containers/liners contaminated": {
+     "CY2024": 80.793,
+     "CY2025": 73.649
+    },
+    "35.3 Chemical Sludge": {
+     "CY2024": 22.386,
+     "CY2025": 23.465
+    }
+   }
+  },
+  "WA01": {
+   "name": "Total water withdrawn",
+   "unit": "m3",
+   "total": {
+    "CY2024": 287208.0,
+    "CY2025": 313861.0,
+    "CY2026 Jan-May": 115902.0,
+    "FY2024-25": 291725.0,
+    "FY2025-26": 297817.0
+   },
+   "by": {
+    "Ground Water": {
+     "CY2024": 0.0,
+     "CY2025": 0.0,
+     "CY2026 Jan-May": 0.0,
+     "FY2024-25": 0.0,
+     "FY2025-26": 0.0
+    },
+    "Harvested rainwater (pond)": {
+     "CY2024": 286038.0,
+     "CY2025": 313861.0,
+     "CY2026 Jan-May": 115902.0,
+     "FY2024-25": 290555.0,
+     "FY2025-26": 297817.0
+    },
+    "SIPCOT treated water": {
+     "CY2024": 1170.0,
+     "FY2024-25": 1170.0
+    },
+    "Third-party water (other)": {
+     "CY2024": 0.0,
+     "CY2025": 0.0,
+     "CY2026 Jan-May": 0.0,
+     "FY2024-25": 0.0,
+     "FY2025-26": 0.0
+    }
+   }
+  },
+  "WA04": {
+   "name": "Total water consumption",
+   "unit": "m3",
+   "total": {
+    "CY2024": 287208.0,
+    "CY2025": 313861.0,
+    "CY2026 Jan-May": 115902.0,
+    "FY2024-25": 291725.0,
+    "FY2025-26": 297817.0
+   },
+   "by": {}
+  },
+  "WA02": {
+   "name": "Water used on site, by purpose",
+   "unit": "m3",
+   "total": {
+    "CY2024": null,
+    "CY2025": 489213.18,
+    "CY2026 Jan-May": 198405.0,
+    "FY2024-25": 132592.76,
+    "FY2025-26": 478215.42
+   },
+   "by": {
+    "Cooling": {
+     "CY2025": 13524.1,
+     "CY2026 Jan-May": 5345.0,
+     "FY2024-25": 2838.8,
+     "FY2025-26": 13727.3
+    },
+    "Domestic / Sanitation": {
+     "CY2025": 340084.08,
+     "CY2026 Jan-May": 134884.0,
+     "FY2024-25": 96767.96,
+     "FY2025-26": 327310.12
+    },
+    "Landscaping / Gardening": {
+     "CY2025": 135605.0,
+     "CY2026 Jan-May": 58176.0,
+     "FY2024-25": 32986.0,
+     "FY2025-26": 137178.0
+    }
+   }
+  },
+  "WA03": {
+   "name": "Total water recycled and reused",
+   "unit": "m3",
+   "total": {
+    "CY2024": null,
+    "CY2025": 188393.1,
+    "CY2026 Jan-May": 82483.0,
+    "FY2024-25": 44461.8,
+    "FY2025-26": 193420.3
+   },
+   "by": {
+    "Bus STP Treated Water": {
+     "CY2025": 34778.0,
+     "CY2026 Jan-May": 12654.0,
+     "FY2024-25": 5785.0,
+     "FY2025-26": 37562.0
+    },
+    "ETP RO Permeate": {
+     "CY2025": 13524.1,
+     "CY2026 Jan-May": 5345.0,
+     "FY2024-25": 2838.8,
+     "FY2025-26": 13727.3
+    },
+    "ETP RO Reject": {
+     "CY2025": 47085.0,
+     "CY2026 Jan-May": 24002.0,
+     "FY2024-25": 11200.0,
+     "FY2025-26": 50662.0
+    },
+    "STP Treated Water": {
+     "CY2025": 39264.0,
+     "CY2026 Jan-May": 18962.0,
+     "FY2024-25": 8637.0,
+     "FY2025-26": 42515.0
+    },
+    "Truck STP Treated Water": {
+     "CY2025": 53742.0,
+     "CY2026 Jan-May": 21520.0,
+     "FY2024-25": 16001.0,
+     "FY2025-26": 48954.0
+    }
+   }
+  },
+  "WA07": {
+   "name": "Share of withdrawal bought from third parties",
+   "unit": "%",
+   "total": {
+    "CY2024": 0.407,
+    "CY2025": 0.0,
+    "CY2026 Jan-May": 0.0,
+    "FY2024-25": 0.401,
+    "FY2025-26": 0.0
+   },
+   "by": {}
+  },
+  "IN01": {
+   "name": "Energy per vehicle built",
+   "unit": "MWh",
+   "total": {
+    "CY2024": 2.089,
+    "CY2025": 1.868,
+    "CY2026 Jan-May": 1.569,
+    "FY2024-25": 2.183,
+    "FY2025-26": 1.776
+   },
+   "by": {}
+  },
+  "IN02": {
+   "name": "Scope 1+2 (location-based) per vehicle built",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 1.106,
+    "CY2025": 0.984,
+    "CY2026 Jan-May": 0.875,
+    "FY2024-25": 1.174,
+    "FY2025-26": 0.938
+   },
+   "by": {}
+  },
+  "IN03": {
+   "name": "Scope 1+2 (market-based) per vehicle built",
+   "unit": "tCO2e",
+   "total": {
+    "CY2024": 0.314,
+    "CY2025": 0.206,
+    "CY2026 Jan-May": 0.124,
+    "FY2024-25": 0.275,
+    "FY2025-26": 0.182
+   },
+   "by": {}
+  },
+  "IN04": {
+   "name": "Waste per vehicle built",
+   "unit": "kg",
+   "total": {
+    "CY2024": 242.772,
+    "CY2025": 223.61,
+    "CY2026 Jan-May": 226.173,
+    "FY2024-25": 240.606,
+    "FY2025-26": 230.713
+   },
+   "by": {}
+  },
+  "IN05": {
+   "name": "Hazardous waste per vehicle built",
+   "unit": "kg",
+   "total": {
+    "CY2024": 16.111,
+    "CY2025": 12.596,
+    "CY2026 Jan-May": 21.84,
+    "FY2024-25": 14.504,
+    "FY2025-26": 14.876
+   },
+   "by": {}
+  },
+  "IN06": {
+   "name": "Water withdrawn per vehicle built",
+   "unit": "m3",
+   "total": {
+    "CY2024": 11.34,
+    "CY2025": 11.743,
+    "CY2026 Jan-May": 9.905,
+    "FY2024-25": 12.428,
+    "FY2025-26": 10.905
+   },
+   "by": {}
+  },
+  "WA06": {
+   "name": "Share of water used that is recycled",
+   "unit": "%",
+   "total": {
+    "CY2025": 38.509,
+    "CY2026 Jan-May": 41.573,
+    "FY2024-25": 33.533,
+    "FY2025-26": 40.446
+   },
+   "by": {}
+  },
+  "SO01": {
+   "name": "Employees (head count)",
+   "unit": "people",
+   "total": {
+    "CY2024": 2229.0
+   },
+   "by": {
+    "Male": {
+     "CY2024": 2008.0
+    },
+    "Female": {
+     "CY2024": 221.0
+    }
+   }
+  },
+  "SO02": {
+   "name": "Women in the workforce",
+   "unit": "%",
+   "total": {
+    "CY2024": 9.915
+   },
+   "by": {}
+  },
+  "SO03": {
+   "name": "Women in senior management (L4 and above)",
+   "unit": "%",
+   "total": {
+    "CY2024": 5.0
+   },
+   "by": {}
+  },
+  "SO04": {
+   "name": "Women on the board",
+   "unit": "%",
+   "total": {
+    "CY2024": 0.0
+   },
+   "by": {}
+  },
+  "SO05": {
+   "name": "Training hours, all employees",
+   "unit": "hours",
+   "total": {
+    "CY2024": 112050.6
+   },
+   "by": {
+    "Technical · female": {
+     "CY2024": 1576.0
+    },
+    "Technical · male": {
+     "CY2024": 12628.0
+    },
+    "Non-technical · female": {
+     "CY2024": 16345.6
+    },
+    "Non-technical · male": {
+     "CY2024": 81501.0
+    }
+   }
+  },
+  "SO06": {
+   "name": "Average training hours per employee",
+   "unit": "hours",
+   "total": {
+    "CY2024": 50.269
+   },
+   "by": {
+    "Female": {
+     "CY2024": 81.093
+    },
+    "Male": {
+     "CY2024": 46.877
+    }
+   }
+  },
+  "SO07": {
+   "name": "Total injury frequency rate (TIFR), December cumulative",
+   "unit": "per million hours",
+   "total": {
+    "CY2024": 3.049
+   },
+   "by": {}
+  },
+  "SO08": {
+   "name": "Lost-time injury frequency rate (LTIFR), December cumulative",
+   "unit": "per million hours",
+   "total": {
+    "CY2024": 0.136
+   },
+   "by": {}
+  },
+  "GO01": {
+   "name": "Mandatory compliance training participation",
+   "unit": "%",
+   "total": {
+    "CY2024": 95.0
+   },
+   "by": {}
+  },
+  "GO02": {
+   "name": "Functions at risk covered by training programmes",
+   "unit": "%",
+   "total": {
+    "CY2024": 100.0
+   },
+   "by": {}
+  },
+  "GH22": {
+   "name": "Scope 3.4 inbound road transport (client calculation)",
+   "unit": "tCO2e",
+   "total": {
+    "CY2026 Jan-May": 2135.3
+   },
+   "by": {
+    "Fuel-based method, two months": {
+     "CY2026 Jan-May": 947.5
+    }
+   }
+  }
+ },
+ "coverage": {
+  "No DICV data": 285,
+  "Narrative evidence": 38,
+  "Partly quantified": 15,
+  "Quantified": 21
+ },
+ "materiality": {
+  "Always reported (technical)": 6,
+  "Mandatory (ESRS 2)": 88,
+  "Material (group)": 202,
+  "Review: group not material, DICV risks found": 31,
+  "Not material (group)": 32
+ },
+ "materiality_by_standard": {
+  "ESRS 2": {
+   "Always reported (technical)": 6,
+   "Mandatory (ESRS 2)": 88
+  },
+  "ESRS E1": {
+   "Material (group)": 87
+  },
+  "ESRS E2": {
+   "Material (group)": 3,
+   "Review: group not material, DICV risks found": 5,
+   "Not material (group)": 12
+  },
+  "ESRS E3": {
+   "Review: group not material, DICV risks found": 11
+  },
+  "ESRS E4": {
+   "Not material (group)": 12
+  },
+  "ESRS E5": {
+   "Material (group)": 18
+  },
+  "ESRS S1": {
+   "Material (group)": 52
+  },
+  "ESRS S2": {
+   "Material (group)": 15
+  },
+  "ESRS S3": {
+   "Review: group not material, DICV risks found": 15
+  },
+  "ESRS S4": {
+   "Material (group)": 12
+  },
+  "ESRS G1": {
+   "Material (group)": 15,
+   "Not material (group)": 8
+  }
+ },
+ "gaps_excluded_not_material": 32,
+ "coverage_by_standard": {
+  "ESRS 2": {
+   "No DICV data": 80,
+   "Narrative evidence": 13,
+   "Partly quantified": 1
+  },
+  "ESRS E1": {
+   "No DICV data": 52,
+   "Narrative evidence": 16,
+   "Partly quantified": 7,
+   "Quantified": 12
+  },
+  "ESRS E2": {
+   "No DICV data": 19,
+   "Partly quantified": 1
+  },
+  "ESRS E3": {
+   "No DICV data": 4,
+   "Narrative evidence": 1,
+   "Quantified": 3,
+   "Partly quantified": 3
+  },
+  "ESRS E4": {
+   "No DICV data": 11,
+   "Narrative evidence": 1
+  },
+  "ESRS E5": {
+   "No DICV data": 13,
+   "Narrative evidence": 1,
+   "Quantified": 4
+  },
+  "ESRS S1": {
+   "No DICV data": 47,
+   "Narrative evidence": 1,
+   "Quantified": 2,
+   "Partly quantified": 2
+  },
+  "ESRS S2": {
+   "No DICV data": 14,
+   "Narrative evidence": 1
+  },
+  "ESRS S3": {
+   "No DICV data": 14,
+   "Narrative evidence": 1
+  },
+  "ESRS S4": {
+   "No DICV data": 11,
+   "Narrative evidence": 1
+  },
+  "ESRS G1": {
+   "No DICV data": 20,
+   "Narrative evidence": 2,
+   "Partly quantified": 1
+  }
+ },
+ "framework_summary": [
+  [
+   "ESRS (2026)",
+   "disclosures",
+   79,
+   6,
+   7,
+   17,
+   49,
+   0
+  ],
+  [
+   "GRI",
+   "disclosures",
+   147,
+   10,
+   10,
+   47,
+   54,
+   26
+  ],
+  [
+   "IFRS S1 / S2",
+   "disclosures",
+   100,
+   2,
+   3,
+   33,
+   42,
+   20
+  ],
+  [
+   "Voluntary Standard (VSME)",
+   "disclosures",
+   21,
+   6,
+   4,
+   4,
+   7,
+   0
+  ],
+  [
+   "SFDR PAI",
+   "disclosures",
+   64,
+   7,
+   4,
+   2,
+   33,
+   18
+  ],
+  [
+   "Pillar 3",
+   "disclosures",
+   13,
+   2,
+   4,
+   1,
+   2,
+   4
+  ],
+  [
+   "EU Taxonomy Art. 8",
+   "disclosures",
+   8,
+   0,
+   0,
+   2,
+   2,
+   4
+  ],
+  [
+   "EMAS",
+   "disclosures",
+   104,
+   6,
+   14,
+   24,
+   56,
+   4
+  ],
+  [
+   "GRI",
+   "ESRS datapoints that feed it",
+   243,
+   21,
+   12,
+   14,
+   196,
+   0
+  ],
+  [
+   "IFRS S1 / S2",
+   "ESRS datapoints that feed it",
+   120,
+   4,
+   5,
+   22,
+   89,
+   0
+  ],
+  [
+   "Voluntary Standard (VSME)",
+   "ESRS datapoints that feed it",
+   131,
+   11,
+   7,
+   9,
+   104,
+   0
+  ],
+  [
+   "Value-chain cap",
+   "ESRS datapoints that feed it",
+   31,
+   8,
+   1,
+   1,
+   21,
+   0
+  ],
+  [
+   "SFDR PAI",
+   "ESRS datapoints that feed it",
+   77,
+   16,
+   5,
+   2,
+   54,
+   0
+  ],
+  [
+   "Pillar 3",
+   "ESRS datapoints that feed it",
+   30,
+   4,
+   2,
+   2,
+   22,
+   0
+  ],
+  [
+   "EU Benchmark Regulation",
+   "ESRS datapoints that feed it",
+   44,
+   4,
+   4,
+   0,
+   36,
+   0
+  ],
+  [
+   "EU Climate Law",
+   "ESRS datapoints that feed it",
+   15,
+   0,
+   0,
+   0,
+   15,
+   0
+  ],
+  [
+   "EU Taxonomy Art. 8",
+   "ESRS datapoints that feed it",
+   13,
+   0,
+   1,
+   2,
+   10,
+   0
+  ],
+  [
+   "ESRS-40a (non-EU groups)",
+   "ESRS datapoints that feed it",
+   326,
+   21,
+   13,
+   19,
+   273,
+   0
+  ],
+  [
+   "EMAS",
+   "ESRS datapoints that feed it",
+   193,
+   19,
+   12,
+   28,
+   134,
+   0
+  ],
+  [
+   "ESRS (2026)",
+   "ESRS datapoints",
+   359,
+   21,
+   15,
+   38,
+   285,
+   0
+  ]
+ ],
+ "n_rules": 87,
+ "n_framework_rows": 1131,
+ "n_gaps": 306,
+ "supplier": {
+  "n_master": 460,
+  "n_reporting": 208,
+  "screen_over": 984752,
+  "screen_rows": 25,
+  "status": {
+   "approved": 9889,
+   "saved": 641,
+   "submitted": 32
+  },
+  "diff": [
+   [
+    "Grid electricity",
+    2562,
+    2562,
+    0,
+    0
+   ],
+   [
+    "PPA renewable",
+    1094,
+    1082,
+    0,
+    12
+   ],
+   [
+    "PPA non-renewable",
+    109,
+    109,
+    0,
+    0
+   ],
+   [
+    "Captive renewable",
+    1298,
+    1330,
+    32,
+    0
+   ],
+   [
+    "Stationary fuel",
+    3794,
+    3794,
+    64,
+    64
+   ],
+   [
+    "Mobile fuel",
+    975,
+    975,
+    24,
+    24
+   ],
+   [
+    "Captive power fuel",
+    140,
+    140,
+    0,
+    0
+   ],
+   [
+    "Auxiliary gases",
+    352,
+    352,
+    0,
+    0
+   ],
+   [
+    "Water-heating fuel",
+    218,
+    218,
+    0,
+    0
+   ]
+  ]
+ },
+ "flags": [
+  [
+   "DQ03",
+   "Own operations",
+   "ppa_renewable",
+   "High",
+   "No certificate evidence behind the zero market-based Scope 2",
+   "Certificate_Number is blank on 111 of 111 rows, Renewable_Share_Percentage on all, and the provider name on 46. Market-based Scope 2 of zero rests on these contracts; without instrument evidence an assurer will fall back to the location-based figure.",
+   111
+  ],
+  [
+   "DQ09",
+   "Own operations",
+   "All sheets except road deliveries",
+   "High",
+   "No evidence reference outside road deliveries",
+   "4382 of 4382 rows across 9 sheets carry no evidence reference, and Data_Source_Type is mostly \"NA\". Road deliveries are the exception (invoice numbers on most rows). Status is \"approved\" throughout, but an assurer needs the document behind each figure.",
+   4382
+  ],
+  [
+   "DQ10",
+   "Suppliers",
+   "All sheets",
+   "High",
+   "Fewer than half of supplier plants report",
+   "208 of 460 supplier plants in the location file (45%) have any energy return. Calendar 2024 is the only near-complete year; 2025 and 2026 hold a handful of plants.",
+   252
+  ],
+  [
+   "DQ11",
+   "Suppliers",
+   "FuelStationaryCombustion",
+   "High",
+   "Heat value entered as quantity inflates supplier emissions",
+   "25 rows carry a fuel heat value above 60 GJ/t (the quantity was typed into the fuel-quality field): AMARA RAJA ENERGY & MOBILITY LIMITED (24 rows), FICOM ENGINEERING PRIVATE LIMITED (1 rows). They overstate supplier Scope 1 by about 984,752 tCO2e. The engine reports both the recorded and the screened total.",
+   25
+  ],
+  [
+   "DQ19",
+   "Own operations",
+   "Not in the files",
+   "High",
+   "Whole topics have no data",
+   "No water discharge or stored volume metered; no air pollutants; no materials; no packaging data; no travel or commuting data; no occupational disease or health programme data; no age bands or incident counts; workforce, safety and governance cover 2024 only. These are absent from the files, not zero.",
+   null
+  ],
+  [
+   "DQ21",
+   "Own operations",
+   "Water Use file",
+   "High",
+   "No process water line; pond water is entered as domestic",
+   "The use file has only Cooling, Domestic / Sanitation, Landscaping / Gardening. Process water, which the dashboard brief asks for, is absent, and all pond water is booked as Domestic / Sanitation. A split of pond water by end use is needed before process, cooling and domestic shares can be trusted.",
+   126
+  ],
+  [
+   "DQ26",
+   "Own operations",
+   "Waste files",
+   "High",
+   "Hazardous streams against statutory annual limits",
+   "Over the limit: 23.1-Wastes or residues 2024: 7.6 t against 4.8 t.",
+   null
+  ],
+  [
+   "DQ32",
+   "Own operations",
+   "Scope-of-work metric list",
+   "High",
+   "Metrics marked available in the scope of work have no data in the files supplied",
+   "3 metrics are marked Yes but no data was supplied: 3.6 Business travel; 3.7 Employee commuting; Health programmes. A further 6 are only partly held (3.1 Purchased goods and services; 3.4 Upstream transportation and distribution; 3.5 Waste generated in operations; Diversity by age and gender; Safety incidents; Compliance incidents).",
+   3
+  ],
+  [
+   "DQ34",
+   "Own operations",
+   "Piped natural gas (PNG)",
+   "High",
+   "Piped natural gas is in the client calculation sheets but not in the raw fuel files",
+   "The client energy intensity sheet lists 2,183 MWh of PNG for January to May 2026 (about 437 MWh a month) and the Scope 1 sheet books 306 t of CO2e against it. The raw fuel files have diesel, propane, argon and acetylene only. Propane fell from 244 t to 73 t over the same months, so the plant appears to have switched fuel. Energy and Scope 1 here are understated for 2026 and the fall in propane is not a saving. Ask Daimler for a PNG meter file for 2026.",
+   1
+  ],
+  [
+   "DQ01",
+   "Own operations",
+   "Fugitive",
+   "Medium",
+   "Record IDs are not unique",
+   "20 Unique_Identifier values are shared by two rows (different gases in the same month). Totals are unaffected, but an ID cannot be traced to one record.",
+   20
+  ],
+  [
+   "DQ02",
+   "Own operations",
+   "Grid electricity",
+   "Medium",
+   "Grid electricity is zero in all but three months",
+   "Grid consumption is recorded only for Jan 2024, Feb 2024, Mar 2024; the other 26 months are zero. The exposure analysis states 100% renewable power since February 2025; the data shows zero grid power from April 2024. Confirm which is right, and whether zeros are true zeros or missing bills.",
+   26
+  ],
+  [
+   "DQ06",
+   "Downstream",
+   "Downstream_Road / Downstream_Rail",
+   "Medium",
+   "Delivery data is three months and partly placeholder",
+   "Road (7297 rows) and rail (308 rows) cover January-March 2026 only. Every rail row carries the same distance (2291.4 km) and weight (5 t); 616 road rows have a dummy route code; every road row is load type \"Empty run\" with no weight. Usable as an estimate, not as a year.",
+   7605
+  ],
+  [
+   "DQ07",
+   "Downstream",
+   "Downstream_Road / Downstream_Rail",
+   "Medium",
+   "Scope 3 category needs confirming",
+   "The sheets are labelled downstream. Under the GHG Protocol, outbound delivery that DICV pays for is category 4 (upstream transportation and distribution); category 9 applies only where the customer pays. Rail rows say Managed_By = Self.",
+   null
+  ],
+  [
+   "DQ12",
+   "Suppliers",
+   "FuelStationaryCombustion",
+   "Medium",
+   "Fuels with no emission factor",
+   "60 rows have no computed emission because the fuel has no factor: LNG (24), Biodiesel (12), Propane (12), Methanol (12). Their emissions are missing from the totals.",
+   60
+  ],
+  [
+   "DQ13",
+   "Suppliers",
+   "All sheets",
+   "Medium",
+   "Rows not yet approved",
+   "673 of 10562 supplier rows are saved or submitted, not approved (approved: 9889, saved: 641, submitted: 32). Almost all 2025 and 2026 rows are unapproved.",
+   673
+  ],
+  [
+   "DQ14",
+   "Suppliers",
+   "All sheets",
+   "Medium",
+   "Repeated record IDs",
+   "977 supplier rows reuse a Unique_Identifier already present in the same sheet.",
+   977
+  ],
+  [
+   "DQ17",
+   "Own operations",
+   "All sheets",
+   "Medium",
+   "Sheets stop at different months",
+   "Fuels and fugitive gases run to May 2026, electricity to July 2026, deliveries cover January-March 2026 only, production to May 2026 and waste and water to September 2026. The engine reports calendar 2024 and 2025 in full and \"CY2026 Jan-May\" for the months every energy and emissions sheet covers.",
+   null
+  ],
+  [
+   "DQ18",
+   "Own operations",
+   "Fugitive",
+   "Medium",
+   "R-22 is counted inside Scope 1",
+   "R-22 is an HCFC: ozone-depleting and outside the seven-gas GHG Protocol basket, so it is normally reported separately. It adds 237 tCO2e (4.3%) to CY2025 Scope 1. The engine gives Scope 1 both ways (GH01, GH03).",
+   null
+  ],
+  [
+   "DQ20",
+   "Own operations",
+   "Water files",
+   "Medium",
+   "Pond water withdrawn and used do not agree in some months",
+   "Harvested water in the withdrawal file should equal pond water in the use file. Differences of 1 kL or more: Jul 2025: withdrawn 32,954, used 19,912; Mar 2026: withdrawn 25,433, used 25,453. January 2025 pond water is also labelled Treated Effluent instead of Harvested Water.",
+   2
+  ],
+  [
+   "DQ22",
+   "Own operations",
+   "Water files",
+   "Medium",
+   "Third-party water from June 2026 has no matching use",
+   "Third-party water (SIPCOT treated water and DWRO permeate) of 56,705 kL is withdrawn from June to September 2026, but the use file has no line for it. Harvested water meanwhile falls to the lowest levels in the series. Where this water goes, and whether the third-party share is rising by design, needs confirming.",
+   7
+  ],
+  [
+   "DQ23",
+   "Own operations",
+   "Water Withdrawal file",
+   "Medium",
+   "Water stress status and quality are blank",
+   "The withdrawal file has Water Stress Status and Water Quality columns, both empty, so ESRS E3-4 water consumption in areas with water stress cannot be reported. Five rows for January to May 2026 are marked Duplicate and are excluded.",
+   108
+  ],
+  [
+   "DQ24",
+   "Own operations",
+   "Waste files",
+   "Medium",
+   "Disposal route is recorded only for 2024 and 2025",
+   "The V3 waste files give tonnes generated but no treatment route. For months in the 2024 and 2025 tracking sheets the recorded disposal mechanism (recycled, reused, co-processed) is used. From January 2026 the route of each stream is carried forward from 2025. 0 rows have no route. Nothing is recorded as landfilled or incinerated, so no waste is directed to disposal. Third-party certificates would confirm this.",
+   null
+  ],
+  [
+   "DQ25",
+   "Own operations",
+   "Waste files",
+   "Medium",
+   "Hazardous waste generated and disposed do not match",
+   "Hazardous waste: 2024 generated 408.0 t, disposed 372.4 t, so 35.7 t stayed on site; 2025 generated 336.7 t, disposed 339.6 t, so 2.9 t of stock was cleared. About 32.7 t generated since January 2024 is still not disposed at the end of 2025. Non-hazardous waste matches within 0.0 t. The unknown-destination share in ESRS E5-5 uses this gap.",
+   null
+  ],
+  [
+   "DQ27",
+   "Own operations",
+   "Production file",
+   "Medium",
+   "One product line, no truck and bus split",
+   "Production is a single monthly count with product code NA. Per-vehicle values mix trucks, buses and cabs, and the dashboard brief notes that shop floors count different units (per bus, per truck, per cab). Production stops at May 2026 while waste and water run to September.",
+   null
+  ],
+  [
+   "DQ28",
+   "Own operations",
+   "Waste tracking sheets",
+   "Medium",
+   "Disposal location, transport mode and distance are blank",
+   "The 2024 and 2025 waste tracking sheets record the disposal mechanism and the vendor, but location of disposal, transport mode, vehicle, fuel and distance are empty in 588 of 588 rows. Scope 3 category 5 (waste generated in operations) and the SOW line for it cannot be calculated until these are filled.",
+   588
+  ],
+  [
+   "DQ29",
+   "Own operations",
+   "Waste tracking sheets",
+   "Medium",
+   "Disposal records stop at December 2025",
+   "Waste generated runs to September 2026 in the V3 files, but the only disposal records are the 2024 and 2025 tracking sheets. Disposal for 2026 is assumed from the stream route.",
+   null
+  ],
+  [
+   "DQ31",
+   "Own operations",
+   "ESG KPI tracker",
+   "Medium",
+   "Gender diversity in the tracker differs from the 2024 HR sheet",
+   "The tracker reports 10.4 to 11% women in the workforce in 2026 and the 2024 HR sheet 9.9% (221 of 2,229). The tracker also carries \"TBC\" for May 2026 for both gender KPIs.",
+   null
+  ],
+  [
+   "DQ33",
+   "Own operations",
+   "ESG KPI tracker against engine",
+   "Medium",
+   "Client tracker and engine give different values for the same months",
+   "January to May 2026: GHG emissions Scope 1 & 2 tracker 1.77 against 1.45 here (+22%); Energy intensity tracker 1,668.00 against 1,569.00 here (+6%); Water intensity tracker 8.30 against 9.90 here (-16%). The vehicle counts match the production file. Energy and water totals need to be agreed with the KPI owner.",
+   3
+  ],
+  [
+   "DQ34",
+   "Upstream value chain",
+   "Scope 3.4 workbook",
+   "Medium",
+   "The three Scope 3.4 methods give different totals",
+   "For inbound road the client workbook gives 2,135 tCO2e for January to March by the GLEC method and 947 tCO2e for January and February by the fuel method. The DEFRA sheet carries a W2W total that is not on a comparable scale and is not used. Inbound air is one shipment. The method behind the reported figure needs confirming.",
+   null
+  ],
+  [
+   "DQ04",
+   "Own operations",
+   "ppa_renewable",
+   "Low",
+   "Placeholder-sized electricity entries",
+   "3 rows record less than 1 kWh purchased (e.g. 0.1). They do not move totals but look like placeholders.",
+   3
+  ],
+  [
+   "DQ08",
+   "Own operations",
+   "Workbook structure",
+   "Low",
+   "Duplicate or blank column headers",
+   "Columns with repeated or blank names, which break name-based loads: FuelStationaryCombustion: (blank header), Remarks | FuelMobileCombustion: Fuel_Quality_Grade | ppa_renewable: Billing_End_Date, Billing_Start_Date, Certificate_Number, Contractual_Instrument_Type, DISCOM_Name, Data_Source_Type… | Grid electricity: Total_Grid_Electricity_Consumed_kWh, ai_filedata_id. The engine reads the last occurrence of each name.",
+   4
+  ],
+  [
+   "DQ15",
+   "Suppliers",
+   "FuelStationaryCombustion",
+   "Low",
+   "Unit labels are inconsistent",
+   "The same unit is spelled several ways (Cubic metre, MMBtu, litre), which risks a wrong conversion.",
+   3
+  ],
+  [
+   "DQ16",
+   "Suppliers",
+   "Two file versions",
+   "Low",
+   "The two supplier files differ",
+   "Used the 2-Dec-2026 file. Against the earlier file: PPA renewable 1094→1082 rows (0 new or changed, 12 dropped or changed); Captive renewable 1298→1330 rows (32 new or changed, 0 dropped or changed); Stationary fuel 3794→3794 rows (64 new or changed, 64 dropped or changed); Mobile fuel 975→975 rows (24 new or changed, 24 dropped or changed).",
+   4
+  ],
+  [
+   "DQ30",
+   "Own operations",
+   "ESG KPI tracker",
+   "Low",
+   "The tracker reads zero against a zero target as No Data",
+   "In the client’s KPI dashboard, a KPI with a target of 0 and an actual of 0 (LTIFR, hazardous waste to landfill, compliance violations) shows as No Data, not Achieved. This page reads an actual that meets its target as Achieved, so those KPIs count as achieved here. Confirm the intended rule with the KPI owner.",
+   3
+  ]
+ ],
+ "grid_ef": {
+  "2024-01": 0.000727,
+  "2024-02": 0.000727,
+  "2024-03": 0.000727,
+  "2024-04": 0.00071,
+  "2024-05": 0.00071,
+  "2024-06": 0.00071,
+  "2024-07": 0.00071,
+  "2024-08": 0.00071,
+  "2024-09": 0.00071,
+  "2024-10": 0.00071,
+  "2024-11": 0.00071,
+  "2024-12": 0.00071,
+  "2025-01": 0.00071,
+  "2025-02": 0.00071,
+  "2025-03": 0.00071,
+  "2025-04": 0.000675,
+  "2025-05": 0.000675,
+  "2025-06": 0.000675,
+  "2025-07": 0.000675,
+  "2025-08": 0.000675,
+  "2025-09": 0.000675,
+  "2025-10": 0.000675,
+  "2025-11": 0.000675,
+  "2025-12": 0.000675,
+  "2026-01": 0.000675,
+  "2026-02": 0.000675,
+  "2026-03": 0.000675,
+  "2026-04": 0.000675,
+  "2026-05": 0.000675
+ },
+ "register": [
+  {
+   "id": "R01",
+   "risk": "Heat and humid heat",
+   "pillar": "E",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 5,
+   "impact": 3,
+   "certainty": "High",
+   "score": 15
+  },
+  {
+   "id": "R02",
+   "risk": "Extreme rain and floods",
+   "pillar": "E",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 4,
+   "impact": 3,
+   "certainty": "High",
+   "score": 12
+  },
+  {
+   "id": "R03",
+   "risk": "Cyclone wind and surge",
+   "pillar": "E",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 2,
+   "impact": 3,
+   "certainty": "Low",
+   "score": 3.0
+  },
+  {
+   "id": "R04",
+   "risk": "Grid outage after storms",
+   "pillar": "E",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 3,
+   "impact": 2,
+   "certainty": "Medium",
+   "score": 4.5
+  },
+  {
+   "id": "R05",
+   "risk": "Water stress, drought year",
+   "pillar": "E",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 3,
+   "impact": 1,
+   "certainty": "Medium",
+   "score": 2.25
+  },
+  {
+   "id": "R06",
+   "risk": "Suppliers in flood estates",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 4,
+   "impact": 3,
+   "certainty": "High",
+   "score": 12
+  },
+  {
+   "id": "R07",
+   "risk": "Weather-driven demand swings",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 4,
+   "impact": 4,
+   "certainty": "Medium",
+   "score": 12.0
+  },
+  {
+   "id": "R08",
+   "risk": "Heat-driven cabin content (AC cabin mandate, Oct 2025)",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 5,
+   "impact": 4,
+   "certainty": "Medium",
+   "score": 15.0
+  },
+  {
+   "id": "R09",
+   "risk": "Workforce health cover",
+   "pillar": "S",
+   "level": "Operations (value chain)",
+   "likelihood": 5,
+   "impact": 1,
+   "certainty": "High",
+   "score": 5
+  },
+  {
+   "id": "R10",
+   "risk": "Export orders delayed (ports)",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 3,
+   "impact": 2,
+   "certainty": "Medium",
+   "score": 4.5
+  },
+  {
+   "id": "R11",
+   "risk": "Open shop floors in humid heat",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 5,
+   "impact": 3,
+   "certainty": "High",
+   "score": 15
+  },
+  {
+   "id": "R12",
+   "risk": "Flooding of electrics, low areas",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 4,
+   "impact": 2,
+   "certainty": "High",
+   "score": 8
+  },
+  {
+   "id": "R13",
+   "risk": "Cooling (HVAC) energy",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 5,
+   "impact": 1,
+   "certainty": "High",
+   "score": 5
+  },
+  {
+   "id": "R14",
+   "risk": "Make-up water in dry months",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 3,
+   "impact": 1,
+   "certainty": "Medium",
+   "score": 2.25
+  },
+  {
+   "id": "R15",
+   "risk": "Supply-chain carbon cost (CCTS pass-through on aluminium, cement, later steel)",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 3,
+   "impact": 4,
+   "certainty": "Low",
+   "score": 6.0
+  },
+  {
+   "id": "R16",
+   "risk": "EU CBAM downstream exposure (transmissions/parts to Germany)",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 3,
+   "impact": 1,
+   "certainty": "Medium",
+   "score": 2.25
+  },
+  {
+   "id": "R17",
+   "risk": "Refrigerants and waste at the plant",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 4,
+   "impact": 1,
+   "certainty": "High",
+   "score": 4
+  },
+  {
+   "id": "R18",
+   "risk": "Emission and fuel-efficiency norms: product cost (BS-VII, FE phase 2)",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 5,
+   "impact": 3,
+   "certainty": "Low",
+   "score": 7.5
+  },
+  {
+   "id": "R19",
+   "risk": "Supplier workforce heat (in-belt suppliers)",
+   "pillar": "S",
+   "level": "Operations (value chain)",
+   "likelihood": 5,
+   "impact": 2,
+   "certainty": "Low",
+   "score": 5.0
+  },
+  {
+   "id": "R20",
+   "risk": "Community heat and health around the plant",
+   "pillar": "S",
+   "level": "Macro (Chennai, Tamil Nadu)",
+   "likelihood": 4,
+   "impact": 1,
+   "certainty": "Low",
+   "score": 2.0
+  },
+  {
+   "id": "R21",
+   "risk": "Labour disputes in the Oragadam-Sriperumbudur belt (DICV and suppliers)",
+   "pillar": "S",
+   "level": "Operations (value chain)",
+   "likelihood": 3,
+   "impact": 3,
+   "certainty": "Medium",
+   "score": 6.75
+  },
+  {
+   "id": "R22",
+   "risk": "Road safety and driver welfare in the customer chain",
+   "pillar": "S",
+   "level": "Operations (value chain)",
+   "likelihood": 3,
+   "impact": 2,
+   "certainty": "Low",
+   "score": 3.0
+  },
+  {
+   "id": "R23",
+   "risk": "Value-chain data coverage and assurance",
+   "pillar": "G",
+   "level": "Operations (value chain)",
+   "likelihood": 5,
+   "impact": 2,
+   "certainty": "High",
+   "score": 10
+  },
+  {
+   "id": "R24",
+   "risk": "Disclosure readiness for Daimler Truck CSRD and supplier due diligence (LkSG, CSDDD 2029)",
+   "pillar": "G",
+   "level": "Plant (Oragadam / DICV entity)",
+   "likelihood": 4,
+   "impact": 2,
+   "certainty": "Medium",
+   "score": 6.0
+  },
+  {
+   "id": "R25",
+   "risk": "Board and management oversight of climate risk",
+   "pillar": "G",
+   "level": "Plant (Oragadam / DICV entity)",
+   "likelihood": 3,
+   "impact": 2,
+   "certainty": "Low",
+   "score": 3.0
+  },
+  {
+   "id": "R26",
+   "risk": "Supplier concentration in one flood zone (sourcing governance)",
+   "pillar": "G",
+   "level": "Operations (value chain)",
+   "likelihood": 4,
+   "impact": 3,
+   "certainty": "Medium",
+   "score": 9.0
+  },
+  {
+   "id": "R27",
+   "risk": "Consent to operate: effluent, water and hazardous waste (TNPCB)",
+   "pillar": "E",
+   "level": "Plant (Oragadam)",
+   "likelihood": 2,
+   "impact": 2,
+   "certainty": "Low",
+   "score": 2.0
+  },
+  {
+   "id": "R28",
+   "risk": "Shift to electric in bus tenders and e-commerce fleets",
+   "pillar": "E",
+   "level": "Operations (value chain)",
+   "likelihood": 4,
+   "impact": 3,
+   "certainty": "Low",
+   "score": 6.0
+  }
+ ]
+}

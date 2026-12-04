@@ -1,0 +1,761 @@
+﻿metric_id,metric,dimension,period,value,unit,boundary,months_with_data,months_in_period,completeness,source_rows,source,method
+EN30,Total energy consumption,Total,CY2024,52918.881,MWh,Own operations,12,12,1.0,167,Fuel + electricity sheets,Fossil + renewable
+EN13,Energy consumption from fossil sources,Total,CY2024,21324.199,MWh,Own operations,12,12,1.0,109,Fuel sheets + Grid electricity,Fuels + grid electricity
+EN14,Energy consumption from nuclear sources,Total,CY2024,0.0,MWh,Own operations,12,12,1.0,12,None,No nuclear source identified; grid not split
+EN22,Energy consumption from renewable sources,Total,CY2024,31594.682,MWh,Own operations,12,12,1.0,58,ppa_renewable + Captive_Technology_Renewable,Purchased renewable + on-site solar
+EN05,Fuel consumption from coal and coal products,Total,CY2024,0.0,MWh,Own operations,12,12,1.0,97,Fuel sheets,No coal in fuel data
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2024,19463.109,MWh,Own operations,12,12,1.0,97,FuelStationaryCombustion + FuelMobileCombustion + Fuel_Auxiliary,Diesel + gasoline + propane
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2024,8604.68,MWh,Own operations,12,12,1.0,43,FuelStationaryCombustion,Source-system GJ / 3.6
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2024,2592.105,MWh,Own operations,12,12,1.0,36,FuelMobileCombustion,Litres x density x heat value (factors.json)
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2024,8266.324,MWh,Own operations,12,12,1.0,18,Fuel_Auxiliary,Source-system GJ / 3.6
+EN07,Fuel consumption from natural gas,Total,CY2024,0.0,MWh,Own operations,12,12,1.0,97,Fuel sheets,No natural gas in fuel data
+EN11,Fuel consumption from other fossil sources,Total,CY2024,2.83,MWh,Own operations,12,12,1.0,18,Fuel_Auxiliary,"Acetylene, source-system GJ / 3.6"
+EN12,Purchased electricity from fossil sources (grid),Total,CY2024,1858.26,MWh,Own operations,12,12,1.0,12,Grid electricity,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2024,28120.264,MWh,Own operations,12,12,1.0,46,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,CY2024,1967.204,MWh,Own operations,12,12,1.0,46,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2024,26153.06,MWh,Own operations,12,12,1.0,46,ppa_renewable,kWh / 1000
+EN21,On-site solar electricity consumed,Total,CY2024,3474.418,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,kWh / 1000
+EN40,Renewable energy production (on-site solar),Total,CY2024,3474.418,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,Consumed kWh; exports blank
+EN31,Renewable share of total energy,Total,CY2024,59.704,%,Own operations,12,12,1.0,167,Derived,EN22 / EN30
+EN32,Renewable share of electricity,Total,CY2024,94.445,%,Own operations,12,12,1.0,70,Derived,(EN20 + EN21) / all electricity
+EN33,Non-renewable share of total energy,Total,CY2024,40.296,%,Own operations,12,12,1.0,167,Derived,EN13 / EN30
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2024,6601.214,tCO2e,Own operations,12,12,1.0,181,Four Scope 1 sheets,Sum of source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2024,2295.385,tCO2e,Own operations,12,12,1.0,43,S1_STATIONARY,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2024,748.721,tCO2e,Own operations,12,12,1.0,36,S1_MOBILE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2024,1631.5,tCO2e,Own operations,12,12,1.0,72,S1_FUGITIVE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2024,1925.608,tCO2e,Own operations,12,12,1.0,30,S1_AUX,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2024,33.015,tCO2e,Own operations,12,12,1.0,43,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2024,590.078,tCO2e,Own operations,12,12,1.0,43,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2024,299.683,tCO2e,Own operations,12,12,1.0,43,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2024,1372.608,tCO2e,Own operations,12,12,1.0,43,FuelStationaryCombustion,Source-system tCO2e
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2024,0.228,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-134a,CY2024,543.15,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-22,CY2024,305.76,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-32,CY2024,16.962,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-407C,CY2024,85.0,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-410A,CY2024,680.4,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2024,6295.454,tCO2e,Own operations,12,12,1.0,181,Derived,GH01 minus R-22
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2024,156.0,kg,Own operations,12,12,1.0,72,Fugitive,kg recorded
+GH04t,R-22 expressed as CO2e,Total,CY2024,305.76,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x 1960
+GH05,Share of Scope 1 under the EU ETS,Total,CY2024,0.0,%,Own operations,12,12,1.0,181,Daimler_location_data,Single facility in India
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2024,21414.29,tCO2e,Own operations,12,12,1.0,58,Grid electricity + ppa_renewable,All purchased kWh x monthly grid factor
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2024,1393.327,tCO2e,Own operations,12,12,1.0,46,ppa_renewable,Sensitivity: remove if direct-line supply
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2024,1350.955,tCO2e,Own operations,12,12,1.0,58,Grid electricity + ppa_renewable,As recorded: PPA and green tariff at zero
+GH30,Scope 1 + 2 (location-based),Total,CY2024,28015.504,tCO2e,Own operations,12,12,1.0,239,Derived,GH01 + GH10
+GH31,Scope 1 + 2 (market-based),Total,CY2024,7952.169,tCO2e,Own operations,12,12,1.0,239,Derived,GH01 + GH11
+GH40,Biogenic CO2 from biomass,Total,CY2024,0.0,tCO2e,Own operations,12,12,1.0,181,Fuel sheets,No biomass fuel recorded
+GH20,Scope 3: vehicle deliveries by road and rail,Total,CY2024,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road + Downstream_Rail,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Road,CY2024,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,CY2024,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Rail,Source-system tCO2e
+EN30,Total energy consumption,Total,CY2025,49925.914,MWh,Own operations,12,12,1.0,168,Fuel + electricity sheets,Fossil + renewable
+EN13,Energy consumption from fossil sources,Total,CY2025,16292.34,MWh,Own operations,12,12,1.0,115,Fuel sheets + Grid electricity,Fuels + grid electricity
+EN14,Energy consumption from nuclear sources,Total,CY2025,0.0,MWh,Own operations,12,12,1.0,12,None,No nuclear source identified; grid not split
+EN22,Energy consumption from renewable sources,Total,CY2025,33633.574,MWh,Own operations,12,12,1.0,53,ppa_renewable + Captive_Technology_Renewable,Purchased renewable + on-site solar
+EN05,Fuel consumption from coal and coal products,Total,CY2025,0.0,MWh,Own operations,12,12,1.0,103,Fuel sheets,No coal in fuel data
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2025,16290.556,MWh,Own operations,12,12,1.0,103,FuelStationaryCombustion + FuelMobileCombustion + Fuel_Auxiliary,Diesel + gasoline + propane
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2025,7315.467,MWh,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system GJ / 3.6
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2025,2192.495,MWh,Own operations,12,12,1.0,36,FuelMobileCombustion,Litres x density x heat value (factors.json)
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2025,6782.594,MWh,Own operations,12,12,1.0,19,Fuel_Auxiliary,Source-system GJ / 3.6
+EN07,Fuel consumption from natural gas,Total,CY2025,0.0,MWh,Own operations,12,12,1.0,103,Fuel sheets,No natural gas in fuel data
+EN11,Fuel consumption from other fossil sources,Total,CY2025,1.784,MWh,Own operations,12,12,1.0,19,Fuel_Auxiliary,"Acetylene, source-system GJ / 3.6"
+EN12,Purchased electricity from fossil sources (grid),Total,CY2025,0.0,MWh,Own operations,12,12,1.0,12,Grid electricity,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2025,30407.981,MWh,Own operations,12,12,1.0,41,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2025,30407.981,MWh,Own operations,12,12,1.0,41,ppa_renewable,kWh / 1000
+EN21,On-site solar electricity consumed,Total,CY2025,3225.593,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,kWh / 1000
+EN40,Renewable energy production (on-site solar),Total,CY2025,3225.593,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,Consumed kWh; exports blank
+EN31,Renewable share of total energy,Total,CY2025,67.367,%,Own operations,12,12,1.0,168,Derived,EN22 / EN30
+EN32,Renewable share of electricity,Total,CY2025,100.0,%,Own operations,12,12,1.0,65,Derived,(EN20 + EN21) / all electricity
+EN33,Non-renewable share of total energy,Total,CY2025,32.633,%,Own operations,12,12,1.0,168,Derived,EN13 / EN30
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2025,5507.779,tCO2e,Own operations,12,12,1.0,187,Four Scope 1 sheets,Sum of source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2025,1951.474,tCO2e,Own operations,12,12,1.0,48,S1_STATIONARY,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2025,633.532,tCO2e,Own operations,12,12,1.0,36,S1_MOBILE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2025,1343.542,tCO2e,Own operations,12,12,1.0,72,S1_FUGITIVE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2025,1579.23,tCO2e,Own operations,12,12,1.0,31,S1_AUX,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2025,32.053,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2025,558.834,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2025,598.822,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2025,761.764,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2025,0.298,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-134a,CY2025,313.65,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-22,CY2025,237.16,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-32,CY2025,15.034,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-407C,CY2025,34.0,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-410A,CY2025,743.4,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2025,5270.619,tCO2e,Own operations,12,12,1.0,187,Derived,GH01 minus R-22
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2025,121.0,kg,Own operations,12,12,1.0,72,Fugitive,kg recorded
+GH04t,R-22 expressed as CO2e,Total,CY2025,237.16,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x 1960
+GH05,Share of Scope 1 under the EU ETS,Total,CY2025,0.0,%,Own operations,12,12,1.0,187,Daimler_location_data,Single facility in India
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2025,20783.525,tCO2e,Own operations,12,12,1.0,53,Grid electricity + ppa_renewable,All purchased kWh x monthly grid factor
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2025,1340.973,tCO2e,Own operations,12,12,1.0,41,ppa_renewable,Sensitivity: remove if direct-line supply
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2025,0.0,tCO2e,Own operations,12,12,1.0,53,Grid electricity + ppa_renewable,As recorded: PPA and green tariff at zero
+GH30,Scope 1 + 2 (location-based),Total,CY2025,26291.304,tCO2e,Own operations,12,12,1.0,240,Derived,GH01 + GH10
+GH31,Scope 1 + 2 (market-based),Total,CY2025,5507.779,tCO2e,Own operations,12,12,1.0,240,Derived,GH01 + GH11
+GH40,Biogenic CO2 from biomass,Total,CY2025,0.0,tCO2e,Own operations,12,12,1.0,187,Fuel sheets,No biomass fuel recorded
+GH20,Scope 3: vehicle deliveries by road and rail,Total,CY2025,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road + Downstream_Rail,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Road,CY2025,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,CY2025,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Rail,Source-system tCO2e
+EN30,Total energy consumption,Total,CY2026 Jan-May,18362.121,MWh,Own operations,5,5,1.0,71,Fuel + electricity sheets,Fossil + renewable
+EN13,Energy consumption from fossil sources,Total,CY2026 Jan-May,4065.356,MWh,Own operations,5,5,1.0,49,Fuel sheets + Grid electricity,Fuels + grid electricity
+EN14,Energy consumption from nuclear sources,Total,CY2026 Jan-May,0.0,MWh,Own operations,5,5,1.0,5,None,No nuclear source identified; grid not split
+EN22,Energy consumption from renewable sources,Total,CY2026 Jan-May,14296.765,MWh,Own operations,5,5,1.0,22,ppa_renewable + Captive_Technology_Renewable,Purchased renewable + on-site solar
+EN05,Fuel consumption from coal and coal products,Total,CY2026 Jan-May,0.0,MWh,Own operations,5,5,1.0,44,Fuel sheets,No coal in fuel data
+EN10,Fuel consumption from crude oil and petroleum products,Total,CY2026 Jan-May,4064.337,MWh,Own operations,5,5,1.0,44,FuelStationaryCombustion + FuelMobileCombustion + Fuel_Auxiliary,Diesel + gasoline + propane
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,CY2026 Jan-May,2267.85,MWh,Own operations,5,5,1.0,20,FuelStationaryCombustion,Source-system GJ / 3.6
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,CY2026 Jan-May,902.054,MWh,Own operations,5,5,1.0,15,FuelMobileCombustion,Litres x density x heat value (factors.json)
+EN10,Fuel consumption from crude oil and petroleum products,Propane,CY2026 Jan-May,894.434,MWh,Own operations,5,5,1.0,9,Fuel_Auxiliary,Source-system GJ / 3.6
+EN07,Fuel consumption from natural gas,Total,CY2026 Jan-May,0.0,MWh,Own operations,5,5,1.0,44,Fuel sheets,No natural gas in fuel data
+EN11,Fuel consumption from other fossil sources,Total,CY2026 Jan-May,1.019,MWh,Own operations,5,5,1.0,9,Fuel_Auxiliary,"Acetylene, source-system GJ / 3.6"
+EN12,Purchased electricity from fossil sources (grid),Total,CY2026 Jan-May,0.0,MWh,Own operations,5,5,1.0,5,Grid electricity,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Total,CY2026 Jan-May,13028.422,MWh,Own operations,5,5,1.0,17,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,CY2026 Jan-May,110.86,MWh,Own operations,5,5,1.0,17,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,CY2026 Jan-May,12917.562,MWh,Own operations,5,5,1.0,17,ppa_renewable,kWh / 1000
+EN21,On-site solar electricity consumed,Total,CY2026 Jan-May,1268.343,MWh,Own operations,5,5,1.0,5,Captive_Technology_Renewable,kWh / 1000
+EN40,Renewable energy production (on-site solar),Total,CY2026 Jan-May,1268.343,MWh,Own operations,5,5,1.0,5,Captive_Technology_Renewable,Consumed kWh; exports blank
+EN31,Renewable share of total energy,Total,CY2026 Jan-May,77.86,%,Own operations,5,5,1.0,71,Derived,EN22 / EN30
+EN32,Renewable share of electricity,Total,CY2026 Jan-May,100.0,%,Own operations,5,5,1.0,27,Derived,(EN20 + EN21) / all electricity
+EN33,Non-renewable share of total energy,Total,CY2026 Jan-May,22.14,%,Own operations,5,5,1.0,71,Derived,EN13 / EN30
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,CY2026 Jan-May,1445.145,tCO2e,Own operations,5,5,1.0,79,Four Scope 1 sheets,Sum of source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),CY2026 Jan-May,604.972,tCO2e,Own operations,5,5,1.0,20,S1_STATIONARY,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,CY2026 Jan-May,259.051,tCO2e,Own operations,5,5,1.0,15,S1_MOBILE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,CY2026 Jan-May,368.964,tCO2e,Own operations,5,5,1.0,30,S1_FUGITIVE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,CY2026 Jan-May,212.158,tCO2e,Own operations,5,5,1.0,14,S1_AUX,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,DG Set,CY2026 Jan-May,19.041,tCO2e,Own operations,5,5,1.0,20,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,CY2026 Jan-May,252.517,tCO2e,Own operations,5,5,1.0,20,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,CY2026 Jan-May,104.737,tCO2e,Own operations,5,5,1.0,20,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,CY2026 Jan-May,228.676,tCO2e,Own operations,5,5,1.0,20,FuelStationaryCombustion,Source-system tCO2e
+GH02,Fugitive emissions by gas,Carbon dioxide,CY2026 Jan-May,0.139,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-134a,CY2026 Jan-May,189.72,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-22,CY2026 Jan-May,7.84,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-32,CY2026 Jan-May,11.565,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-407C,CY2026 Jan-May,8.5,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-410A,CY2026 Jan-May,151.2,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x GWP in source system
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,CY2026 Jan-May,1437.305,tCO2e,Own operations,5,5,1.0,79,Derived,GH01 minus R-22
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,CY2026 Jan-May,4.0,kg,Own operations,5,5,1.0,30,Fugitive,kg recorded
+GH04t,R-22 expressed as CO2e,Total,CY2026 Jan-May,7.84,tCO2e,Own operations,5,5,1.0,30,Fugitive,kg x 1960
+GH05,Share of Scope 1 under the EU ETS,Total,CY2026 Jan-May,0.0,%,Own operations,5,5,1.0,79,Daimler_location_data,Single facility in India
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,CY2026 Jan-May,8794.185,tCO2e,Own operations,5,5,1.0,22,Grid electricity + ppa_renewable,All purchased kWh x monthly grid factor
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,CY2026 Jan-May,544.901,tCO2e,Own operations,5,5,1.0,17,ppa_renewable,Sensitivity: remove if direct-line supply
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,CY2026 Jan-May,0.0,tCO2e,Own operations,5,5,1.0,22,Grid electricity + ppa_renewable,As recorded: PPA and green tariff at zero
+GH30,Scope 1 + 2 (location-based),Total,CY2026 Jan-May,10239.329,tCO2e,Own operations,5,5,1.0,101,Derived,GH01 + GH10
+GH31,Scope 1 + 2 (market-based),Total,CY2026 Jan-May,1445.145,tCO2e,Own operations,5,5,1.0,101,Derived,GH01 + GH11
+GH40,Biogenic CO2 from biomass,Total,CY2026 Jan-May,0.0,tCO2e,Own operations,5,5,1.0,79,Fuel sheets,No biomass fuel recorded
+GH20,Scope 3: vehicle deliveries by road and rail,Total,CY2026 Jan-May,5253.909,tCO2e,Downstream value chain,3,5,0.6,7605,Downstream_Road + Downstream_Rail,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Road,CY2026 Jan-May,5239.441,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,CY2026 Jan-May,14.468,tCO2e,Downstream value chain,3,5,0.6,308,Downstream_Rail,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Andra Pradesh,CY2026 Jan-May,245.761,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Arunachal Pradesh,CY2026 Jan-May,54.791,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Assam,CY2026 Jan-May,63.287,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Bihar,CY2026 Jan-May,34.175,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Chhattisgarh,CY2026 Jan-May,145.834,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Delhi,CY2026 Jan-May,106.704,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Goa,CY2026 Jan-May,7.926,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Gujarat,CY2026 Jan-May,550.16,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Haryana,CY2026 Jan-May,491.734,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Himachal Pradesh,CY2026 Jan-May,158.145,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Jammu and Kashmir,CY2026 Jan-May,23.904,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Jharkhand,CY2026 Jan-May,101.904,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Karnataka,CY2026 Jan-May,331.38,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Kerala,CY2026 Jan-May,280.252,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Madhya Pradesh,CY2026 Jan-May,177.993,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Maharashtra,CY2026 Jan-May,647.455,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Mizoram,CY2026 Jan-May,29.601,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Nagaland,CY2026 Jan-May,11.552,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Orissa,CY2026 Jan-May,216.735,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Punjab,CY2026 Jan-May,365.743,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Rajasthan,CY2026 Jan-May,426.63,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Tamil Nadu,CY2026 Jan-May,158.953,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Telangana,CY2026 Jan-May,142.221,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Uttar Pradesh,CY2026 Jan-May,98.389,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Uttarakhand,CY2026 Jan-May,36.626,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,West Bengal,CY2026 Jan-May,331.585,tCO2e,Downstream value chain,3,5,0.6,7297,Downstream_Road,Source-system tCO2e
+EN30,Total energy consumption,Total,FY2024-25,51246.379,MWh,Own operations,12,12,1.0,173,Fuel + electricity sheets,Fossil + renewable
+EN13,Energy consumption from fossil sources,Total,FY2024-25,18040.088,MWh,Own operations,12,12,1.0,112,Fuel sheets + Grid electricity,Fuels + grid electricity
+EN14,Energy consumption from nuclear sources,Total,FY2024-25,0.0,MWh,Own operations,12,12,1.0,12,None,No nuclear source identified; grid not split
+EN22,Energy consumption from renewable sources,Total,FY2024-25,33206.291,MWh,Own operations,12,12,1.0,61,ppa_renewable + Captive_Technology_Renewable,Purchased renewable + on-site solar
+EN05,Fuel consumption from coal and coal products,Total,FY2024-25,0.0,MWh,Own operations,12,12,1.0,100,Fuel sheets,No coal in fuel data
+EN10,Fuel consumption from crude oil and petroleum products,Total,FY2024-25,18037.714,MWh,Own operations,12,12,1.0,100,FuelStationaryCombustion + FuelMobileCombustion + Fuel_Auxiliary,Diesel + gasoline + propane
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,FY2024-25,8002.386,MWh,Own operations,12,12,1.0,45,FuelStationaryCombustion,Source-system GJ / 3.6
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,FY2024-25,2486.591,MWh,Own operations,12,12,1.0,36,FuelMobileCombustion,Litres x density x heat value (factors.json)
+EN10,Fuel consumption from crude oil and petroleum products,Propane,FY2024-25,7548.737,MWh,Own operations,12,12,1.0,19,Fuel_Auxiliary,Source-system GJ / 3.6
+EN07,Fuel consumption from natural gas,Total,FY2024-25,0.0,MWh,Own operations,12,12,1.0,100,Fuel sheets,No natural gas in fuel data
+EN11,Fuel consumption from other fossil sources,Total,FY2024-25,2.374,MWh,Own operations,12,12,1.0,19,Fuel_Auxiliary,"Acetylene, source-system GJ / 3.6"
+EN12,Purchased electricity from fossil sources (grid),Total,FY2024-25,0.0,MWh,Own operations,12,12,1.0,12,Grid electricity,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Total,FY2024-25,29734.025,MWh,Own operations,12,12,1.0,49,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,FY2024-25,1967.204,MWh,Own operations,12,12,1.0,49,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,FY2024-25,27766.821,MWh,Own operations,12,12,1.0,49,ppa_renewable,kWh / 1000
+EN21,On-site solar electricity consumed,Total,FY2024-25,3472.266,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,kWh / 1000
+EN40,Renewable energy production (on-site solar),Total,FY2024-25,3472.266,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,Consumed kWh; exports blank
+EN31,Renewable share of total energy,Total,FY2024-25,64.797,%,Own operations,12,12,1.0,173,Derived,EN22 / EN30
+EN32,Renewable share of electricity,Total,FY2024-25,100.0,%,Own operations,12,12,1.0,73,Derived,(EN20 + EN21) / all electricity
+EN33,Non-renewable share of total energy,Total,FY2024-25,35.203,%,Own operations,12,12,1.0,173,Derived,EN13 / EN30
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,FY2024-25,6444.852,tCO2e,Own operations,12,12,1.0,184,Four Scope 1 sheets,Sum of source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),FY2024-25,2134.716,tCO2e,Own operations,12,12,1.0,45,S1_STATIONARY,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,FY2024-25,718.525,tCO2e,Own operations,12,12,1.0,36,S1_MOBILE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,FY2024-25,1833.447,tCO2e,Own operations,12,12,1.0,72,S1_FUGITIVE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,FY2024-25,1758.163,tCO2e,Own operations,12,12,1.0,31,S1_AUX,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,DG Set,FY2024-25,36.834,tCO2e,Own operations,12,12,1.0,45,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,FY2024-25,534.886,tCO2e,Own operations,12,12,1.0,45,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,FY2024-25,216.565,tCO2e,Own operations,12,12,1.0,45,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,FY2024-25,1346.431,tCO2e,Own operations,12,12,1.0,45,FuelStationaryCombustion,Source-system tCO2e
+GH02,Fugitive emissions by gas,Carbon dioxide,FY2024-25,0.273,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-134a,FY2024-25,543.15,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-22,FY2024-25,395.92,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-32,FY2024-25,18.504,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-407C,FY2024-25,98.6,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-410A,FY2024-25,777.0,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,FY2024-25,6048.932,tCO2e,Own operations,12,12,1.0,184,Derived,GH01 minus R-22
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,FY2024-25,202.0,kg,Own operations,12,12,1.0,72,Fugitive,kg recorded
+GH04t,R-22 expressed as CO2e,Total,FY2024-25,395.92,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x 1960
+GH05,Share of Scope 1 under the EU ETS,Total,FY2024-25,0.0,%,Own operations,12,12,1.0,184,Daimler_location_data,Single facility in India
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,FY2024-25,21111.158,tCO2e,Own operations,12,12,1.0,61,Grid electricity + ppa_renewable,All purchased kWh x monthly grid factor
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,FY2024-25,1378.728,tCO2e,Own operations,12,12,1.0,49,ppa_renewable,Sensitivity: remove if direct-line supply
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,FY2024-25,0.0,tCO2e,Own operations,12,12,1.0,61,Grid electricity + ppa_renewable,As recorded: PPA and green tariff at zero
+GH30,Scope 1 + 2 (location-based),Total,FY2024-25,27556.009,tCO2e,Own operations,12,12,1.0,245,Derived,GH01 + GH10
+GH31,Scope 1 + 2 (market-based),Total,FY2024-25,6444.852,tCO2e,Own operations,12,12,1.0,245,Derived,GH01 + GH11
+GH40,Biogenic CO2 from biomass,Total,FY2024-25,0.0,tCO2e,Own operations,12,12,1.0,184,Fuel sheets,No biomass fuel recorded
+GH20,Scope 3: vehicle deliveries by road and rail,Total,FY2024-25,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road + Downstream_Rail,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Road,FY2024-25,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Road,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,FY2024-25,,tCO2e,Downstream value chain,0,12,0.0,0,Downstream_Rail,Source-system tCO2e
+EN30,Total energy consumption,Total,FY2025-26,48497.707,MWh,Own operations,12,12,1.0,167,Fuel + electricity sheets,Fossil + renewable
+EN13,Energy consumption from fossil sources,Total,FY2025-26,14863.12,MWh,Own operations,12,12,1.0,116,Fuel sheets + Grid electricity,Fuels + grid electricity
+EN14,Energy consumption from nuclear sources,Total,FY2025-26,0.0,MWh,Own operations,12,12,1.0,12,None,No nuclear source identified; grid not split
+EN22,Energy consumption from renewable sources,Total,FY2025-26,33634.587,MWh,Own operations,12,12,1.0,51,ppa_renewable + Captive_Technology_Renewable,Purchased renewable + on-site solar
+EN05,Fuel consumption from coal and coal products,Total,FY2025-26,0.0,MWh,Own operations,12,12,1.0,104,Fuel sheets,No coal in fuel data
+EN10,Fuel consumption from crude oil and petroleum products,Total,FY2025-26,14861.229,MWh,Own operations,12,12,1.0,104,FuelStationaryCombustion + FuelMobileCombustion + Fuel_Auxiliary,Diesel + gasoline + propane
+EN10,Fuel consumption from crude oil and petroleum products,Stationary diesel,FY2025-26,7101.426,MWh,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system GJ / 3.6
+EN10,Fuel consumption from crude oil and petroleum products,Mobile diesel and gasoline,FY2025-26,2247.219,MWh,Own operations,12,12,1.0,36,FuelMobileCombustion,Litres x density x heat value (factors.json)
+EN10,Fuel consumption from crude oil and petroleum products,Propane,FY2025-26,5512.585,MWh,Own operations,12,12,1.0,20,Fuel_Auxiliary,Source-system GJ / 3.6
+EN07,Fuel consumption from natural gas,Total,FY2025-26,0.0,MWh,Own operations,12,12,1.0,104,Fuel sheets,No natural gas in fuel data
+EN11,Fuel consumption from other fossil sources,Total,FY2025-26,1.891,MWh,Own operations,12,12,1.0,20,Fuel_Auxiliary,"Acetylene, source-system GJ / 3.6"
+EN12,Purchased electricity from fossil sources (grid),Total,FY2025-26,0.0,MWh,Own operations,12,12,1.0,12,Grid electricity,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Total,FY2025-26,30597.718,MWh,Own operations,12,12,1.0,39,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),Green Tariff,FY2025-26,110.859,MWh,Own operations,12,12,1.0,39,ppa_renewable,kWh / 1000
+EN20,Purchased renewable electricity (PPA and green tariff),PPA-Renewable,FY2025-26,30486.859,MWh,Own operations,12,12,1.0,39,ppa_renewable,kWh / 1000
+EN21,On-site solar electricity consumed,Total,FY2025-26,3036.869,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,kWh / 1000
+EN40,Renewable energy production (on-site solar),Total,FY2025-26,3036.869,MWh,Own operations,12,12,1.0,12,Captive_Technology_Renewable,Consumed kWh; exports blank
+EN31,Renewable share of total energy,Total,FY2025-26,69.353,%,Own operations,12,12,1.0,167,Derived,EN22 / EN30
+EN32,Renewable share of electricity,Total,FY2025-26,100.0,%,Own operations,12,12,1.0,63,Derived,(EN20 + EN21) / all electricity
+EN33,Non-renewable share of total energy,Total,FY2025-26,30.647,%,Own operations,12,12,1.0,167,Derived,EN13 / EN30
+GH01,Gross Scope 1 GHG emissions (as recorded),Total,FY2025-26,4965.636,tCO2e,Own operations,12,12,1.0,188,Four Scope 1 sheets,Sum of source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Stationary combustion (diesel),FY2025-26,1894.376,tCO2e,Own operations,12,12,1.0,48,S1_STATIONARY,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Mobile combustion,FY2025-26,649.442,tCO2e,Own operations,12,12,1.0,36,S1_MOBILE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Fugitive refrigerants,FY2025-26,1135.215,tCO2e,Own operations,12,12,1.0,72,S1_FUGITIVE,Source-system tCO2e
+GH01,Gross Scope 1 GHG emissions (as recorded),Process and auxiliary gases,FY2025-26,1286.603,tCO2e,Own operations,12,12,1.0,32,S1_AUX,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,DG Set,FY2025-26,28.657,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,Engine Testing,FY2025-26,573.581,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - External Filling,FY2025-26,566.068,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH01a,Scope 1 stationary diesel by point of use,R&D Testing - Internal Filling,FY2025-26,726.071,tCO2e,Own operations,12,12,1.0,48,FuelStationaryCombustion,Source-system tCO2e
+GH02,Fugitive emissions by gas,Carbon dioxide,FY2025-26,0.274,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-134a,FY2025-26,365.67,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-22,FY2025-26,131.32,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-32,FY2025-26,11.95,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-407C,FY2025-26,17.0,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH02,Fugitive emissions by gas,R-410A,FY2025-26,609.0,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x GWP in source system
+GH03,Scope 1 excluding R-22 (GHG Protocol basket),Total,FY2025-26,4834.316,tCO2e,Own operations,12,12,1.0,188,Derived,GH01 minus R-22
+GH04,"R-22 (HCFC, ozone-depleting) topped up",Total,FY2025-26,67.0,kg,Own operations,12,12,1.0,72,Fugitive,kg recorded
+GH04t,R-22 expressed as CO2e,Total,FY2025-26,131.32,tCO2e,Own operations,12,12,1.0,72,Fugitive,kg x 1960
+GH05,Share of Scope 1 under the EU ETS,Total,FY2025-26,0.0,%,Own operations,12,12,1.0,188,Daimler_location_data,Single facility in India
+GH10,"Gross Scope 2 GHG emissions, location-based",Total,FY2025-26,20653.46,tCO2e,Own operations,12,12,1.0,51,Grid electricity + ppa_renewable,All purchased kWh x monthly grid factor
+GH10x,"Of which on-site third-party solar (OPEX Solar), if treated as grid-delivered",Total,FY2025-26,1268.619,tCO2e,Own operations,12,12,1.0,39,ppa_renewable,Sensitivity: remove if direct-line supply
+GH11,"Gross Scope 2 GHG emissions, market-based",Total,FY2025-26,0.0,tCO2e,Own operations,12,12,1.0,51,Grid electricity + ppa_renewable,As recorded: PPA and green tariff at zero
+GH30,Scope 1 + 2 (location-based),Total,FY2025-26,25619.095,tCO2e,Own operations,12,12,1.0,239,Derived,GH01 + GH10
+GH31,Scope 1 + 2 (market-based),Total,FY2025-26,4965.636,tCO2e,Own operations,12,12,1.0,239,Derived,GH01 + GH11
+GH40,Biogenic CO2 from biomass,Total,FY2025-26,0.0,tCO2e,Own operations,12,12,1.0,188,Fuel sheets,No biomass fuel recorded
+GH20,Scope 3: vehicle deliveries by road and rail,Total,FY2025-26,5253.909,tCO2e,Downstream value chain,3,12,0.25,7605,Downstream_Road + Downstream_Rail,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Road,FY2025-26,5239.441,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH20,Scope 3: vehicle deliveries by road and rail,Rail,FY2025-26,14.468,tCO2e,Downstream value chain,3,12,0.25,308,Downstream_Rail,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Andra Pradesh,FY2025-26,245.761,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Arunachal Pradesh,FY2025-26,54.791,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Assam,FY2025-26,63.287,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Bihar,FY2025-26,34.175,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Chhattisgarh,FY2025-26,145.834,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Delhi,FY2025-26,106.704,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Goa,FY2025-26,7.926,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Gujarat,FY2025-26,550.16,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Haryana,FY2025-26,491.734,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Himachal Pradesh,FY2025-26,158.145,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Jammu and Kashmir,FY2025-26,23.904,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Jharkhand,FY2025-26,101.904,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Karnataka,FY2025-26,331.38,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Kerala,FY2025-26,280.252,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Madhya Pradesh,FY2025-26,177.993,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Maharashtra,FY2025-26,647.455,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Mizoram,FY2025-26,29.601,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Nagaland,FY2025-26,11.552,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Orissa,FY2025-26,216.735,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Punjab,FY2025-26,365.743,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Rajasthan,FY2025-26,426.63,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Tamil Nadu,FY2025-26,158.953,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Telangana,FY2025-26,142.221,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Uttar Pradesh,FY2025-26,98.389,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,Uttarakhand,FY2025-26,36.626,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH21,Road delivery emissions by destination state,West Bengal,FY2025-26,331.585,tCO2e,Downstream value chain,3,12,0.25,7297,Downstream_Road,Source-system tCO2e
+GH50,"Change in Scope 1 + 2 (market-based), CY2024 to CY2025",Total,CY2025,-2444.39,tCO2e,Own operations,12,12,1.0,,Derived,GH31 CY2025 minus GH31 CY2024
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Scope 1: stationary diesel,CY2025,-343.911,tCO2e,Own operations,12,12,1.0,,Derived,"Year-on-year change per source. Which action caused it (a cut in use, a fuel switch or lower output) is for DICV to say."
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Scope 1: process and auxiliary gases,CY2025,-346.378,tCO2e,Own operations,12,12,1.0,,Derived,"Year-on-year change per source. Which action caused it (a cut in use, a fuel switch or lower output) is for DICV to say."
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Scope 1: refrigerant top-ups,CY2025,-287.958,tCO2e,Own operations,12,12,1.0,,Derived,"Year-on-year change per source. Which action caused it (a cut in use, a fuel switch or lower output) is for DICV to say."
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Scope 1: company vehicles,CY2025,-115.189,tCO2e,Own operations,12,12,1.0,,Derived,"Year-on-year change per source. Which action caused it (a cut in use, a fuel switch or lower output) is for DICV to say."
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Scope 2 market-based: purchased power,CY2025,-1350.955,tCO2e,Own operations,12,12,1.0,,Derived,"Year-on-year change per source. Which action caused it (a cut in use, a fuel switch or lower output) is for DICV to say."
+GH51,"Change in Scope 1 + 2 (market-based) by source, CY2024 to CY2025",Total,CY2025,-2444.39,tCO2e,Own operations,12,12,1.0,,Derived,Sum of the five sources; equals GH50.
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Total,CY2024,2465934.003,tCO2e,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Recorded tCO2e; rows with impossible heat value recomputed
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Scope 1 (screened),CY2024,649312.093,tCO2e,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Fuel sheets
+VC10,"Supplier-reported Scope 1 + 2, whole plants, screened (unallocated)",Scope 2,CY2024,1816621.91,tCO2e,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Grid + non-renewable PPA
+VC11,Supplier-reported Scope 1 + 2 as recorded (before screening),Total,CY2024,3174677.787,tCO2e,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Recorded tCO2e
+VC12,Supplier Scope 1 + 2 on approved rows only (screened),Total,CY2024,2463513.146,tCO2e,Upstream value chain,,12,,,Supplier data (2-Dec-2026),status = approved
+VC20,Supplier electricity reported,Total,CY2024,4070185.31,MWh,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Grid + PPA + captive renewable
+VC21,Supplier renewable share of electricity,Total,CY2024,36.764,%,Upstream value chain,,12,,,Supplier data (2-Dec-2026),Renewable MWh / all MWh
+VC01,Supplier plants with any energy return,Total,CY2024,45.2,% of plants,Upstream value chain,,12,,208,Supplier data + location file,208 of 460 plants
+LOC1,Supplier plants located by PIN code,Total,CY2024,460,plants,Value chain,,12,,460,Daimler_location_data,Count of supplier codes
+FN01,Revenue FY2024-25 (public filing),Total,FY2024-25,10430.9,₹ crore,Entity (DICV),12,12,1.0,,Public filing: Ministry of Corporate Affairs filings reported by Autocar Professional,https://www.autocarpro.in/news/daimler-india-navigates-slower-growth-and-lower-profitability-in-fy25-132619. Revenue was Rs 10;430.9 crore in FY25 against Rs 11;792.3 crore in FY24.
+FN02,Cumulative gross investment already made in India (public statement),Total,FY2025-26,10500.0,₹ crore,Entity (DICV),12,12,1.0,,Public statement: DICV announcement of Aug 2026 reported by NewsBytes and Motown India,https://www.newsbytesapp.com/news/business/daimler-india-commercial-vehicles-proposes-rs4000cr-investment-in-tamil-nadu/tldr. Total India investment of Rs 14;500 crore after a further Rs 4;000 crore; so about Rs 10;500 crore existing (derived). Gross investment; not a carrying amount.
+FN03,EBITDA FY2024-25 (public financial data),Total,FY2024-25,588.9,₹ crore,Entity (DICV),12,12,1.0,,Public filing: Tofler financial data from MCA filings,https://www.tofler.in/daimler-india-commercial-vehicles-private-limited/company/U34200TN2007PTC072876. Context for the climate loss model; not mapped to a datapoint.
+FN10,Employees head count (as at 31 Mar 2024),Total,CY2024,3542.0,people,Entity (DICV),12,12,1.0,,Public filing: Tracxn profile from MCA filings,https://tracxn.com/d/legal-entities/india/daimler-india-commercial-vehicles-private-limited/__Hu6368XPgce-2BUAknTtnw5urmw4ML1IM_m4zVcgrkY. Head count at 31 March 2024; shown under CY2024. DICV also says more than 4;000 people work at Oragadam counting direct and indirect staff.
+FN20,Climate and weather cost: EBITDA lost in an average year (modelled),Total,FY2024-25,26.0,₹ crore,Own operations (Oragadam and supplier belt),12,12,1.0,,Modelled estimate: V4 Climate risk deep-dive (1 Dec 2026): Monte Carlo loss model at FY25 size,V4 Climate risk deep-dive: How much is at risk. 4.4% of FY25 EBITDA of Rs 589 crore. About Rs 21 crore is heat; about Rs 5 crore storms; under Rs 1 crore water. Estimate; not an accounting figure.
+FN21,Climate and weather cost: EBITDA lost in a 1-in-20 year (modelled),Total,FY2024-25,50.0,₹ crore,Own operations (Oragadam and supplier belt),12,12,1.0,,Modelled estimate: V4 Climate risk deep-dive (1 Dec 2026): Monte Carlo loss model at FY25 size,V4 Climate risk deep-dive: How much is at risk. 8.6% of FY25 EBITDA. Estimate; not an accounting figure.
+FN30,Water need estimate (group intensity times DICV volume),Total,CY2025,261565.0,m3,Own operations,12,12,1.0,,Estimate from group intensity: V4 Climate risk deep-dive: Daimler Truck ESG Factbook FY2025 intensity of 11.7 m3 per vehicle times 22;356 DICV trucks sold in India in 2025,https://www.daimlertruck.com/fileadmin/user_upload/documents/sustainability/Daimler_Truck_ESG_Factbook_FY_2025.pdf. A proxy for need; not metered. DICV states it draws no external water for manufacturing and recycles all its water; so this is not a withdrawal figure.
+FN31,Water discharge (stated zero liquid discharge),Total,CY2025,0.0,m3,Own operations,12,12,1.0,,Company statement: Daimler Truck press releases on the Oragadam plant (zero discharge),https://asia.daimlertruck.com/en/press-releases/india/dicv-receives-golden-peacock-award. Company statement that no water leaves the plant; not a metered volume.
+FN32,Rainwater storage pond capacity,Total,CY2025,60000.0,m3,Own operations,12,12,1.0,,Company statement: Daimler Truck press release on the Oragadam plant (pond of more than 60;000 kilolitres),https://asia.daimlertruck.com/en/press-releases/india/daimler-india-commercial-vehicles-completes-major-expansion-solar-power-facilities. Capacity; not the volume stored at year end.
+FN40,Emissions avoided by the renewable power switch (company statement),Total,CY2025,22970.0,tCO2e,Own operations,12,12,1.0,,Company statement: DICV statement of Feb 2025 reported by Autocar Professional,https://www.autocarpro.in/news/dicv-achieves-full-renewable-power-switch-at-chennai-manufacturing-plant-125083. Stated as tonnes per year at full renewable power; close to the engine's location-based Scope 2 (GH10).
+PR01,Vehicles built,Total,CY2024,25327.0,units,Own operations,12,12,1.0,12,Production_Daimler.xlsx,"Sum of monthly units; one product line, no truck / bus split"
+WS02,Hazardous waste generated,Total,CY2024,408.048,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,"Sum of tonnes, nine streams, by shop floor"
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,CY2024,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,CY2024,4.13,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,20.2-Spent solvents,CY2024,11.552,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",CY2024,204.084,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,23.1-Wastes or residues,CY2024,7.647,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,CY2024,80.793,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,CY2024,80.59,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.1-Used or spent oil,CY2024,5.86,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,CY2024,13.392,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS06,Hazardous waste by shop floor,Bus Plant,CY2024,33.964,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,CIW,CY2024,5.232,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Cab tirm,CY2024,5.734,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,DPAC LAB/Tool Grip,CY2024,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,ETP,CY2024,80.64,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FBV / EOL,CY2024,6.201,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FM & Others,CY2024,58.051,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,IPL,CY2024,27.161,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI Transmission,CY2024,0.935,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI –Engine,CY2024,39.323,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Paint,CY2024,145.1,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM LAB,CY2024,0.497,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM PTI,CY2024,0.303,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,R&D,CY2024,3.972,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VA,CY2024,0.52,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VCC,CY2024,0.415,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS03,Non-hazardous waste generated,Total,CY2024,5740.65,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,"Sum of tonnes, sixteen streams"
+WS04,Non-hazardous waste by stream,Aluminium,CY2024,38.22,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Aluminium Cables,CY2024,3.86,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Batteries,CY2024,85.5,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Brass,CY2024,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Cable Copper,CY2024,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Carton,CY2024,897.95,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Copper,CY2024,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,E Waste,CY2024,32.68,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,General Waste,CY2024,10.16,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Glass,CY2024,5.57,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Mild Steel,CY2024,1493.85,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Plastic,CY2024,57.26,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Saw Dust,CY2024,218.3,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Tyre,CY2024,273.29,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Wood,CY2024,1260.63,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Zero waste,CY2024,1363.38,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS05,Total waste generated,Total,CY2024,6148.698,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files,Hazardous plus non-hazardous tonnes
+WS07,Waste diverted from disposal,Total,CY2024,6113.03,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,"Tonnes disposed through reuse, recycling or co-processing, capped at tonnes generated"
+WS08,Waste directed to disposal,Total,CY2024,0.0,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Total minus diverted minus unknown; no landfill or incineration is recorded
+WS09,Share of waste diverted from disposal,Total,CY2024,99.42,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Diverted tonnes over tonnes generated
+WS12,Share of waste directed to disposal,Total,CY2024,0.0,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Disposal tonnes over tonnes generated
+WS13,Share of waste with unknown destination,Total,CY2024,0.58,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Generated but not yet disposed (held on site) over tonnes generated
+WS14,Waste disposed,Total,CY2024,6113.03,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Sum of quantities disposed by stream and month, all mechanisms"
+WS14,Waste disposed,Co-processed,CY2024,211.74,t,Own operations,12,12,1.0,300,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Recycled,CY2024,4367.37,t,Own operations,12,12,1.0,300,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Reused,CY2024,1533.92,t,Own operations,12,12,1.0,300,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS15,Waste disposed by category,Hazardous,CY2024,372.38,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS15,Waste disposed by category,Non-Hazardous,CY2024,5740.65,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS16,Waste generated and not yet disposed (held on site),Total,CY2024,35.668,t,Own operations,12,12,1.0,2220,WS05 minus WS14,Tonnes generated minus tonnes disposed in the period; negative means stock was cleared
+WS16,Waste generated and not yet disposed (held on site),Hazardous,CY2024,35.668,t,Own operations,12,12,1.0,2028,WS02 minus hazardous disposed,"As above, hazardous only"
+WS16,Waste generated and not yet disposed (held on site),Non-hazardous,CY2024,0.0,t,Own operations,12,12,1.0,492,WS03 minus non-hazardous disposed,"As above, non-hazardous only"
+WS10,Waste by ESRS treatment,Other recovery,CY2024,211.74,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Preparation for reuse,CY2024,1533.92,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Recycling,CY2024,4367.37,t,Own operations,12,12,1.0,300,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,"Held on site, not yet disposed",CY2024,35.668,t,Own operations,12,12,1.0,300,WS05 minus WS14,Generated but not yet disposed
+WS11,Hazardous waste as % of statutory annual limit,5.1-Used or spent oil,CY2024,9.767,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 60 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,5.2-Wastes/residues containing oil,CY2024,27.9,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 48 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,12.1-Acidic and Alkaline Residues,CY2024,0.0,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 2.4 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,12.5-Phosphate Sludge,CY2024,16.52,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 25 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,20.2-Spent solvents,CY2024,25.671,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 45 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,"21.1-Process wastes, residues and sludge",CY2024,81.634,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 250 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,23.1-Wastes or residues,CY2024,159.312,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 4.8 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,33.1-Empty barrels/containers/liners contaminated,CY2024,80.793,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 100 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,35.3 Chemical Sludge,CY2024,22.386,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 360 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,Total,CY2024,45.582,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,All streams over the 895.2 t per year total
+WA01,Total water withdrawn,Total,CY2024,287208.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres; duplicate-flagged rows excluded (1 kL = 1 m3)
+WA01,Total water withdrawn,Ground Water,CY2024,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Harvested rainwater (pond),CY2024,286038.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,SIPCOT treated water,CY2024,1170.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Third-party water (other),CY2024,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA04,Total water consumption,Total,CY2024,287208.0,m3,Own operations,12,12,1.0,36,Water files,"Withdrawal minus discharge; discharge taken as zero (company states zero liquid discharge, no metered discharge)"
+WA02,"Water used on site, by purpose",Total,CY2024,,m3,Own operations,0,12,0.0,0,Water files,Sum of monthly kilolitres across the purposes recorded
+WA03,Total water recycled and reused,Total,CY2024,,m3,Own operations,0,12,0.0,0,Water files,"Sum of the five treated-effluent streams (sewage treatment, truck and bus plant treatment, effluent-plant RO reject and permeate)"
+WA07,Share of withdrawal bought from third parties,Total,CY2024,0.407,%,Own operations,12,12,1.0,36,Water files,Third-party kilolitres over total withdrawn
+IN01,Energy per vehicle built,Total,CY2024,2.089,MWh,Own operations,12,12,1.0,12,EN30 / PR01,Total energy divided by vehicles built
+IN02,Scope 1+2 (location-based) per vehicle built,Total,CY2024,1.106,tCO2e,Own operations,12,12,1.0,12,GH30 / PR01,Scope 1+2 divided by vehicles built
+IN03,Scope 1+2 (market-based) per vehicle built,Total,CY2024,0.314,tCO2e,Own operations,12,12,1.0,12,GH31 / PR01,Scope 1+2 divided by vehicles built
+IN04,Waste per vehicle built,Total,CY2024,242.772,kg,Own operations,12,12,1.0,1932,WS05 / PR01,Tonnes times 1000 over vehicles built
+IN05,Hazardous waste per vehicle built,Total,CY2024,16.111,kg,Own operations,12,12,1.0,1740,WS02 / PR01,Tonnes times 1000 over vehicles built
+IN06,Water withdrawn per vehicle built,Total,CY2024,11.34,m3,Own operations,12,12,1.0,48,WA01 / PR01,Cubic metres over vehicles built
+PR01,Vehicles built,Total,CY2025,26728.0,units,Own operations,12,12,1.0,12,Production_Daimler.xlsx,"Sum of monthly units; one product line, no truck / bus split"
+WS02,Hazardous waste generated,Total,CY2025,336.658,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,"Sum of tonnes, nine streams, by shop floor"
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,CY2025,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,CY2025,8.995,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,20.2-Spent solvents,CY2025,1.634,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",CY2025,143.617,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,23.1-Wastes or residues,CY2025,0.951,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,CY2025,73.649,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,CY2025,84.475,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.1-Used or spent oil,CY2025,10.53,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,CY2025,12.807,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS06,Hazardous waste by shop floor,Bus Plant,CY2025,36.865,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,CIW,CY2025,3.328,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Cab tirm,CY2025,5.445,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,DPAC LAB/Tool Grip,CY2025,0.03,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,ETP,CY2025,84.51,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FBV / EOL,CY2025,2.41,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,IPL,CY2025,30.93,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PE&S - Others,CY2025,43.401,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI Transmission,CY2025,1.83,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI –Engine,CY2025,33.645,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Paint,CY2025,88.045,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM LAB,CY2025,0.414,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM PTI,CY2025,0.15,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,R&D,CY2025,3.443,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VA,CY2025,0.539,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VCC,CY2025,1.673,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS03,Non-hazardous waste generated,Total,CY2025,5640.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,"Sum of tonnes, sixteen streams"
+WS04,Non-hazardous waste by stream,Aluminium,CY2025,43.1,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Aluminium Cables,CY2025,3.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Batteries,CY2025,55.6,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Brass,CY2025,1.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Cable Copper,CY2025,1.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Carton,CY2025,919.1,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Copper,CY2025,1.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,E Waste,CY2025,16.5,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,General Waste,CY2025,12.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Glass,CY2025,12.8,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Mild Steel,CY2025,1633.2,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Plastic,CY2025,43.6,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Saw Dust,CY2025,167.1,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Tyre,CY2025,240.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Wood,CY2025,1189.6,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Zero waste,CY2025,1298.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS05,Total waste generated,Total,CY2025,5976.658,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files,Hazardous plus non-hazardous tonnes
+WS07,Waste diverted from disposal,Total,CY2025,5976.658,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,"Tonnes disposed through reuse, recycling or co-processing, capped at tonnes generated"
+WS08,Waste directed to disposal,Total,CY2025,0.0,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Total minus diverted minus unknown; no landfill or incineration is recorded
+WS09,Share of waste diverted from disposal,Total,CY2025,100.0,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Diverted tonnes over tonnes generated
+WS12,Share of waste directed to disposal,Total,CY2025,0.0,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Disposal tonnes over tonnes generated
+WS13,Share of waste with unknown destination,Total,CY2025,0.0,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Generated but not yet disposed (held on site) over tonnes generated
+WS14,Waste disposed,Total,CY2025,5979.6,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Sum of quantities disposed by stream and month, all mechanisms"
+WS14,Waste disposed,Co-processed,CY2025,171.7,t,Own operations,12,12,1.0,288,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Recycled,CY2025,4378.3,t,Own operations,12,12,1.0,288,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Reused,CY2025,1429.6,t,Own operations,12,12,1.0,288,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS15,Waste disposed by category,Hazardous,CY2025,339.6,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS15,Waste disposed by category,Non-Hazardous,CY2025,5640.0,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS16,Waste generated and not yet disposed (held on site),Total,CY2025,-2.942,t,Own operations,12,12,1.0,2208,WS05 minus WS14,Tonnes generated minus tonnes disposed in the period; negative means stock was cleared
+WS16,Waste generated and not yet disposed (held on site),Hazardous,CY2025,-2.942,t,Own operations,12,12,1.0,2016,WS02 minus hazardous disposed,"As above, hazardous only"
+WS16,Waste generated and not yet disposed (held on site),Non-hazardous,CY2025,0.0,t,Own operations,12,12,1.0,480,WS03 minus non-hazardous disposed,"As above, non-hazardous only"
+WS10,Waste by ESRS treatment,Other recovery,CY2025,171.7,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Preparation for reuse,CY2025,1429.6,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Recycling,CY2025,4378.3,t,Own operations,12,12,1.0,288,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS11,Hazardous waste as % of statutory annual limit,5.1-Used or spent oil,CY2025,17.55,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 60 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,5.2-Wastes/residues containing oil,CY2025,26.681,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 48 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,12.1-Acidic and Alkaline Residues,CY2025,0.0,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 2.4 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,12.5-Phosphate Sludge,CY2025,35.98,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 25 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,20.2-Spent solvents,CY2025,3.631,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 45 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,"21.1-Process wastes, residues and sludge",CY2025,57.447,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 250 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,23.1-Wastes or residues,CY2025,19.813,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 4.8 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,33.1-Empty barrels/containers/liners contaminated,CY2025,73.649,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 100 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,35.3 Chemical Sludge,CY2025,23.465,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,Stream tonnes over the 360 t per year limit
+WS11,Hazardous waste as % of statutory annual limit,Total,CY2025,37.607,%,Own operations,12,12,1.0,1728,Waste - Targets and Statutory Limits,All streams over the 895.2 t per year total
+WA01,Total water withdrawn,Total,CY2025,313861.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres; duplicate-flagged rows excluded (1 kL = 1 m3)
+WA01,Total water withdrawn,Ground Water,CY2025,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Harvested rainwater (pond),CY2025,313861.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Third-party water (other),CY2025,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA04,Total water consumption,Total,CY2025,313861.0,m3,Own operations,12,12,1.0,36,Water files,"Withdrawal minus discharge; discharge taken as zero (company states zero liquid discharge, no metered discharge)"
+WA02,"Water used on site, by purpose",Total,CY2025,489213.18,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres across the purposes recorded
+WA02,"Water used on site, by purpose",Cooling,CY2025,13524.1,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Domestic / Sanitation,CY2025,340084.08,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Landscaping / Gardening,CY2025,135605.0,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Total,CY2025,188393.1,m3,Own operations,12,12,1.0,60,Water files,"Sum of the five treated-effluent streams (sewage treatment, truck and bus plant treatment, effluent-plant RO reject and permeate)"
+WA03,Total water recycled and reused,Bus STP Treated Water,CY2025,34778.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Permeate,CY2025,13524.1,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Reject,CY2025,47085.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,STP Treated Water,CY2025,39264.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Truck STP Treated Water,CY2025,53742.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA06,Share of water used that is recycled,Total,CY2025,38.509,%,Own operations,12,12,1.0,132,Water files,Reused over used
+WA07,Share of withdrawal bought from third parties,Total,CY2025,0.0,%,Own operations,12,12,1.0,36,Water files,Third-party kilolitres over total withdrawn
+IN01,Energy per vehicle built,Total,CY2025,1.868,MWh,Own operations,12,12,1.0,12,EN30 / PR01,Total energy divided by vehicles built
+IN02,Scope 1+2 (location-based) per vehicle built,Total,CY2025,0.984,tCO2e,Own operations,12,12,1.0,12,GH30 / PR01,Scope 1+2 divided by vehicles built
+IN03,Scope 1+2 (market-based) per vehicle built,Total,CY2025,0.206,tCO2e,Own operations,12,12,1.0,12,GH31 / PR01,Scope 1+2 divided by vehicles built
+IN04,Waste per vehicle built,Total,CY2025,223.61,kg,Own operations,12,12,1.0,1932,WS05 / PR01,Tonnes times 1000 over vehicles built
+IN05,Hazardous waste per vehicle built,Total,CY2025,12.596,kg,Own operations,12,12,1.0,1740,WS02 / PR01,Tonnes times 1000 over vehicles built
+IN06,Water withdrawn per vehicle built,Total,CY2025,11.743,m3,Own operations,12,12,1.0,48,WA01 / PR01,Cubic metres over vehicles built
+PR01,Vehicles built,Total,CY2026 Jan-May,11701.0,units,Own operations,5,5,1.0,5,Production_Daimler.xlsx,"Sum of monthly units; one product line, no truck / bus split"
+WS02,Hazardous waste generated,Total,CY2026 Jan-May,255.55,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,"Sum of tonnes, nine streams, by shop floor"
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,CY2026 Jan-May,0.01,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,CY2026 Jan-May,4.7,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,20.2-Spent solvents,CY2026 Jan-May,0.0,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",CY2026 Jan-May,81.082,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,23.1-Wastes or residues,CY2026 Jan-May,0.0,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,CY2026 Jan-May,31.849,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,CY2026 Jan-May,128.59,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.1-Used or spent oil,CY2026 Jan-May,4.4,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,CY2026 Jan-May,4.919,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes
+WS06,Hazardous waste by shop floor,Bus Plant,CY2026 Jan-May,17.962,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,CIW,CY2026 Jan-May,1.409,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Cab tirm,CY2026 Jan-May,2.365,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,DPAC LAB/Tool Grip,CY2026 Jan-May,0.0,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,ETP,CY2026 Jan-May,128.598,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FBV / EOL,CY2026 Jan-May,0.9,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,IPL,CY2026 Jan-May,13.778,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PE&S - Others,CY2026 Jan-May,11.814,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI Transmission,CY2026 Jan-May,1.174,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI –Engine,CY2026 Jan-May,11.021,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Paint,CY2026 Jan-May,64.011,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM LAB,CY2026 Jan-May,0.185,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM PTI,CY2026 Jan-May,0.105,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,R&D,CY2026 Jan-May,2.01,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VA,CY2026 Jan-May,0.115,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VCC,CY2026 Jan-May,0.103,t,Own operations,5,5,1.0,720,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS03,Non-hazardous waste generated,Total,CY2026 Jan-May,2390.9,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,"Sum of tonnes, sixteen streams"
+WS04,Non-hazardous waste by stream,Aluminium,CY2026 Jan-May,13.8,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Aluminium Cables,CY2026 Jan-May,2.7,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Batteries,CY2026 Jan-May,17.3,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Brass,CY2026 Jan-May,1.0,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Cable Copper,CY2026 Jan-May,1.1,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Carton,CY2026 Jan-May,389.0,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Copper,CY2026 Jan-May,0.6,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,E Waste,CY2026 Jan-May,17.6,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,General Waste,CY2026 Jan-May,1.6,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Glass,CY2026 Jan-May,3.1,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Mild Steel,CY2026 Jan-May,751.7,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Plastic,CY2026 Jan-May,19.6,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Saw Dust,CY2026 Jan-May,60.7,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Tyre,CY2026 Jan-May,55.2,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Wood,CY2026 Jan-May,481.6,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Zero waste,CY2026 Jan-May,574.3,t,Own operations,5,5,1.0,80,Waste_Generated V3 files,Sum of tonnes
+WS05,Total waste generated,Total,CY2026 Jan-May,2646.45,t,Own operations,5,5,1.0,800,Waste_Generated V3 files,Hazardous plus non-hazardous tonnes
+WS07,Waste diverted from disposal,Total,CY2026 Jan-May,2646.45,t,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,"Tonnes whose stream has a recorded reuse, recycling or recovery route (no disposal records for every month of this period)"
+WS08,Waste directed to disposal,Total,CY2026 Jan-May,0.0,t,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Total minus diverted minus unknown; no landfill or incineration is recorded
+WS09,Share of waste diverted from disposal,Total,CY2026 Jan-May,100.0,%,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Diverted tonnes over tonnes generated
+WS12,Share of waste directed to disposal,Total,CY2026 Jan-May,0.0,%,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Disposal tonnes over tonnes generated
+WS13,Share of waste with unknown destination,Total,CY2026 Jan-May,0.0,%,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Tonnes with no route in the config over total tonnes
+WS10,Waste by ESRS treatment,Other recovery,CY2026 Jan-May,86.011,t,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WS10,Waste by ESRS treatment,Preparation for reuse,CY2026 Jan-May,536.8,t,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WS10,Waste by ESRS treatment,Recycling,CY2026 Jan-May,2023.639,t,Own operations,5,5,1.0,800,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WA01,Total water withdrawn,Total,CY2026 Jan-May,115902.0,m3,Own operations,5,5,1.0,20,Water files,Sum of monthly kilolitres; duplicate-flagged rows excluded (1 kL = 1 m3)
+WA01,Total water withdrawn,Ground Water,CY2026 Jan-May,0.0,m3,Own operations,5,5,1.0,20,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Harvested rainwater (pond),CY2026 Jan-May,115902.0,m3,Own operations,5,5,1.0,20,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Third-party water (other),CY2026 Jan-May,0.0,m3,Own operations,5,5,1.0,20,Water files,Sum of monthly kilolitres
+WA04,Total water consumption,Total,CY2026 Jan-May,115902.0,m3,Own operations,5,5,1.0,20,Water files,"Withdrawal minus discharge; discharge taken as zero (company states zero liquid discharge, no metered discharge)"
+WA02,"Water used on site, by purpose",Total,CY2026 Jan-May,198405.0,m3,Own operations,5,5,1.0,30,Water files,Sum of monthly kilolitres across the purposes recorded
+WA02,"Water used on site, by purpose",Cooling,CY2026 Jan-May,5345.0,m3,Own operations,5,5,1.0,30,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Domestic / Sanitation,CY2026 Jan-May,134884.0,m3,Own operations,5,5,1.0,30,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Landscaping / Gardening,CY2026 Jan-May,58176.0,m3,Own operations,5,5,1.0,30,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Total,CY2026 Jan-May,82483.0,m3,Own operations,5,5,1.0,25,Water files,"Sum of the five treated-effluent streams (sewage treatment, truck and bus plant treatment, effluent-plant RO reject and permeate)"
+WA03,Total water recycled and reused,Bus STP Treated Water,CY2026 Jan-May,12654.0,m3,Own operations,5,5,1.0,25,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Permeate,CY2026 Jan-May,5345.0,m3,Own operations,5,5,1.0,25,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Reject,CY2026 Jan-May,24002.0,m3,Own operations,5,5,1.0,25,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,STP Treated Water,CY2026 Jan-May,18962.0,m3,Own operations,5,5,1.0,25,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Truck STP Treated Water,CY2026 Jan-May,21520.0,m3,Own operations,5,5,1.0,25,Water files,Sum of monthly kilolitres
+WA06,Share of water used that is recycled,Total,CY2026 Jan-May,41.573,%,Own operations,5,5,1.0,55,Water files,Reused over used
+WA07,Share of withdrawal bought from third parties,Total,CY2026 Jan-May,0.0,%,Own operations,5,5,1.0,20,Water files,Third-party kilolitres over total withdrawn
+IN01,Energy per vehicle built,Total,CY2026 Jan-May,1.569,MWh,Own operations,5,5,1.0,5,EN30 / PR01,Total energy divided by vehicles built
+IN02,Scope 1+2 (location-based) per vehicle built,Total,CY2026 Jan-May,0.875,tCO2e,Own operations,5,5,1.0,5,GH30 / PR01,Scope 1+2 divided by vehicles built
+IN03,Scope 1+2 (market-based) per vehicle built,Total,CY2026 Jan-May,0.124,tCO2e,Own operations,5,5,1.0,5,GH31 / PR01,Scope 1+2 divided by vehicles built
+IN04,Waste per vehicle built,Total,CY2026 Jan-May,226.173,kg,Own operations,5,5,1.0,805,WS05 / PR01,Tonnes times 1000 over vehicles built
+IN05,Hazardous waste per vehicle built,Total,CY2026 Jan-May,21.84,kg,Own operations,5,5,1.0,725,WS02 / PR01,Tonnes times 1000 over vehicles built
+IN06,Water withdrawn per vehicle built,Total,CY2026 Jan-May,9.905,m3,Own operations,5,5,1.0,25,WA01 / PR01,Cubic metres over vehicles built
+PR01,Vehicles built,Total,FY2024-25,23474.0,units,Own operations,12,12,1.0,12,Production_Daimler.xlsx,"Sum of monthly units; one product line, no truck / bus split"
+WS02,Hazardous waste generated,Total,FY2024-25,340.478,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,"Sum of tonnes, nine streams, by shop floor"
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,FY2024-25,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,FY2024-25,3.66,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,20.2-Spent solvents,FY2024-25,10.061,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",FY2024-25,165.944,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,23.1-Wastes or residues,FY2024-25,7.186,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,FY2024-25,70.23,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,FY2024-25,60.8,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.1-Used or spent oil,FY2024-25,8.227,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,FY2024-25,14.37,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS06,Hazardous waste by shop floor,Bus Plant,FY2024-25,31.304,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,CIW,FY2024-25,4.143,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Cab tirm,FY2024-25,5.499,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,DPAC LAB/Tool Grip,FY2024-25,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,ETP,FY2024-25,60.85,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FBV / EOL,FY2024-25,6.325,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FM & Others,FY2024-25,33.82,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,IPL,FY2024-25,24.898,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PE&S - Others,FY2024-25,12.99,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI Transmission,FY2024-25,0.8,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI –Engine,FY2024-25,43.866,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Paint,FY2024-25,108.631,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM LAB,FY2024-25,0.678,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM PTI,FY2024-25,0.1,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,R&D,FY2024-25,4.899,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VA,FY2024-25,0.527,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VCC,FY2024-25,1.148,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS03,Non-hazardous waste generated,Total,FY2024-25,5307.5,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,"Sum of tonnes, sixteen streams"
+WS04,Non-hazardous waste by stream,Aluminium,FY2024-25,38.97,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Aluminium Cables,FY2024-25,3.86,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Batteries,FY2024-25,91.11,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Brass,FY2024-25,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Cable Copper,FY2024-25,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Carton,FY2024-25,879.85,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Copper,FY2024-25,0.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,E Waste,FY2024-25,26.27,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,General Waste,FY2024-25,10.48,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Glass,FY2024-25,9.17,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Mild Steel,FY2024-25,1335.86,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Plastic,FY2024-25,43.67,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Saw Dust,FY2024-25,191.23,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Tyre,FY2024-25,222.49,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Wood,FY2024-25,1181.17,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Zero waste,FY2024-25,1273.37,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS05,Total waste generated,Total,FY2024-25,5647.978,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files,Hazardous plus non-hazardous tonnes
+WS07,Waste diverted from disposal,Total,FY2024-25,5641.59,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,"Tonnes disposed through reuse, recycling or co-processing, capped at tonnes generated"
+WS08,Waste directed to disposal,Total,FY2024-25,0.0,t,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Total minus diverted minus unknown; no landfill or incineration is recorded
+WS09,Share of waste diverted from disposal,Total,FY2024-25,99.887,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Diverted tonnes over tonnes generated
+WS12,Share of waste directed to disposal,Total,FY2024-25,0.0,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Disposal tonnes over tonnes generated
+WS13,Share of waste with unknown destination,Total,FY2024-25,0.113,%,Own operations,12,12,1.0,1920,Waste tracking sheets (disposal mechanism) + V3 files,Generated but not yet disposed (held on site) over tonnes generated
+WS14,Waste disposed,Total,FY2024-25,5641.59,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Sum of quantities disposed by stream and month, all mechanisms"
+WS14,Waste disposed,Co-processed,FY2024-25,193.19,t,Own operations,12,12,1.0,297,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Recycled,FY2024-25,4044.74,t,Own operations,12,12,1.0,297,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS14,Waste disposed,Reused,FY2024-25,1403.66,t,Own operations,12,12,1.0,297,Waste tracking sheets,Disposal mechanism recorded for the stream
+WS15,Waste disposed by category,Hazardous,FY2024-25,334.09,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS15,Waste disposed by category,Non-Hazardous,FY2024-25,5307.5,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Hazardous or non-hazardous, as classed in the sheet"
+WS16,Waste generated and not yet disposed (held on site),Total,FY2024-25,6.388,t,Own operations,12,12,1.0,2217,WS05 minus WS14,Tonnes generated minus tonnes disposed in the period; negative means stock was cleared
+WS16,Waste generated and not yet disposed (held on site),Hazardous,FY2024-25,6.388,t,Own operations,12,12,1.0,2025,WS02 minus hazardous disposed,"As above, hazardous only"
+WS16,Waste generated and not yet disposed (held on site),Non-hazardous,FY2024-25,-0.0,t,Own operations,12,12,1.0,489,WS03 minus non-hazardous disposed,"As above, non-hazardous only"
+WS10,Waste by ESRS treatment,Other recovery,FY2024-25,193.19,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Preparation for reuse,FY2024-25,1403.66,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,Recycling,FY2024-25,4044.74,t,Own operations,12,12,1.0,297,Waste tracking sheets,"Tonnes disposed by treatment class (reuse, recycling, other recovery)"
+WS10,Waste by ESRS treatment,"Held on site, not yet disposed",FY2024-25,6.388,t,Own operations,12,12,1.0,297,WS05 minus WS14,Generated but not yet disposed
+WA01,Total water withdrawn,Total,FY2024-25,291725.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres; duplicate-flagged rows excluded (1 kL = 1 m3)
+WA01,Total water withdrawn,Ground Water,FY2024-25,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Harvested rainwater (pond),FY2024-25,290555.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,SIPCOT treated water,FY2024-25,1170.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Third-party water (other),FY2024-25,0.0,m3,Own operations,12,12,1.0,36,Water files,Sum of monthly kilolitres
+WA04,Total water consumption,Total,FY2024-25,291725.0,m3,Own operations,12,12,1.0,36,Water files,"Withdrawal minus discharge; discharge taken as zero (company states zero liquid discharge, no metered discharge)"
+WA02,"Water used on site, by purpose",Total,FY2024-25,132592.76,m3,Own operations,3,12,0.25,18,Water files,Sum of monthly kilolitres across the purposes recorded
+WA02,"Water used on site, by purpose",Cooling,FY2024-25,2838.8,m3,Own operations,3,12,0.25,18,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Domestic / Sanitation,FY2024-25,96767.96,m3,Own operations,3,12,0.25,18,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Landscaping / Gardening,FY2024-25,32986.0,m3,Own operations,3,12,0.25,18,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Total,FY2024-25,44461.8,m3,Own operations,3,12,0.25,15,Water files,"Sum of the five treated-effluent streams (sewage treatment, truck and bus plant treatment, effluent-plant RO reject and permeate)"
+WA03,Total water recycled and reused,Bus STP Treated Water,FY2024-25,5785.0,m3,Own operations,3,12,0.25,15,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Permeate,FY2024-25,2838.8,m3,Own operations,3,12,0.25,15,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Reject,FY2024-25,11200.0,m3,Own operations,3,12,0.25,15,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,STP Treated Water,FY2024-25,8637.0,m3,Own operations,3,12,0.25,15,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Truck STP Treated Water,FY2024-25,16001.0,m3,Own operations,3,12,0.25,15,Water files,Sum of monthly kilolitres
+WA06,Share of water used that is recycled,Total,FY2024-25,33.533,%,Own operations,3,12,0.25,33,Water files,Reused over used
+WA07,Share of withdrawal bought from third parties,Total,FY2024-25,0.401,%,Own operations,12,12,1.0,36,Water files,Third-party kilolitres over total withdrawn
+IN01,Energy per vehicle built,Total,FY2024-25,2.183,MWh,Own operations,12,12,1.0,12,EN30 / PR01,Total energy divided by vehicles built
+IN02,Scope 1+2 (location-based) per vehicle built,Total,FY2024-25,1.174,tCO2e,Own operations,12,12,1.0,12,GH30 / PR01,Scope 1+2 divided by vehicles built
+IN03,Scope 1+2 (market-based) per vehicle built,Total,FY2024-25,0.275,tCO2e,Own operations,12,12,1.0,12,GH31 / PR01,Scope 1+2 divided by vehicles built
+IN04,Waste per vehicle built,Total,FY2024-25,240.606,kg,Own operations,12,12,1.0,1932,WS05 / PR01,Tonnes times 1000 over vehicles built
+IN05,Hazardous waste per vehicle built,Total,FY2024-25,14.504,kg,Own operations,12,12,1.0,1740,WS02 / PR01,Tonnes times 1000 over vehicles built
+IN06,Water withdrawn per vehicle built,Total,FY2024-25,12.428,m3,Own operations,12,12,1.0,48,WA01 / PR01,Cubic metres over vehicles built
+PR01,Vehicles built,Total,FY2025-26,27309.0,units,Own operations,12,12,1.0,12,Production_Daimler.xlsx,"Sum of monthly units; one product line, no truck / bus split"
+WS02,Hazardous waste generated,Total,FY2025-26,406.241,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,"Sum of tonnes, nine streams, by shop floor"
+WS01,Hazardous waste by stream,12.1-Acidic and Alkaline Residues,FY2025-26,0.01,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,12.5-Phosphate Sludge,FY2025-26,11.185,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,20.2-Spent solvents,FY2025-26,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,"21.1-Process wastes, residues and sludge",FY2025-26,162.747,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,23.1-Wastes or residues,FY2025-26,0.0,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,33.1-Empty barrels/containers/liners contaminated,FY2025-26,76.033,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,35.3 Chemical Sludge,FY2025-26,134.645,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.1-Used or spent oil,FY2025-26,9.163,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS01,Hazardous waste by stream,5.2-Wastes/residues containing oil,FY2025-26,12.458,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes
+WS06,Hazardous waste by shop floor,Bus Plant,FY2025-26,39.456,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,CIW,FY2025-26,3.464,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Cab tirm,FY2025-26,5.365,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,DPAC LAB/Tool Grip,FY2025-26,0.03,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,ETP,FY2025-26,134.68,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,FBV / EOL,FY2025-26,1.719,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,IPL,FY2025-26,31.905,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PE&S - Others,FY2025-26,38.337,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI Transmission,FY2025-26,2.547,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,PTI –Engine,FY2025-26,25.201,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,Paint,FY2025-26,118.527,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM LAB,FY2025-26,0.211,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,QM PTI,FY2025-26,0.215,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,R&D,FY2025-26,3.169,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VA,FY2025-26,0.472,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS06,Hazardous waste by shop floor,VCC,FY2025-26,0.943,t,Own operations,12,12,1.0,1728,Waste_Generated V3 files,Sum of tonnes by Facility Unit ID
+WS03,Non-hazardous waste generated,Total,FY2025-26,5894.3,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,"Sum of tonnes, sixteen streams"
+WS04,Non-hazardous waste by stream,Aluminium,FY2025-26,39.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Aluminium Cables,FY2025-26,6.1,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Batteries,FY2025-26,60.8,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Brass,FY2025-26,2.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Cable Copper,FY2025-26,3.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Carton,FY2025-26,925.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Copper,FY2025-26,2.0,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,E Waste,FY2025-26,22.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,General Waste,FY2025-26,9.8,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Glass,FY2025-26,12.3,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Mild Steel,FY2025-26,1762.7,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Plastic,FY2025-26,46.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Saw Dust,FY2025-26,172.4,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Tyre,FY2025-26,265.1,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Wood,FY2025-26,1219.9,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS04,Non-hazardous waste by stream,Zero waste,FY2025-26,1342.2,t,Own operations,12,12,1.0,192,Waste_Generated V3 files,Sum of tonnes
+WS05,Total waste generated,Total,FY2025-26,6300.541,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files,Hazardous plus non-hazardous tonnes
+WS07,Waste diverted from disposal,Total,FY2025-26,6300.541,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,"Tonnes whose stream has a recorded reuse, recycling or recovery route (no disposal records for every month of this period)"
+WS08,Waste directed to disposal,Total,FY2025-26,0.0,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Total minus diverted minus unknown; no landfill or incineration is recorded
+WS09,Share of waste diverted from disposal,Total,FY2025-26,100.0,%,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Diverted tonnes over tonnes generated
+WS12,Share of waste directed to disposal,Total,FY2025-26,0.0,%,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Disposal tonnes over tonnes generated
+WS13,Share of waste with unknown destination,Total,FY2025-26,0.0,%,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Tonnes with no route in the config over total tonnes
+WS10,Waste by ESRS treatment,Other recovery,FY2025-26,175.215,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WS10,Waste by ESRS treatment,Preparation for reuse,FY2025-26,1485.0,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WS10,Waste by ESRS treatment,Recycling,FY2025-26,4640.326,t,Own operations,12,12,1.0,1920,Waste_Generated V3 files + route config,Tonnes by treatment class in waste_routes.csv
+WA01,Total water withdrawn,Total,FY2025-26,297817.0,m3,Own operations,12,12,1.0,39,Water files,Sum of monthly kilolitres; duplicate-flagged rows excluded (1 kL = 1 m3)
+WA01,Total water withdrawn,Ground Water,FY2025-26,0.0,m3,Own operations,12,12,1.0,39,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Harvested rainwater (pond),FY2025-26,297817.0,m3,Own operations,12,12,1.0,39,Water files,Sum of monthly kilolitres
+WA01,Total water withdrawn,Third-party water (other),FY2025-26,0.0,m3,Own operations,12,12,1.0,39,Water files,Sum of monthly kilolitres
+WA04,Total water consumption,Total,FY2025-26,297817.0,m3,Own operations,12,12,1.0,39,Water files,"Withdrawal minus discharge; discharge taken as zero (company states zero liquid discharge, no metered discharge)"
+WA02,"Water used on site, by purpose",Total,FY2025-26,478215.42,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres across the purposes recorded
+WA02,"Water used on site, by purpose",Cooling,FY2025-26,13727.3,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Domestic / Sanitation,FY2025-26,327310.12,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA02,"Water used on site, by purpose",Landscaping / Gardening,FY2025-26,137178.0,m3,Own operations,12,12,1.0,72,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Total,FY2025-26,193420.3,m3,Own operations,12,12,1.0,60,Water files,"Sum of the five treated-effluent streams (sewage treatment, truck and bus plant treatment, effluent-plant RO reject and permeate)"
+WA03,Total water recycled and reused,Bus STP Treated Water,FY2025-26,37562.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Permeate,FY2025-26,13727.3,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,ETP RO Reject,FY2025-26,50662.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,STP Treated Water,FY2025-26,42515.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA03,Total water recycled and reused,Truck STP Treated Water,FY2025-26,48954.0,m3,Own operations,12,12,1.0,60,Water files,Sum of monthly kilolitres
+WA06,Share of water used that is recycled,Total,FY2025-26,40.446,%,Own operations,12,12,1.0,132,Water files,Reused over used
+WA07,Share of withdrawal bought from third parties,Total,FY2025-26,0.0,%,Own operations,12,12,1.0,39,Water files,Third-party kilolitres over total withdrawn
+IN01,Energy per vehicle built,Total,FY2025-26,1.776,MWh,Own operations,12,12,1.0,12,EN30 / PR01,Total energy divided by vehicles built
+IN02,Scope 1+2 (location-based) per vehicle built,Total,FY2025-26,0.938,tCO2e,Own operations,12,12,1.0,12,GH30 / PR01,Scope 1+2 divided by vehicles built
+IN03,Scope 1+2 (market-based) per vehicle built,Total,FY2025-26,0.182,tCO2e,Own operations,12,12,1.0,12,GH31 / PR01,Scope 1+2 divided by vehicles built
+IN04,Waste per vehicle built,Total,FY2025-26,230.713,kg,Own operations,12,12,1.0,1932,WS05 / PR01,Tonnes times 1000 over vehicles built
+IN05,Hazardous waste per vehicle built,Total,FY2025-26,14.876,kg,Own operations,12,12,1.0,1740,WS02 / PR01,Tonnes times 1000 over vehicles built
+IN06,Water withdrawn per vehicle built,Total,FY2025-26,10.905,m3,Own operations,12,12,1.0,51,WA01 / PR01,Cubic metres over vehicles built
+SO01,Employees (head count),Total,CY2024,2229.0,people,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,"Male plus female employees, India workforce, 2024"
+SO01,Employees (head count),Male,CY2024,2008.0,people,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO01,Employees (head count),Female,CY2024,221.0,people,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO02,Women in the workforce,Total,CY2024,9.915,%,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,Female head count over total head count
+SO03,Women in senior management (L4 and above),Total,CY2024,5.0,%,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied; L4 and above is DICV’s senior management band
+SO04,Women on the board,Total,CY2024,0.0,%,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO05,"Training hours, all employees",Total,CY2024,112050.6,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,"Technical plus non-technical hours, both genders"
+SO05,"Training hours, all employees",Technical · female,CY2024,1576.0,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO05,"Training hours, all employees",Technical · male,CY2024,12628.0,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO05,"Training hours, all employees",Non-technical · female,CY2024,16345.6,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO05,"Training hours, all employees",Non-technical · male,CY2024,81501.0,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+SO06,Average training hours per employee,Total,CY2024,50.269,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,Total training hours divided by head count
+SO06,Average training hours per employee,Female,CY2024,81.093,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,Gender hours divided by gender head count
+SO06,Average training hours per employee,Male,CY2024,46.877,hours,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,Gender hours divided by gender head count
+SO07,"Total injury frequency rate (TIFR), December cumulative",Total,CY2024,3.049,per million hours,Own operations,12,12,1.0,1,LTIFR_ 2024.xlsx,"Cumulative month on month, as supplied; unit assumed per million hours worked"
+SO08,"Lost-time injury frequency rate (LTIFR), December cumulative",Total,CY2024,0.136,per million hours,Own operations,12,12,1.0,1,LTIFR_ 2024.xlsx,"Cumulative month on month, as supplied"
+GO01,Mandatory compliance training participation,Total,CY2024,95.0,%,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+GO02,Functions at risk covered by training programmes,Total,CY2024,100.0,%,Own operations,12,12,1.0,1,Social & Governance_consolidated 2024.xlsx,As supplied
+GH22,Scope 3.4 inbound road transport (client calculation),Total,CY2026 Jan-May,2135.3,tCO2e,Upstream value chain,3,5,0.6,876,Scope 3.4 - Emission Calculation- Jan - mar 2026.xlsx · GLEC sheet,"Client calculation, well-to-wheel, GLEC factors; three months supplied"
+GH22,Scope 3.4 inbound road transport (client calculation),"Fuel-based method, two months",CY2026 Jan-May,947.5,tCO2e,Upstream value chain,2,5,0.4,583,Scope 3.4 - Emission Calculation- Jan - mar 2026.xlsx · Fuel based sheet,Same shipments by diesel burned; January and February only

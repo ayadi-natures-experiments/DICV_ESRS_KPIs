@@ -1,0 +1,15 @@
+{
+  "_note": "Conversion assumptions used only where the source system holds no energy value. Edit here; the engine reads nothing hard-coded.",
+  "GJ_per_MWh": 3.6,
+  "mobile_fuel": {
+    "Diesel":   {"density_kg_per_l": 0.84, "ncv_gj_per_t": 43.0, "basis": "Same density and heat value the source system applies to stationary diesel (FuelStationaryCombustion kpi columns)"},
+    "Gasoline": {"density_kg_per_l": 0.74, "ncv_gj_per_t": 44.3, "basis": "Heat value 44.3 GJ/t as used in the supplier data; density 0.74 kg/l is an engine assumption"}
+  },
+  "kyoto_excluded_gases": ["R-22"],
+  "non_energy_aux_gases": ["Argon-CO2 Mixture"],
+  "other_fossil_aux_gases": ["Dissolved Acetylene Mixture"],
+  "petroleum_aux_gases": ["Propane"],
+  "supplier_ncv_screen_max_gj_per_t": 60,
+  "headline_period": "CY2025",
+  "ytd_2026_last_month": 5
+}

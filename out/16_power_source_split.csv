@@ -1,0 +1,311 @@
+﻿source,year,month,kwh
+On-site solar (DICV),2023,1,309362.0
+On-site solar (DICV),2023,2,328384.0
+On-site solar (DICV),2023,3,369123.0
+On-site solar (DICV),2023,4,385243.0
+On-site solar (DICV),2023,5,355394.0
+On-site solar (DICV),2023,6,340786.0
+On-site solar (DICV),2023,7,343569.0
+On-site solar (DICV),2023,8,335953.0
+On-site solar (DICV),2023,9,345677.0
+On-site solar (DICV),2023,10,295314.0
+On-site solar (DICV),2023,11,216973.0
+On-site solar (DICV),2023,12,187184.0
+TNEB grid,2023,1,74097.0
+TNEB grid,2023,2,99557.0
+TNEB grid,2023,3,125056.0
+TNEB grid,2023,4,727891.0
+TNEB grid,2023,5,567897.0
+TNEB grid,2023,6,147867.0
+TNEB grid,2023,7,0.0
+TNEB grid,2023,8,261802.0
+TNEB grid,2023,9,0.0
+TNEB grid,2023,10,893576.0
+TNEB grid,2023,11,2059893.0
+TNEB grid,2023,12,647817.0
+Wind (third party),2023,1,418713.0
+Wind (third party),2023,2,620303.0
+Wind (third party),2023,3,923797.0
+Wind (third party),2023,4,0.0
+Wind (third party),2023,5,2315461.0
+Wind (third party),2023,6,2520645.0
+Wind (third party),2023,7,1558948.0
+Wind (third party),2023,8,2358938.0
+Wind (third party),2023,9,2678580.0
+Wind (third party),2023,10,1282051.0
+Wind (third party),2023,11,262143.0
+Wind (third party),2023,12,974038.0
+Co-gen (third party),2023,1,1487726.0
+Co-gen (third party),2023,2,1343753.0
+Co-gen (third party),2023,3,1462025.0
+Co-gen (third party),2023,4,0.0
+Co-gen (third party),2023,5,0.0
+Co-gen (third party),2023,6,0.0
+Co-gen (third party),2023,7,1182932.0
+Co-gen (third party),2023,8,0.0
+Co-gen (third party),2023,9,0.0
+Co-gen (third party),2023,10,0.0
+Co-gen (third party),2023,11,0.0
+Co-gen (third party),2023,12,0.0
+Solar (third party),2023,1,312904.0
+Solar (third party),2023,2,57028.0
+Solar (third party),2023,3,213845.0
+Solar (third party),2023,4,1715669.0
+Solar (third party),2023,5,0.0
+Solar (third party),2023,6,288828.0
+Solar (third party),2023,8,0.0
+Solar (third party),2023,10,322113.0
+Solar (third party),2023,11,471324.0
+Solar (third party),2023,12,571565.0
+OPEX solar on site (third party),2023,1,0.0
+OPEX solar on site (third party),2023,2,0.0
+OPEX solar on site (third party),2023,3,0.0
+OPEX solar on site (third party),2023,4,0.0
+OPEX solar on site (third party),2023,5,0.0
+OPEX solar on site (third party),2023,6,0.0
+OPEX solar on site (third party),2023,7,0.0
+OPEX solar on site (third party),2023,8,156350.0
+OPEX solar on site (third party),2023,9,182800.0
+OPEX solar on site (third party),2023,10,158640.0
+OPEX solar on site (third party),2023,11,117210.0
+OPEX solar on site (third party),2023,12,120450.0
+On-site solar (DICV),2024,1,274694.0
+On-site solar (DICV),2024,2,299466.0
+On-site solar (DICV),2024,3,333949.0
+On-site solar (DICV),2024,4,328124.0
+On-site solar (DICV),2024,5,317451.0
+On-site solar (DICV),2024,6,318698.0
+On-site solar (DICV),2024,7,327749.0
+On-site solar (DICV),2024,8,303011.0
+On-site solar (DICV),2024,9,303205.0
+On-site solar (DICV),2024,10,254845.0
+On-site solar (DICV),2024,11,219677.0
+On-site solar (DICV),2024,12,193549.0
+TNEB grid,2024,1,1123105.0
+TNEB grid,2024,2,128442.0
+TNEB grid,2024,3,606713.0
+TNEB grid,2024,4,0.0
+TNEB grid,2024,5,0.0
+TNEB grid,2024,6,0.0
+TNEB grid,2024,7,0.0
+TNEB grid,2024,8,0.0
+TNEB grid,2024,9,0.0
+TNEB grid,2024,10,0.0
+TNEB grid,2024,11,0.0
+TNEB green (premium),2024,1,0.0
+TNEB green (premium),2024,2,0.0
+TNEB green (premium),2024,3,0.0
+TNEB green (premium),2024,4,367423.0
+TNEB green (premium),2024,5,47780.0
+TNEB green (premium),2024,6,1184779.0
+TNEB green (premium),2024,7,367220.8
+TNEB green (premium),2024,8,0.1
+TNEB green (premium),2024,9,0.13
+TNEB green (premium),2024,10,0.69
+TNEB green (premium),2024,11,0.0
+IEX green power,2024,1,0.0
+IEX green power,2024,2,0.0
+IEX green power,2024,3,0.0
+IEX green power,2024,4,0.0
+IEX green power,2024,5,0.0
+IEX green power,2024,6,0.0
+IEX green power,2024,7,419454.0
+IEX green power,2024,8,1522827.029
+IEX green power,2024,9,860602.0
+IEX green power,2024,10,1613172.295
+IEX green power,2024,11,2058272.4
+IEX green power,2024,12,1235466.0
+Wind (third party),2024,1,812721.0
+Wind (third party),2024,2,1405610.0
+Wind (third party),2024,3,529299.0
+Wind (third party),2024,4,994256.0
+Wind (third party),2024,5,2251161.0
+Wind (third party),2024,6,138942.0
+Wind (third party),2024,7,1486808.16
+Wind (third party),2024,8,646096.86
+Wind (third party),2024,9,1362218.0
+Wind (third party),2024,10,26600.0
+Wind (third party),2024,11,114507.47
+Wind (third party),2024,12,710154.0000000054
+Co-gen (third party),2024,1,0.0
+Co-gen (third party),2024,2,0.0
+Co-gen (third party),2024,3,0.0
+Co-gen (third party),2024,4,0.0
+Co-gen (third party),2024,5,0.0
+Co-gen (third party),2024,6,0.0
+Co-gen (third party),2024,7,0.0
+Co-gen (third party),2024,8,0.0
+Co-gen (third party),2024,9,0.0
+Co-gen (third party),2024,10,0.0
+Co-gen (third party),2024,11,0.0
+Solar (third party),2024,1,333194.0
+Solar (third party),2024,2,846688.0
+Solar (third party),2024,3,1291047.0
+Solar (third party),2024,4,1087821.0
+Solar (third party),2024,5,290180.0
+Solar (third party),2024,6,1161059.0
+Solar (third party),2024,7,215591.0
+Solar (third party),2024,8,166156.0
+Solar (third party),2024,9,0.0
+Solar (third party),2024,10,623727.0
+Solar (third party),2024,11,0.0
+OPEX solar on site (third party),2024,1,151210.0
+OPEX solar on site (third party),2024,2,183000.0
+OPEX solar on site (third party),2024,3,208840.0
+OPEX solar on site (third party),2024,4,212860.0
+OPEX solar on site (third party),2024,5,164310.0
+OPEX solar on site (third party),2024,6,164510.0
+OPEX solar on site (third party),2024,7,164170.0
+OPEX solar on site (third party),2024,8,167030.0
+OPEX solar on site (third party),2024,9,162330.0
+OPEX solar on site (third party),2024,10,128870.0
+OPEX solar on site (third party),2024,11,124427.0
+OPEX solar on site (third party),2024,12,117873.0
+On-site solar (DICV),2025,1,262484.0
+On-site solar (DICV),2025,2,302701.0
+On-site solar (DICV),2025,3,340772.0
+On-site solar (DICV),2025,4,327700.0
+On-site solar (DICV),2025,5,293059.0
+On-site solar (DICV),2025,6,320033.0
+On-site solar (DICV),2025,7,309274.0
+On-site solar (DICV),2025,8,252577.0
+On-site solar (DICV),2025,9,259288.0
+On-site solar (DICV),2025,10,199676.0
+On-site solar (DICV),2025,11,186169.0
+On-site solar (DICV),2025,12,171860.0
+TNEB grid,2025,1,0.0
+TNEB grid,2025,2,0.0
+TNEB grid,2025,3,0.0
+TNEB grid,2025,4,0.0
+TNEB grid,2025,5,0.0
+TNEB grid,2025,6,0.0
+TNEB grid,2025,7,0.0
+TNEB grid,2025,8,0.0
+TNEB grid,2025,9,0.0
+TNEB grid,2025,10,0.0
+TNEB grid,2025,11,0.0
+TNEB grid,2025,12,0.0
+TNEB green (premium),2025,1,0.0
+TNEB green (premium),2025,2,0.0
+TNEB green (premium),2025,3,0.0
+TNEB green (premium),2025,4,0.0
+TNEB green (premium),2025,5,0.0
+TNEB green (premium),2025,6,0.0
+TNEB green (premium),2025,7,0.0
+TNEB green (premium),2025,8,0.0
+TNEB green (premium),2025,9,0.0
+TNEB green (premium),2025,10,0.0
+TNEB green (premium),2025,11,0.0
+TNEB green (premium),2025,12,0.0
+IEX green power,2025,1,601263.0
+IEX green power,2025,2,182695.0
+IEX green power,2025,3,424621.0
+IEX green power,2025,4,703220.0
+IEX green power,2025,5,626921.0
+IEX green power,2025,6,290890.0
+IEX green power,2025,7,198992.0
+IEX green power,2025,8,104648.0
+IEX green power,2025,9,287252.0
+IEX green power,2025,10,872287.0
+IEX green power,2025,11,1072138.0
+IEX green power,2025,12,527029.0
+Wind (third party),2025,1,1367643.0
+Wind (third party),2025,2,1102818.0
+Wind (third party),2025,3,85859.0
+Wind (third party),2025,4,1548839.0
+Wind (third party),2025,5,262569.0
+Wind (third party),2025,6,0.0
+Wind (third party),2025,7,0.0
+Wind (third party),2025,8,0.0
+Wind (third party),2025,9,0.0
+Wind (third party),2025,10,0.0
+Wind (third party),2025,11,0.0
+Wind (third party),2025,12,0.0
+Co-gen (third party),2025,1,0.0
+Co-gen (third party),2025,2,0.0
+Co-gen (third party),2025,3,0.0
+Co-gen (third party),2025,4,0.0
+Co-gen (third party),2025,5,0.0
+Co-gen (third party),2025,6,0.0
+Co-gen (third party),2025,7,0.0
+Co-gen (third party),2025,8,0.0
+Co-gen (third party),2025,9,0.0
+Co-gen (third party),2025,10,0.0
+Co-gen (third party),2025,11,0.0
+Co-gen (third party),2025,12,0.0
+Solar (third party),2025,1,345774.0
+Solar (third party),2025,2,840107.0
+Solar (third party),2025,3,1889100.0
+Solar (third party),2025,4,239621.0
+Solar (third party),2025,5,1639631.0
+Solar (third party),2025,6,2226410.0
+Solar (third party),2025,7,2428888.0
+Solar (third party),2025,8,2116552.0
+Solar (third party),2025,9,2221528.0
+Solar (third party),2025,10,1430873.0
+Solar (third party),2025,11,1284122.0
+Solar (third party),2025,12,1526831.0
+OPEX solar on site (third party),2025,1,140920.0
+OPEX solar on site (third party),2025,2,184370.0
+OPEX solar on site (third party),2025,3,210200.0
+OPEX solar on site (third party),2025,4,180960.0
+OPEX solar on site (third party),2025,5,161380.0
+OPEX solar on site (third party),2025,6,181540.0
+OPEX solar on site (third party),2025,7,174680.0
+OPEX solar on site (third party),2025,8,160720.0
+OPEX solar on site (third party),2025,9,169360.0
+OPEX solar on site (third party),2025,10,140550.0
+OPEX solar on site (third party),2025,11,125580.0
+OPEX solar on site (third party),2025,12,128600.0
+On-site solar (DICV),2026,1,201476.0
+On-site solar (DICV),2026,2,232299.0
+On-site solar (DICV),2026,3,283458.0
+On-site solar (DICV),2026,4,292600.0
+On-site solar (DICV),2026,5,258510.0
+On-site solar (DICV),2026,6,269369.0
+On-site solar (DICV),2026,7,254111.0
+TNEB grid,2026,1,0.0
+TNEB grid,2026,2,0.0
+TNEB grid,2026,3,0.0
+TNEB grid,2026,4,0.0
+TNEB grid,2026,5,0.0
+TNEB grid,2026,6,0.0
+TNEB green (premium),2026,1,0.0
+TNEB green (premium),2026,2,0.0
+TNEB green (premium),2026,3,110859.0
+TNEB green (premium),2026,4,1.0
+TNEB green (premium),2026,5,0.0
+TNEB green (premium),2026,6,1.0
+IEX green power,2026,1,603182.0
+IEX green power,2026,2,638418.0
+IEX green power,2026,3,687251.0
+IEX green power,2026,4,274234.0
+IEX green power,2026,5,561867.0
+IEX green power,2026,6,113537.0
+Wind (third party),2026,1,0.0
+Wind (third party),2026,2,0.0
+Wind (third party),2026,3,0.0
+Wind (third party),2026,4,0.0
+Wind (third party),2026,5,0.0
+Wind (third party),2026,6,2679282.0
+Wind (third party),2026,7,554959.0
+Co-gen (third party),2026,1,0.0
+Co-gen (third party),2026,2,0.0
+Co-gen (third party),2026,3,0.0
+Co-gen (third party),2026,4,0.0
+Co-gen (third party),2026,5,0.0
+Co-gen (third party),2026,6,0.0
+Solar (third party),2026,1,1502338.0
+Solar (third party),2026,2,1690062.0
+Solar (third party),2026,3,1876931.0
+Solar (third party),2026,4,2218765.0
+Solar (third party),2026,5,2057253.0
+Solar (third party),2026,6,0.0
+Solar (third party),2026,7,2393681.0
+OPEX solar on site (third party),2026,1,114920.0
+OPEX solar on site (third party),2026,2,154960.0
+OPEX solar on site (third party),2026,3,186186.0
+OPEX solar on site (third party),2026,4,190402.0
+OPEX solar on site (third party),2026,5,160793.0
+OPEX solar on site (third party),2026,6,153122.0
+OPEX solar on site (third party),2026,7,159675.0

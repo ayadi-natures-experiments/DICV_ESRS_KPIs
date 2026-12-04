@@ -1,0 +1,13 @@
+framework,disclosure,status,reason
+SFDR PAI,Table 1 #8,No DICV data,The crossmap links this indicator to E2-4 as a whole. DICV holds only R-22 released to air; nothing on emissions to water.
+SFDR PAI,Table 2 #1,No DICV data,Linked to E2-4 as a whole. No inorganic pollutant data is held.
+SFDR PAI,Table 2 #2,No DICV data,Linked to E2-4 as a whole. No NOx / SOx / particulate data is held; R-22 belongs under Table 2 #3.
+SFDR PAI,Table 1 #3,Partly quantified,"Emissions are held and units produced are in the production file, so a per-vehicle intensity can be calculated. An intensity per unit of revenue needs a revenue figure that is not in the DICV files."
+SFDR PAI,Table 1 #6,Partly quantified,"Energy are held and units produced are in the production file, so a per-vehicle intensity can be calculated. An intensity per unit of revenue needs a revenue figure that is not in the DICV files."
+GRI,GRI 305-4,Partly quantified,"Emissions are held and units produced are in the production file, so a per-vehicle intensity can be calculated. An intensity per unit of revenue needs a revenue figure that is not in the DICV files."
+GRI,GRI 302-3,Partly quantified,"Energy are held and units produced are in the production file, so a per-vehicle intensity can be calculated. An intensity per unit of revenue needs a revenue figure that is not in the DICV files."
+GRI,GRI 305-7,No DICV data,No NOx / SOx data. R-22 is an ozone-depleting substance (GRI 305-6).
+EU Taxonomy Art. 8,CapEx KPI,No DICV data,Needs CapEx by activity from finance; nothing in the DICV files.
+EU Taxonomy Art. 8,OpEx KPI,No DICV data,Needs OpEx by activity from finance; nothing in the DICV files.
+Pillar 3,Template 2,No DICV data,Needs real-estate collateral by energy class; nothing in the DICV files.
+GRI,GRI 306-3,Partly quantified,The crossmap's datapoint-level match for 306-3 is the radioactive-waste line; total waste generated (E5-5 para 16b) is linked at paragraph level and DICV holds its hazardous part.

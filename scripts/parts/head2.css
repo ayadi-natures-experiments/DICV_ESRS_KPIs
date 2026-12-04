@@ -1,0 +1,37 @@
+html,body{overflow-x:hidden}
+.wrap{padding-top:0;padding-bottom:0}
+.stripe{display:flex;height:8px;margin:0 calc(50% - 50vw)}.stripe i{flex:1}
+.hero{position:relative;isolation:isolate;padding:0 0 72px}
+.hero::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:#FFF4E0;z-index:-1}
+.hero .top{margin-top:24px}
+.hbw{margin-top:36px}.hbar{display:flex;gap:3px;height:46px;border-radius:4px;overflow:hidden;margin-bottom:14px}.hb{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;min-width:6px;transition:filter 200ms var(--ease);cursor:default}.hb:hover{filter:brightness(.93)}
+.stat{border-top:4px solid var(--c,#DF5900)}.stat .n{color:var(--sk-dark)}
+section{margin-top:0;padding:88px 0;position:relative;isolation:isolate}
+section::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:var(--tint);z-index:-1}
+.sh{border-top:0;padding-top:0}
+.tag{background:var(--acc);color:var(--tc);padding:6px 10px;border-radius:4px;letter-spacing:.12em}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--acc);margin-top:16px}
+.fig{border-color:rgba(34,34,34,.07)}.lg span:hover{background:var(--tint)}.tiles{margin:28px 0 0}
+.dotc{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px}
+.dp.q{background:var(--h0);border-color:var(--h0)}.dp.p{background:var(--h1);border-color:var(--h1)}.dp.i{background:var(--h2);border-color:var(--h2)}.dp.n{background:var(--h3);border-color:var(--h3)}.dp.x{background:var(--h4);border-color:var(--h5)}
+.xl{display:flex;align-items:center;gap:8px;width:98px}.xl::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--h0);flex:none}
+.mx th.fam{text-align:center;font-size:10px}
+.mx td.f0{background:rgba(230,241,246,.5)}.mx td.f1{background:rgba(236,231,248,.55)}.mx td.f2{background:rgba(228,247,239,.55)}
+.mx td.f0 .dot{background:#14405A}.mx td.f1 .dot{background:#9B8AD8}.mx td.f2 .dot{background:#2EB28F}
+.mx td.f0 .dot.ring{background:none;border-color:#14405A}.mx td.f1 .dot.ring{background:none;border-color:#9B8AD8}.mx td.f2 .dot.ring{background:none;border-color:#2EB28F}
+.mx td.hl,.mx th.hl{box-shadow:inset 0 0 0 9999px rgba(34,34,34,.07)}
+.pill.amb{background:#FDF1DE;border-color:#F5B25C;color:#8A5B1A}.pill.vio{background:#ECE7F8;border-color:#9B8AD8;color:#3D3270}
+.pill.sev-High{background:#D34B4B;border-color:#D34B4B;color:#fff}.pill.sev-Medium{background:#F5B25C;border-color:#F5B25C;color:#222}.pill.sev-Low{background:#4DA9C9;border-color:#4DA9C9;color:#222}
+tr[data-sev] td:first-child{box-shadow:inset 4px 0 0 var(--sc)}
+#sevf .pillb[data-sev="High"].on{background:#D34B4B;border-color:#D34B4B;color:#fff}#sevf .pillb[data-sev="Medium"].on{background:#F5B25C;border-color:#F5B25C;color:#222}#sevf .pillb[data-sev="Low"].on{background:#4DA9C9;border-color:#4DA9C9;color:#222}
+[data-p]{transition:opacity 200ms var(--ease)}[data-p].off{opacity:.14}.rb{cursor:pointer}.rb.sel{stroke:#222!important;stroke-width:2!important}
+.kv{margin-top:12px}.kv th{text-align:left;font-size:10.5px;width:160px;vertical-align:top;border-bottom:1px solid rgba(34,34,34,.08)}.kv td{border-bottom:1px solid rgba(34,34,34,.08)}
+#rkd.xd{background:#fff;border-color:rgba(34,34,34,.1)}
+.dark{color:#fff}.dark::before{background:#222}.dark h2,.dark .lbl,.dark h4{color:#fff}.dark p{color:rgba(255,255,255,.78)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px 28px;margin-top:40px}
+.nx{border-top:1px solid rgba(255,255,255,.22);padding-top:16px}.nx .nn{font-size:13px;font-weight:800;letter-spacing:.14em;color:#F08740}.nx h4{font-size:20px;line-height:1.25;letter-spacing:-.01em;font-weight:600;margin:8px 0}
+.foot{margin-top:0;border-top:0;color:rgba(255,255,255,.62);padding:0 0 40px;position:relative;isolation:isolate}
+.foot::before{content:"";position:absolute;top:-1px;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:#222;z-index:-1}
+@media (prefers-reduced-motion:no-preference){.js section .nx{opacity:0;transform:translateY(14px)}.js section.in .nx{opacity:1;transform:none;transition:opacity 320ms var(--ease) 180ms,transform 320ms var(--ease) 180ms}}
+.tiles + .sw,.tiles + .fig{margin-top:24px}.tiles + .sw{margin-bottom:0}
+.sw + .fig{margin-top:16px}

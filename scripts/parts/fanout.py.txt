@@ -1,0 +1,16 @@
+FAM = [('REPORTING STANDARDS', 5, '#E6F1F6', NAVY), ('SUSTAINABLE FINANCE', 3, '#ECE7F8', VIO), ('OTHER FRAMEWORKS', 3, '#E4F7EF', MINT7)]
+famof = [0] * 5 + [1] * 3 + [2] * 3
+mx = '<table class="mx" id="fxt"><thead><tr><th colspan="3"></th>' + ''.join(f'<th class="c fam" colspan="{n}" style="background:{bg};border-bottom:3px solid {dc}">{E(nm)}</th>' for nm, n, bg, dc in FAM) + '</tr><tr><th>ESRS DATAPOINT</th><th>DICV FIGURE</th><th class="r">2025</th>' + ''.join(f'<th class="c" data-c="{i}" style="background:{FAM[famof[i]][2]}">{x}</th>' for i, x in enumerate(FL)) + '</tr></thead><tbody>'
+for rid in dict.fromkeys(r['rule_id'] for r in fm):
+    rs = [r for r in fm if r['rule_id'] == rid]; a = rs[0]
+    v = a['value_CY2025'] or a['value_FY2025-26'] or a['value_CY2024']; per = '' if a['value_CY2025'] else (' · FY25-26' if a['value_FY2025-26'] else ' · 2024')
+    cells = ''; mm = []
+    for ci, fw in enumerate(FW):
+        r = next(x for x in rs if x['framework'] == fw); ref = ('Table 2 #3' if 'Table 2 #3' in r['framework_reference'] else r['framework_reference']).replace('GRI ', '').replace('IFRS ', '').replace('Table ', 'T').replace('Template ', 'T').split(';')[0][:14]
+        tip = E(fw.upper() + '|' + r['link_status'] + ('|' + r['framework_reference'] if r['framework_reference'] else ''))
+        if r['link'] == 'Mapped': mm.append(str(ci))
+        cells += f'<td class="c f{famof[ci]}" data-c="{ci}" data-tip="{tip}">' + ('<span class="dot"></span>' + (f'<br><span class="ref">{E(ref)}</span>' if ref and fw in ('ESRS (2023)', 'GRI', 'IFRS S1 / S2', 'Voluntary Standard (VSME)', 'SFDR PAI', 'Pillar 3') else '') if r['link'] == 'Mapped' else '<span class="dot ring"></span>' if r['link'] == 'Lead only' else '<span class="dash">·</span>') + '</td>'
+    pill = {'Partial': '<span class="pill amb">PARTIAL</span>', 'Input': '<span class="pill vio">INPUT</span>'}.get(a['fit'], '')
+    mx += f"<tr data-m=\"{','.join(mm)}\"><td class='id'>{E(a['efrag_id'].replace('ESRS26_', ''))}</td><td>{E(a['source'])} {pill}</td><td class='r'><b>{float(v):,.0f}</b> {E(a['unit'])}{per}</td>{cells}</tr>"
+mx += '</tbody></table>'
+FXF = '<div class="sw" id="fxf"><span class="swl">REACHES</span><button class="pillb on" data-k="">ANY</button>' + ''.join(f'<button class="pillb" data-k="{i}">{FL[i].replace("&shy;", "")}</button>' for i in range(1, 11)) + '</div><div class="xcount" id="fxc"></div>'

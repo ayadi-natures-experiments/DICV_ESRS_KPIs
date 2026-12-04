@@ -1,0 +1,7 @@
+<span class="pill'+(x.st==='No DICV data'?'':' inv')+'">'
+-----
+<span class="pill" style="background:'+STC[x.st][0]+';border-color:'+STC[x.st][0]+';color:'+STC[x.st][1]+'">'
+=====
+<span class="pill'+(x.m==='r'?' inv':'')+'">'
+-----
+<span class="pill" style="background:'+MC[x.m][0]+';border-color:'+MC[x.m][0]+';color:'+MC[x.m][1]+'">'

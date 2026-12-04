@@ -1,0 +1,29 @@
+risk_id,esrs_topic,iro_type,primary_dr,efrag_ids,link,comment
+R01,E1 Climate change,Physical risk (chronic),E1-2,ESRS26_E1-2_01;ESRS26_SBM-3_03;ESRS26_SBM-3_04;ESRS26_E1-11_03,Strong,Also an own-workforce health and safety matter (S1-13).
+R02,E1 Climate change,Physical risk (acute),E1-2,ESRS26_E1-2_01;ESRS26_SBM-3_02;ESRS26_SBM-3_04;ESRS26_E1-11_01,Strong,Has observed financial effects (2015; 2023).
+R03,E1 Climate change,Physical risk (acute),E1-2,ESRS26_E1-2_01,Strong,Not separately modelled; sits inside the flood range.
+R04,E1 Climate change,Physical risk (acute),E1-2,ESRS26_E1-2_01;ESRS26_SBM-3_03,Strong,
+R05,E3 Water,Physical risk (chronic),E3-1,ESRS26_E1-2_01;ESRS26_E3-1_01;ESRS26_E3-2_01,Strong,Drought is also a climate hazard under E1-2.
+R06,E1 Climate change,Physical risk in the value chain,E1-2,ESRS26_E1-2_01;ESRS26_E1-2_08;ESRS26_SBM-3_03;ESRS26_SBM-1_01,Strong,
+R07,E1 Climate change,Physical risk (market effect),SBM-3,ESRS26_SBM-3_03;ESRS26_E1-2_01,Context,
+R08,E1 Climate change,Transition risk (policy),E1-2,ESRS26_E1-2_01;ESRS26_E1-2_03;ESRS26_SBM-3_03,Strong,Regulation driven by heat; a product-cost effect.
+R09,S1 Own workforce,Risk (workforce cost),S1-3,ESRS26_S1-3_01;ESRS26_SBM-3_03,Context,
+R10,E1 Climate change,Physical risk in the value chain,E1-2,ESRS26_E1-2_01;ESRS26_SBM-3_03,Strong,
+R11,E1 Climate change,Physical risk (chronic),E1-2,ESRS26_E1-2_01;ESRS26_E1-3_03;ESRS26_E1.GDR-A;ESRS26_S1-3_01,Strong,The largest costed risk; the adaptation lever is costed.
+R12,E1 Climate change,Physical risk (acute),E1-2,ESRS26_E1-2_01;ESRS26_E1-11_01;ESRS26_E1.GDR-A,Strong,
+R13,E1 Climate change,Physical risk (chronic),E1-2,ESRS26_E1-2_01;ESRS26_E1-7_01;ESRS26_SBM-3_04,Context,Shows up in the energy metric.
+R14,E3 Water,Physical risk (chronic),E3-4,ESRS26_E3-4_03;ESRS26_E3-1_01,Context,Cannot be sized: no water data.
+R15,E1 Climate change,Transition risk (carbon pricing),E1-2,ESRS26_E1-2_01;ESRS26_E1-2_03;ESRS26_E1-10_01;ESRS26_SBM-3_04;ESRS26_E1-8_05,Strong,Sized from supplier emissions.
+R16,E1 Climate change,Transition risk (policy),E1-2,ESRS26_E1-2_01;ESRS26_E1-2_03,Strong,
+R17,E2 Pollution / E5 Circular economy,Impact and compliance risk,E1-8,ESRS26_E1-8_01;ESRS26_E2-4_01;ESRS26_E5-5_06;ESRS26_E5-5_05,Strong,Quantified from the live data.
+R18,E1 Climate change,Transition risk (policy),E1-2,ESRS26_E1-2_01;ESRS26_E1-2_03,Strong,
+R19,S2 Workers in the value chain,Impact and risk,S2-3,ESRS26_S2-3_01;ESRS26_S2.GDR-A;ESRS26_GOV-3_01,Strong,
+R20,S3 Affected communities,Context (regional),S3-3,ESRS26_S3-3_01;ESRS26_IRO-2_01,Context,No DICV-caused impact established.
+R21,S1 Own workforce / S2 Workers in the value chain,Risk (labour relations),S1-2,ESRS26_S1-2_01;ESRS26_S1-7_01;ESRS26_S2-2_01,Strong,
+R22,S4 Consumers and end-users,Impact and risk,S4-3,ESRS26_S4-3_01,Context,Truck drivers are users of the product.
+R23,ESRS 2 General disclosures,Governance (data and controls),GOV-4,ESRS26_GDR-M_03;ESRS26_BP-1_03;ESRS26_GOV-4_01,Strong,Quantified by the engine's supplier coverage metrics.
+R24,ESRS 2 General disclosures,Governance (disclosure readiness),GOV-4,ESRS26_GOV-4_01;ESRS26_GOV-3_01;ESRS26_IRO-2_05,Strong,
+R25,ESRS 2 General disclosures,Governance (oversight),GOV-1,ESRS26_GOV-1_06;ESRS26_GOV-1_08,Strong,
+R26,G1 Business conduct,Governance (sourcing),G1-2,ESRS26_G1-2_01;ESRS26_SBM-1_01;ESRS26_E1-3_03,Strong,
+R27,E2 Pollution / E3 Water / E5 Circular economy,Compliance risk,GDR-P,ESRS26_E2.GDR-P;ESRS26_E3.GDR-P;ESRS26_E5.GDR-P,Context,
+R28,E1 Climate change,Transition risk and opportunity (market),E1-2,ESRS26_E1-2_01;ESRS26_E1-2_03;ESRS26_E1-11_14;ESRS26_SBM-3_03,Strong,
